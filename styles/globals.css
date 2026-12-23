@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: #faf9f6;
+  color: #222;
+}
+
+.page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 16px 80px;
+}
+
+h1 {
+  font-size: 1.5rem;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.search-row {
+  display: flex;
+  gap: 8px;
+}
+
+.search-row input {
+  flex: 1;
+  font-size: 1.1rem;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  direction: rtl;
+}
+
+.search-row button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background: #2c5282;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hint {
+  color: #777;
+  font-size: 0.85rem;
+  margin-top: 8px;
+}
+
+.result {
+  border-top: 1px solid #eee;
+  padding: 14px 0;
+  direction: rtl;
+  text-align: right;
+}
+
+.result a {
+  font-weight: 600;
+  color: #2c5282;
+  text-decoration: none;
+}
+
+.result .meta {
+  color: #888;
+  font-size: 0.85rem;
+  margin-right: 8px;
+}
+
+.result .snippet {
+  margin-top: 4px;
+  line-height: 1.6;
+}
+
+.result mark {
+  background: #ffe28a;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+.viewer-bar {
+  position: sticky;
+  top: 0;
+  background: #2c5282;
+  color: white;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  direction: rtl;
+}
+
+.viewer-bar button {
+  background: #3d6ba5;
+  border: none;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.viewer-bar button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.viewer-bar .title {
+  flex: 1;
+  font-weight: 600;
+}
+
+.viewer-page-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background: #4a4a4a;
+  min-height: calc(100vh - 52px);
+}
+
+.viewer-page {
+  position: relative;
+  background: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.viewer-page img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.highlight-box {
+  position: absolute;
+  background: rgba(255, 220, 0, 0.45);
+  border-radius: 2px;
+}
