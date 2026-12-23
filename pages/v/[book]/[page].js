@@ -1,0 +1,82 @@
+import { useEffect, useRef, useState } from "react";
+import { useRouter } from "next/router";
+
+export default function Viewer() {
+  const router = useRouter();
+  const { book, page, q } = router.query;
+  const [data, setData] = useState(null);
+  const [displaySize, setDisplaySize] = useState(null);
+  const imgRef = useRef(null);
+
+  useEffect(() => {
+    if (!book || !page) return;
+    const url = `/api/words?book=${book}&page=${page}${q ? `&q=${encodeURIComponent(q)}` : ""}`;
+    fetch(url)
+      .then((r) => (r.ok ? r.json() : null))
+      .then(setData);
+  }, [book, page, q]);
+
+  function onImgLoad() {
+    if (imgRef.current) {
+      setDisplaySize({
+        width: imgRef.current.clientWidth,
+        height: imgRef.current.clientHeight,
+      });
+    }
+  }
+
+  if (!book || !page) return null;
+
+  const pageNum = Number(page);
+  const pageCount = data?.pageCount;
+  const scale = data && displaySize ? displaySize.width / data.width : 0;
+
+  function goTo(n) {
+    if (n < 1 || (pageCount && n > pageCount)) return;
+    router.push(`/v/${book}/${n}${q ? `?q=${encodeURIComponent(q)}` : ""}`);
+  }
+
+  return (
+    <div>
+      <div className="viewer-bar">
+        <button onClick={() => goTo(pageNum - 1)} disabled={pageNum <= 1}>
+          ▶ הקודם
+        </button>
+        <button onClick={() => goTo(pageNum + 1)} disabled={pageCount ? pageNum >= pageCount : false}>
+          הבא ◀
+        </button>
+        <div className="title">
+          {data?.bookTitle || book} · {pageNum}
+          {pageCount ? ` / ${pageCount}` : ""}
+        </div>
+        <a href="/" style={{ color: "white" }}>
+          ← Search
+        </a>
+      </div>
+      <div className="viewer-page-wrap">
+        <div className="viewer-page">
+          <img
+            ref={imgRef}
+            src={`/pages/${book}/${pageNum}.jpg`}
+            alt={`page ${pageNum}`}
+            onLoad={onImgLoad}
+          />
+          {data &&
+            displaySize &&
+            data.boxes.map((b, i) => (
+              <div
+                key={i}
+                className="highlight-box"
+                style={{
+                  left: b.x0 * scale,
+                  top: b.y0 * scale,
+                  width: (b.x1 - b.x0) * scale,
+                  height: (b.y1 - b.y0) * scale,
+                }}
+              />
+            ))}
+        </div>
+      </div>
+    </div>
+  );
+}
