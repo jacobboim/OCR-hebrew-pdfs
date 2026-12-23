@@ -3,3 +3,12 @@ node_modules/
 .env*.local
 *.log
 /pdfs-source/
+/pdfs-source-ym/
+/pdfs-source-ym-ocr/
+/pdfs-source-already-indexed/
+
+# DB + page images now live in Vercel Blob Storage (see scripts/upload_assets.js
+# and data/blob-manifest.json, which IS committed) — too large for git.
+/data/index.db
+/data/pages/
+/public/pages/

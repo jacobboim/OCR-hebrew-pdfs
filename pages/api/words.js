@@ -1,11 +1,11 @@
 const { getDb } = require("../../lib/db");
 const { normalize } = require("../../lib/normalize");
 
-export default function handler(req, res) {
+export default async function handler(req, res) {
   const { book, page, q } = req.query;
   if (!book || !page) return res.status(400).json({ error: "book and page required" });
 
-  const db = getDb();
+  const db = await getDb();
   const pageRow = db
     .prepare("SELECT width, height FROM pages WHERE book_slug=? AND page=?")
     .get(book, Number(page));
