@@ -3,44 +3,44 @@
     "ashyhh-bhvkykh-bmdbr": {
       "author": "Rav Kluger",
       "page_count": 696,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "_אשיחה בחוקיך - במדבר",
-      "r2": "bucket1"
+      "title": "_אשיחה בחוקיך - במדבר"
     },
     "ashyhh-bhvkykh-brashyt": {
       "author": "Rav Kluger",
       "page_count": 803,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "אשיחה בחוקיך - בראשית",
-      "r2": "bucket1"
+      "title": "אשיחה בחוקיך - בראשית"
     },
     "ashyhh-bhvkykh-dbrym": {
       "author": "Rav Kluger",
       "page_count": 712,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "_אשיחה בחוקיך - דברים",
-      "r2": "bucket1"
+      "title": "_אשיחה בחוקיך - דברים"
     },
     "ashyhh-bhvkykh-shmvt": {
       "author": "Rav Kluger",
       "page_count": 572,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "אשיחה בחוקיך - שמות",
-      "r2": "bucket1"
+      "title": "אשיחה בחוקיך - שמות"
     },
     "ashyhh-bhvkykh-shmvt-hlk-g": {
       "author": "Rav Kluger",
       "page_count": 732,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "אשיחה בחוקיך - שמות חלק ג",
-      "r2": "bucket1"
+      "title": "אשיחה בחוקיך - שמות חלק ג"
     },
     "ashyhh-bhvkykh-vykra": {
       "author": "Rav Kluger",
       "page_count": 722,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "_אשיחה בחוקיך - ויקרא",
-      "r2": "bucket1"
+      "title": "_אשיחה בחוקיך - ויקרא"
     },
     "avtkh-abksh": {
       "author": "Rav Kluger",
@@ -51,22 +51,1420 @@
     "bny-bkhvry-yshral-psh-hlk-a": {
       "author": "Rav Kluger",
       "page_count": 610,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "בני בכורי ישראל - פסח - חלק א_",
-      "r2": "bucket1"
+      "title": "בני בכורי ישראל - פסח - חלק א_"
     },
     "btslv-hmdty-lshlyhh": {
       "author": "Rav Kluger",
       "page_count": 499,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "בצלו חמדתי לשליחה",
-      "r2": "bucket1"
+      "title": "בצלו חמדתי לשליחה"
     },
     "dbry-hkhmym-bnht-a": {
       "author": "Rav Kluger",
       "page_count": 370,
       "shard": "shard-0000",
       "title": "דברי חכמים בנחת - א"
+    },
+    "dchm-ahrvn-shl-psh-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "אחרון של פסח תשעב"
+    },
+    "dchm-ahry-kdvshym-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "אחרי קדושים תשעב"
+    },
+    "dchm-ahry-kdvshym-tsh-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "אחרי קדושים תשעג"
+    },
+    "dchm-ahry-kdvshym-tshst": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "אחרי קדושים תשסט"
+    },
+    "dchm-amry-mvt-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "אמרי מות תשעא"
+    },
+    "dchm-amvr-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "אמור תשעב"
+    },
+    "dchm-ba-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 5,
+      "shard": "shard-0004",
+      "title": "בא תשעא"
+    },
+    "dchm-ba-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 16,
+      "shard": "shard-0004",
+      "title": "בא תשעב"
+    },
+    "dchm-bh-lvtkh-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "בהעלותך תשעא"
+    },
+    "dchm-bh-lvtkh-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "בהעלותך תשעב"
+    },
+    "dchm-bhkty-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "בחקתי תשעא"
+    },
+    "dchm-bhkty-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "בחקתי תשעב"
+    },
+    "dchm-bhr-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "בהר תשעא"
+    },
+    "dchm-bhr-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "בהר תשעב"
+    },
+    "dchm-blk-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "בלק תשעא"
+    },
+    "dchm-blk-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0004",
+      "title": "בלק תשעב"
+    },
+    "dchm-bmdbr-hlk-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 434,
+      "shard": "shard-0004",
+      "title": "במדבר חלק א"
+    },
+    "dchm-bmdbr-hlk-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 386,
+      "shard": "shard-0004",
+      "title": "במדבר חלק ב"
+    },
+    "dchm-bmdbr-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "במדבר תשעא"
+    },
+    "dchm-bmdbr-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "במדבר תשעב"
+    },
+    "dchm-brashyt-hlk-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 357,
+      "shard": "shard-0004",
+      "title": "בראשית חלק א"
+    },
+    "dchm-brashyt-hlk-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 365,
+      "shard": "shard-0004",
+      "title": "בראשית חלק ב"
+    },
+    "dchm-brashyt-hlk-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 318,
+      "shard": "shard-0004",
+      "title": "בראשית חלק ג"
+    },
+    "dchm-brashyt-tshp": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "בראשית תשפ"
+    },
+    "dchm-bshlh-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "בשלח תשעא"
+    },
+    "dchm-bshlh-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "בשלח תשעב"
+    },
+    "dchm-d-h-hkhmh-mtsh-z-tshp": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 860,
+      "shard": "shard-0004",
+      "title": "דעה חכמה מתשעז-תשפ"
+    },
+    "dchm-d-h-hkhmh-nh-tsh-h": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "דעה חכמה נח תשע_ה"
+    },
+    "dchm-dbrym-hlk-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 300,
+      "shard": "shard-0004",
+      "title": "דברים חלק א"
+    },
+    "dchm-dbrym-hlk-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 280,
+      "shard": "shard-0004",
+      "title": "דברים חלק ב"
+    },
+    "dchm-dbrym-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "דברים תשעא"
+    },
+    "dchm-hkt-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 5,
+      "shard": "shard-0004",
+      "title": "חקת תשעא"
+    },
+    "dchm-hkt-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "חקת תשעב"
+    },
+    "dchm-hkt-tsh-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "חקת תשעג"
+    },
+    "dchm-hyy-shrh-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "חיי שרה תשעא"
+    },
+    "dchm-hyy-shrh-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 19,
+      "shard": "shard-0004",
+      "title": "חיי שרה תשעב"
+    },
+    "dchm-hyy-shrh-tsh-v": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "חיי שרה תשעו"
+    },
+    "dchm-khy-tsha-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "כי תשא תשעב"
+    },
+    "dchm-krh-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "קרח תשעא"
+    },
+    "dchm-krh-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "קרח תשעב"
+    },
+    "dchm-krh-tsh-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "קרח תשעג"
+    },
+    "dchm-lkh-lkh-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0004",
+      "title": "לך לך תשעב"
+    },
+    "dchm-lkh-lkh-tsh-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0004",
+      "title": "לך לך תשעג"
+    },
+    "dchm-lkh-lkh-tshp": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "לך לך תשפ"
+    },
+    "dchm-mkts-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "מקץ תשעא"
+    },
+    "dchm-mpth-d-h-hkhmh-vym-hhkhmh-mhdvrh-m-vdkhnt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 422,
+      "shard": "shard-0004",
+      "title": "מפתח דעה חכמה וים החכמה מהדורה מעודכנת"
+    },
+    "dchm-mshptym-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "משפטים תשעא"
+    },
+    "dchm-mshptym-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "משפטים תשעב"
+    },
+    "dchm-mtvt-ms-y-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "מטות מסעי תשעב"
+    },
+    "dchm-mtvt-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "מטות תשעא"
+    },
+    "dchm-nh-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 15,
+      "shard": "shard-0004",
+      "title": "נח תשעב"
+    },
+    "dchm-nh-tshp": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "נח תשפ"
+    },
+    "dchm-nh-tshsz": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "נח תשסז"
+    },
+    "dchm-nsha-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "נשא תשעא"
+    },
+    "dchm-nsha-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0004",
+      "title": "נשא תשעב"
+    },
+    "dchm-nsha-tsh-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "נשא תשעג"
+    },
+    "dchm-prsht-ahry-kdvshym-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת אחרי קדושים, תשסז, עברית"
+    },
+    "dchm-prsht-amvr-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0004",
+      "title": "פרשת אמור, תשסח, עברית"
+    },
+    "dchm-prsht-amvr-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "פרשת אמור, תשסט, עברית"
+    },
+    "dchm-prsht-amvr-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת אמור, תשסז, עברית"
+    },
+    "dchm-prsht-ba-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת בא, תשסח, עברית"
+    },
+    "dchm-prsht-ba-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת בא, תשסט, עברית"
+    },
+    "dchm-prsht-ba-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת בא, תשסז, עברית"
+    },
+    "dchm-prsht-bh-lvtkh-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת בהעלותך, תשסח, עברית"
+    },
+    "dchm-prsht-bh-lvtkh-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת בהעלותך, תשסט, עברית"
+    },
+    "dchm-prsht-bh-lvtkh-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת בהעלותך, תשסז, עברית"
+    },
+    "dchm-prsht-bhr-bhvkvty-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "פרשת בהר בחוקותי, תשסט, עברית"
+    },
+    "dchm-prsht-bhr-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת בהר, תשסח, עברית"
+    },
+    "dchm-prsht-bhr-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת בהר, תשסז, עברית"
+    },
+    "dchm-prsht-bhvkvty-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת בחוקותי, תשסז, עברית"
+    },
+    "dchm-prsht-blk-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת בלק, תשסח, עברית"
+    },
+    "dchm-prsht-blk-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת בלק, תשסט, עברית"
+    },
+    "dchm-prsht-blk-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת בלק, תשסז, עברית"
+    },
+    "dchm-prsht-bmdbr-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת במדבר, תשסט, עברית"
+    },
+    "dchm-prsht-bmdbr-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת במדבר, תשסז, עברית"
+    },
+    "dchm-prsht-brashyt-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת בראשית, תשסח, עברית"
+    },
+    "dchm-prsht-brashyt-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "פרשת בראשית, תשסט, עברית"
+    },
+    "dchm-prsht-brashyt-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת בראשית, תשסז, עברית"
+    },
+    "dchm-prsht-bshlh-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת בשלח, תשסח, עברית"
+    },
+    "dchm-prsht-bshlh-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "פרשת בשלח, תשסט, עברית"
+    },
+    "dchm-prsht-bshlh-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "פרשת בשלח, תשסז, עברית"
+    },
+    "dchm-prsht-dbrym-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת דברים, תשסט, עברית"
+    },
+    "dchm-prsht-dbrym-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת דברים, תשסז, עברית"
+    },
+    "dchm-prsht-hazynv-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "פרשת האזינו, תשסז, עברית"
+    },
+    "dchm-prsht-hazynv-yvm-khypvr-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת האזינו - יום כיפור, תשסח, עברית"
+    },
+    "dchm-prsht-hvkt-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת חוקת, תשסח, עברית"
+    },
+    "dchm-prsht-hvkt-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת חוקת, תשסט, עברית"
+    },
+    "dchm-prsht-hvkt-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת חוקת, תשסז, עברית"
+    },
+    "dchm-prsht-hyy-shrh-tsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת חיי שרה, תשע, עברית"
+    },
+    "dchm-prsht-hyy-shrh-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת חיי שרה, תשסח, עברית"
+    },
+    "dchm-prsht-hyy-shrh-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "פרשת חיי שרה, תשסט, עברית"
+    },
+    "dchm-prsht-hyy-shrh-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 18,
+      "shard": "shard-0004",
+      "title": "פרשת חיי שרה, תשסז, עברית"
+    },
+    "dchm-prsht-kb-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת עקב, תשסח, עברית"
+    },
+    "dchm-prsht-kb-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת עקב, תשסט, עברית"
+    },
+    "dchm-prsht-kb-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת עקב, תשסז, עברית"
+    },
+    "dchm-prsht-kdvshym-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "פרשת קדושים, תשסח, עברית"
+    },
+    "dchm-prsht-khy-tbva-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת כי תבוא, תשסז, עברית"
+    },
+    "dchm-prsht-khy-tsha-prh-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת כי תשא - פרה, תשסט, עברית"
+    },
+    "dchm-prsht-khy-tsha-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "פרשת כי תשא, תשסז, עברית"
+    },
+    "dchm-prsht-khy-ttsa-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת כי תצא, תשסח, עברית"
+    },
+    "dchm-prsht-khy-ttsa-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת כי תצא, תשסט, עברית"
+    },
+    "dchm-prsht-khy-ttsa-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת כי תצא, תשסז, עברית"
+    },
+    "dchm-prsht-krh-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת קרח, תשסח, עברית"
+    },
+    "dchm-prsht-krh-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת קרח, תשסט, עברית"
+    },
+    "dchm-prsht-krh-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת קרח, תשסז, עברית"
+    },
+    "dchm-prsht-lkh-lkh-tsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת לך לך, תשע, עברית"
+    },
+    "dchm-prsht-lkh-lkh-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת לך לך, תשסח, עברית"
+    },
+    "dchm-prsht-lkh-lkh-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "פרשת לך לך, תשסט, עברית"
+    },
+    "dchm-prsht-lkh-lkh-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 17,
+      "shard": "shard-0004",
+      "title": "פרשת לך לך, תשסז, עברית"
+    },
+    "dchm-prsht-mkts-hnvkhh-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "פרשת מקץ - חנוכה, תשסח, עברית"
+    },
+    "dchm-prsht-mkts-hnvkhh-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 38,
+      "shard": "shard-0004",
+      "title": "פרשת מקץ - חנוכה, תשסז, עברית"
+    },
+    "dchm-prsht-mkts-tsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת מקץ, תשע, עברית"
+    },
+    "dchm-prsht-mkts-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "פרשת מקץ, תשסט, עברית"
+    },
+    "dchm-prsht-mshptym-shklym-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0004",
+      "title": "פרשת משפטים - שקלים, תשסט, עברית"
+    },
+    "dchm-prsht-mshptym-tsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת משפטים, תשע, עברית"
+    },
+    "dchm-prsht-mshptym-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "פרשת משפטים, תשסח, עברית"
+    },
+    "dchm-prsht-mshptym-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת משפטים, תשסז, עברית"
+    },
+    "dchm-prsht-mtsvr-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת מצורע, תשסז, עברית"
+    },
+    "dchm-prsht-mtvt-ms-y-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת מטות מסעי, תשסח, עברית"
+    },
+    "dchm-prsht-mtvt-ms-y-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת מטות מסעי, תשסט, עברית"
+    },
+    "dchm-prsht-mtvt-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת מטות, תשסז, עברית"
+    },
+    "dchm-prsht-nh-tsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת נח, תשע, עברית"
+    },
+    "dchm-prsht-nh-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת נח, תשסח, עברית"
+    },
+    "dchm-prsht-nh-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "פרשת נח, תשסט, עברית"
+    },
+    "dchm-prsht-nsha-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת נשא, תשסט, עברית"
+    },
+    "dchm-prsht-nsha-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת נשא, תשסז, עברית"
+    },
+    "dchm-prsht-ntsbym-vylkh-nsy-h-ltsdyk-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "פרשת נצבים וילך - נסיעה לצדיק, תשסז, עברית"
+    },
+    "dchm-prsht-pkvdy-shklym-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת פקודי - שקלים, תשסז, עברית"
+    },
+    "dchm-prsht-pnhs-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת פנחס, תשסט, עברית"
+    },
+    "dchm-prsht-pnhs-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת פנחס, תשסז, עברית"
+    },
+    "dchm-prsht-rah-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת ראה, תשסט, עברית"
+    },
+    "dchm-prsht-rah-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת ראה, תשסז, עברית"
+    },
+    "dchm-prsht-shlh-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת שלח, תשסח, עברית"
+    },
+    "dchm-prsht-shlh-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת שלח, תשסט, עברית"
+    },
+    "dchm-prsht-shlh-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת שלח, תשסז, עברית"
+    },
+    "dchm-prsht-shmvt-tsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "פרשת שמות, תשע, עברית"
+    },
+    "dchm-prsht-shmvt-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת שמות, תשסח, עברית"
+    },
+    "dchm-prsht-shmvt-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0004",
+      "title": "פרשת שמות, תשסט, עברית"
+    },
+    "dchm-prsht-shmyny-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת שמיני, תשסז, עברית"
+    },
+    "dchm-prsht-shvptym-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת שופטים, תשסז, עברית"
+    },
+    "dchm-prsht-trvmh-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0004",
+      "title": "פרשת תרומה, תשסח, עברית"
+    },
+    "dchm-prsht-trvmh-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת תרומה, תשסט, עברית"
+    },
+    "dchm-prsht-trvmh-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת תרומה, תשסז, עברית"
+    },
+    "dchm-prsht-tsv-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת צו, תשסז, עברית"
+    },
+    "dchm-prsht-ttsvh-zkhvr-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת תצוה - זכור, תשסט, עברית"
+    },
+    "dchm-prsht-tvldvt-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0004",
+      "title": "פרשת תולדות, תשסט, עברית"
+    },
+    "dchm-prsht-tvldvt-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 18,
+      "shard": "shard-0004",
+      "title": "פרשת תולדות, תשסז, עברית"
+    },
+    "dchm-prsht-tzry-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "פרשת תזריע, תשסח, עברית"
+    },
+    "dchm-prsht-tzry-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת תזריע, תשסז, עברית"
+    },
+    "dchm-prsht-vara-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת וארא, תשסח, עברית"
+    },
+    "dchm-prsht-vara-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "פרשת וארא, תשסט, עברית"
+    },
+    "dchm-prsht-vara-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת וארא, תשסז, עברית"
+    },
+    "dchm-prsht-vathnn-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת ואתחנן, תשסח, עברית"
+    },
+    "dchm-prsht-vathnn-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת ואתחנן, תשסט, עברית"
+    },
+    "dchm-prsht-vathnn-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת ואתחנן, תשסז, עברית"
+    },
+    "dchm-prsht-vygsh-tsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "פרשת ויגש, תשע, עברית"
+    },
+    "dchm-prsht-vygsh-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת ויגש, תשסח, עברית"
+    },
+    "dchm-prsht-vygsh-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 15,
+      "shard": "shard-0004",
+      "title": "פרשת ויגש, תשסט, עברית"
+    },
+    "dchm-prsht-vygsh-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת ויגש, תשסז, עברית"
+    },
+    "dchm-prsht-vyhy-tsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "פרשת ויחי, תשע, עברית"
+    },
+    "dchm-prsht-vyhy-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת ויחי, תשסח, עברית"
+    },
+    "dchm-prsht-vyhy-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0004",
+      "title": "פרשת ויחי, תשסט, עברית"
+    },
+    "dchm-prsht-vyhy-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 18,
+      "shard": "shard-0004",
+      "title": "פרשת ויחי, תשסז, עברית"
+    },
+    "dchm-prsht-vykhl-pkvdy-hhvdsh-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת ויקהל פקודי - החודש, תשסט, עברית"
+    },
+    "dchm-prsht-vykhl-pkvdy-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "פרשת ויקהל פקודי, תשסח, עברית"
+    },
+    "dchm-prsht-vykhl-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 18,
+      "shard": "shard-0004",
+      "title": "פרשת ויקהל, תשסז, עברית"
+    },
+    "dchm-prsht-vykra-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת ויקרא, תשסח, עברית"
+    },
+    "dchm-prsht-vykra-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת ויקרא, תשסט, עברית"
+    },
+    "dchm-prsht-vykra-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "פרשת ויקרא, תשסז, עברית"
+    },
+    "dchm-prsht-vylkh-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת וילך, תשסז, עברית"
+    },
+    "dchm-prsht-vyra-tsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פרשת וירא, תשע, עברית"
+    },
+    "dchm-prsht-vyra-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת וירא, תשסח, עברית"
+    },
+    "dchm-prsht-vyra-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 16,
+      "shard": "shard-0004",
+      "title": "פרשת וירא, תשסט, עברית"
+    },
+    "dchm-prsht-vyra-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 18,
+      "shard": "shard-0004",
+      "title": "פרשת וירא, תשסז, עברית"
+    },
+    "dchm-prsht-vyshb-tsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת וישב, תשע, עברית"
+    },
+    "dchm-prsht-vyshb-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת וישב, תשסח, עברית"
+    },
+    "dchm-prsht-vyshb-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0004",
+      "title": "פרשת וישב, תשסט, עברית"
+    },
+    "dchm-prsht-vyshb-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת וישב, תשסז, עברית"
+    },
+    "dchm-prsht-vyshlh-tsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת וישלח, תשע, עברית"
+    },
+    "dchm-prsht-vyshlh-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת וישלח, תשסח, עברית"
+    },
+    "dchm-prsht-vyshlh-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0004",
+      "title": "פרשת וישלח, תשסט, עברית"
+    },
+    "dchm-prsht-vyshlh-tshsz-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 20,
+      "shard": "shard-0004",
+      "title": "פרשת וישלח, תשסז, עברית"
+    },
+    "dchm-prsht-vytsa-tsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת ויצא, תשע, עברית"
+    },
+    "dchm-prsht-vytsa-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת ויצא, תשסח, עברית"
+    },
+    "dchm-prsht-vytsa-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0004",
+      "title": "פרשת ויצא, תשסט, עברית"
+    },
+    "dchm-prsht-ytrv-tshsh-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "פרשת יתרו, תשסח, עברית"
+    },
+    "dchm-prsht-ytrv-tshst-bryt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פרשת יתרו, תשסט, עברית"
+    },
+    "dchm-pynhs-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "פינחס תשעא"
+    },
+    "dchm-pynhs-tsh-b-la-m-vmd": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "פינחס תשעב לא מעומד"
+    },
+    "dchm-shlh-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "שלח תשעא"
+    },
+    "dchm-shlh-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "שלח תשעב"
+    },
+    "dchm-shmvt-hlk-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 345,
+      "shard": "shard-0004",
+      "title": "שמות חלק א"
+    },
+    "dchm-shmvt-hlk-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 292,
+      "shard": "shard-0004",
+      "title": "שמות חלק ב"
+    },
+    "dchm-shmvt-hlk-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 349,
+      "shard": "shard-0004",
+      "title": "שמות חלק ג"
+    },
+    "dchm-shmvt-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "שמות תשעא"
+    },
+    "dchm-shmvt-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 15,
+      "shard": "shard-0004",
+      "title": "שמות תשעב"
+    },
+    "dchm-shmyny-tsh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "שמיני תשע"
+    },
+    "dchm-spr-d-h-hkhmh-lnpshkh-tshsh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 568,
+      "shard": "shard-0004",
+      "title": "ספר דעה חכמה לנפשך תשסה"
+    },
+    "dchm-spr-d-h-hkhmh-lnpshkh-tshsv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 532,
+      "shard": "shard-0004",
+      "title": "ספר דעה חכמה לנפשך תשסו"
+    },
+    "dchm-trvmh-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "תרומה תשעא"
+    },
+    "dchm-trvmh-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "תרומה תשעב"
+    },
+    "dchm-tsv-tsh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "צו תשע"
+    },
+    "dchm-tsv-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "צו תשעב"
+    },
+    "dchm-ttsvh-tshsh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "תצוה תשסח"
+    },
+    "dchm-tvldvt-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "תולדות תשעא"
+    },
+    "dchm-tvldvt-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "תולדות תשעב"
+    },
+    "dchm-tvldvt-tsh-t": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "תולדות תשעט"
+    },
+    "dchm-tzry-mtsvr-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "תזריע מצורע תשעב"
+    },
+    "dchm-tzry-mtsvr-tshst": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "תזריע מצורע תשסט"
+    },
+    "dchm-vara-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "וארא תשעא"
+    },
+    "dchm-vara-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 15,
+      "shard": "shard-0004",
+      "title": "וארא תשעב"
+    },
+    "dchm-vygsh-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "ויגש תשעא"
+    },
+    "dchm-vygsh-tsh-z": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "ויגש תשעז"
+    },
+    "dchm-vyhy-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0004",
+      "title": "ויחי תשעא"
+    },
+    "dchm-vyhy-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 19,
+      "shard": "shard-0004",
+      "title": "ויחי תשעב"
+    },
+    "dchm-vyhy-tsh-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "ויחי תשעג"
+    },
+    "dchm-vykhl-pkvdy-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "ויקהל פקודי תשעב"
+    },
+    "dchm-vykhl-pkvdy-tsh-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "ויקהל פקודי תשעג"
+    },
+    "dchm-vykhl-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "ויקהל תשעא"
+    },
+    "dchm-vykra-hlk-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 418,
+      "shard": "shard-0004",
+      "title": "ויקרא חלק א"
+    },
+    "dchm-vykra-hlk-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 387,
+      "shard": "shard-0004",
+      "title": "ויקרא חלק ב"
+    },
+    "dchm-vykra-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 5,
+      "shard": "shard-0004",
+      "title": "ויקרא תשעא"
+    },
+    "dchm-vykra-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "ויקרא תשעב"
+    },
+    "dchm-vyra-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0004",
+      "title": "וירא תשעב"
+    },
+    "dchm-vyra-tsh-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0004",
+      "title": "וירא תשעג"
+    },
+    "dchm-vyshb-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "וישב תשעא"
+    },
+    "dchm-vyshlh-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "וישלח תשעא"
+    },
+    "dchm-vyshlh-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0004",
+      "title": "וישלח תשעב"
+    },
+    "dchm-vytsa-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0004",
+      "title": "ויצא תשעא"
+    },
+    "dchm-vytsa-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0004",
+      "title": "ויצא תשעב"
+    },
+    "dchm-vytsa-tsh-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 16,
+      "shard": "shard-0004",
+      "title": "ויצא תשעג"
+    },
+    "dchm-ytrv-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "יתרו תשעא"
+    },
+    "dchm-ytrv-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 18,
+      "shard": "shard-0004",
+      "title": "יתרו תשעב"
     },
     "divrei-chachamim-bnachas-b": {
       "author": "Rav Kluger",
@@ -77,16 +1475,16 @@
     "hbynny-vahyh-shmvt": {
       "author": "Rav Kluger",
       "page_count": 967,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "הבינני ואחיה - שמות",
-      "r2": "bucket1"
+      "title": "הבינני ואחיה - שמות"
     },
     "hgdh-shl-psh-bny-bkhvry-yshral": {
       "author": "Rav Kluger",
       "page_count": 562,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "הגדה של פסח - בני בכורי ישראל",
-      "r2": "bucket1"
+      "title": "הגדה של פסח - בני בכורי ישראל"
     },
     "krbh-al-npshy": {
       "author": "Rav Kluger",
@@ -103,58 +1501,58 @@
     "mkhvn-shbtkh": {
       "author": "Rav Kluger",
       "page_count": 907,
+      "r2": "bucket1",
       "shard": "shard-0001",
-      "title": "מכון שבתך",
-      "r2": "bucket1"
+      "title": "מכון שבתך"
     },
     "mkhvn-shbtkh-prk-shyrh-prk-g-vd": {
       "author": "Rav Kluger",
       "page_count": 756,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "מכון שבתך - פרק שירה פרק ג_ וד_",
-      "r2": "bucket1"
+      "title": "מכון שבתך - פרק שירה פרק ג_ וד_"
     },
     "mkhvn-shbtkh-thrvt-nynym-shvnym": {
       "author": "Rav Kluger",
       "page_count": 808,
+      "r2": "bucket1",
       "shard": "shard-0001",
-      "title": "מכון שבתך- טהרות - ענינים שונים",
-      "r2": "bucket1"
+      "title": "מכון שבתך- טהרות - ענינים שונים"
     },
     "mkhvn-shbtkh-tshry": {
       "author": "Rav Kluger",
       "page_count": 723,
+      "r2": "bucket1",
       "shard": "shard-0001",
-      "title": "מכון שבתך - תשרי",
-      "r2": "bucket1"
+      "title": "מכון שבתך - תשרי"
     },
     "mlvkh-rash-hshnh-hlk-a": {
       "author": "Rav Kluger",
       "page_count": 540,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "מלוך - ראש השנה חלק א_",
-      "r2": "bucket1"
+      "title": "מלוך - ראש השנה חלק א_"
     },
     "mlvkh-rash-hshnh-hlk-b": {
       "author": "Rav Kluger",
       "page_count": 486,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "מלוך - ראש השנה חלק ב",
-      "r2": "bucket1"
+      "title": "מלוך - ראש השנה חלק ב"
     },
     "mrpa-lshvn": {
       "author": "Rav Kluger",
       "page_count": 633,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "מרפא לשון",
-      "r2": "bucket1"
+      "title": "מרפא לשון"
     },
     "my-soul-desire-1": {
       "author": "Rav Kluger",
       "page_count": 416,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "My soul desire 1",
-      "r2": "bucket1"
+      "title": "My soul desire 1"
     },
     "my-soul-desire-2": {
       "author": "Rav Kluger",
@@ -177,9 +1575,9 @@
     "nplavtykh-ashyhh": {
       "author": "Rav Kluger",
       "page_count": 648,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "נפלאותיך אשיחה",
-      "r2": "bucket1"
+      "title": "נפלאותיך אשיחה"
     },
     "nr-lrgly-hnvkhh": {
       "author": "Rav Kluger",
@@ -190,121 +1588,739 @@
     "nr-lrgly-hnvkhh-hlk-b": {
       "author": "Rav Kluger",
       "page_count": 681,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "נר לרגלי - חנוכה חלק ב",
-      "r2": "bucket1"
+      "title": "נר לרגלי - חנוכה חלק ב"
     },
     "nzr-yshral-a": {
       "author": "Rav Kluger",
       "page_count": 720,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "נזר ישראל - א",
-      "r2": "bucket1"
+      "title": "נזר ישראל - א"
     },
     "nzr-yshral-b": {
       "author": "Rav Kluger",
       "page_count": 471,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "נזר ישראל - ב",
-      "r2": "bucket1"
+      "title": "נזר ישראל - ב"
     },
     "nzr-yshral-d": {
       "author": "Rav Kluger",
       "page_count": 857,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "נזר ישראל - ד",
-      "r2": "bucket1"
+      "title": "נזר ישראל - ד"
     },
     "nzr-yshral-g": {
       "author": "Rav Kluger",
       "page_count": 761,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "נזר ישראל - ג",
-      "r2": "bucket1"
+      "title": "נזר ישראל - ג"
     },
     "nzr-yshral-nyshvayn": {
       "author": "Rav Kluger",
       "page_count": 526,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "נזר ישראל - נישואין",
-      "r2": "bucket1"
+      "title": "נזר ישראל - נישואין"
     },
     "rb-hsd-sypvry-m-shyvt-hlk-a": {
       "author": "Rav Kluger",
       "page_count": 443,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "רב חסד - סיפורי מעשיות חלק א_",
-      "r2": "bucket1"
+      "title": "רב חסד - סיפורי מעשיות חלק א_"
     },
     "rb-hsd-sypvry-m-shyvt-hlk-b": {
       "author": "Rav Kluger",
       "page_count": 445,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "רב חסד - סיפורי מעשיות חלק ב_",
-      "r2": "bucket1"
+      "title": "רב חסד - סיפורי מעשיות חלק ב_"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh": {
       "author": "Rav Mottel",
       "page_count": 1075,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "אוצר גליוני דברי תורה סטיטשין - תש_ע",
-      "r2": "bucket1"
+      "title": "אוצר גליוני דברי תורה סטיטשין - תש_ע"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-a": {
       "author": "Rav Mottel",
       "page_count": 1135,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "אוצר גליוני דברי תורה סטיטשין - תשע_א_",
-      "r2": "bucket1"
+      "title": "אוצר גליוני דברי תורה סטיטשין - תשע_א_"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-b": {
       "author": "Rav Mottel",
       "page_count": 1128,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ב_",
-      "r2": "bucket1"
+      "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ב_"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-d": {
       "author": "Rav Mottel",
       "page_count": 1407,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ד_",
-      "r2": "bucket1"
+      "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ד_"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-g": {
       "author": "Rav Mottel",
       "page_count": 1344,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ג_",
-      "r2": "bucket1"
+      "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ג_"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshs-t": {
       "author": "Rav Mottel",
       "page_count": 709,
+      "r2": "bucket1",
       "shard": "shard-0002",
-      "title": "אוצר גליוני דברי תורה סטיטשין - תשס_ט",
-      "r2": "bucket1"
+      "title": "אוצר גליוני דברי תורה סטיטשין - תשס_ט"
     },
     "rmt-kvbts-shy-vry-lkvty-mvhr-n": {
       "author": "Rav Mottel",
       "page_count": 316,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "קובץ שיעורי לקוטי מוהר_ן",
-      "r2": "bucket1"
+      "title": "קובץ שיעורי לקוטי מוהר_ן"
+    },
+    "shonim-1my-hd-t-shv-avrh-hyym-symn-rm": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 154,
+      "shard": "shard-0004",
+      "title": "1מי הדעת, שוע אורח חיים סימן רמ"
+    },
+    "shonim-2my-hd-t-hsydvt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 34,
+      "shard": "shard-0004",
+      "title": "2מי הדעת, חסידות"
+    },
+    "shonim-avtsrvt-hyym-tshsh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 94,
+      "shard": "shard-0004",
+      "title": "אוצרות חיים, תשסח"
+    },
+    "shonim-avtsrvt-hyym-tshsv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 44,
+      "shard": "shard-0004",
+      "title": "אוצרות חיים, תשסו"
+    },
+    "shonim-avtsrvt-hyym-tshsz": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 29,
+      "shard": "shard-0004",
+      "title": "אוצרות חיים, תשסז"
+    },
+    "shonim-drkh-hyhvd-hlk-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 47,
+      "shard": "shard-0004",
+      "title": "דרך היחוד חלק א"
+    },
+    "shonim-drkh-hyhvd-hlk-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 46,
+      "shard": "shard-0004",
+      "title": "דרך היחוד חלק ב"
+    },
+    "shonim-drkh-hyhvd-hlk-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 36,
+      "shard": "shard-0004",
+      "title": "דרך היחוד חלק ג"
+    },
+    "shonim-lkhthylh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 59,
+      "shard": "shard-0004",
+      "title": "לכתחילה"
+    },
+    "shonim-lkt-bryt-mnvhh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 290,
+      "shard": "shard-0004",
+      "title": "לקט ברית מנוחה"
+    },
+    "shonim-mamr-vhamt-vhshlvm-ahbv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 97,
+      "shard": "shard-0004",
+      "title": "מאמר והאמת והשלום אהבו -"
+    },
+    "shonim-mdrsh-hrybsh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 316,
+      "shard": "shard-0004",
+      "title": "מדרש הריבש"
+    },
+    "shonim-mskht-tsytsyt-m-byavr-ym-hhkhmh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 128,
+      "shard": "shard-0004",
+      "title": "מסכת ציצית עם ביאור ים החכמה"
+    },
+    "shonim-ntyb-hyym-1-22": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 211,
+      "shard": "shard-0004",
+      "title": "נתיב חיים 1_22"
+    },
+    "shonim-nyn-br-mtsvh-dh-l-khy-ttsa-tsh-h": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 28,
+      "shard": "shard-0004",
+      "title": "ענין בר מצוה (דח_ל כי תצא תשע_ה)"
+    },
+    "shonim-pnymyvt-hshs-mskht-ndrym": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 73,
+      "shard": "shard-0004",
+      "title": "פנימיות השס מסכת נדרים"
+    },
+    "shonim-sharyt-y-kb-brkhvt-tv-tbt-d1": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 452,
+      "shard": "shard-0004",
+      "title": "שארית יעקב-ברכות טו טבת ע_ד1"
+    },
+    "shonim-shvt-ym-hhkhmh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 400,
+      "shard": "shard-0004",
+      "title": "שות ים החכמה"
+    },
+    "shonim-shy-vry-avtsrvt-hyym-tsh-z": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 102,
+      "shard": "shard-0004",
+      "title": "שיעורי אוצרות חיים תשע_ז"
+    },
+    "shonim-shy-vry-tvrt-hkhm-a-sb-hsr-symn-nh-htvkh2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 327,
+      "shard": "shard-0004",
+      "title": "שיעורי תורת חכם א-סב (חסר סימן נח) חתוך2"
+    },
+    "shonim-shyhvt-hrn-k-d": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קעד"
+    },
+    "shonim-shyhvt-hrn-k-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קעג"
+    },
+    "shonim-shyhvt-hrn-k-h": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קעה"
+    },
+    "shonim-shyhvt-hrn-k-h-dup2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קעח"
+    },
+    "shonim-shyhvt-hrn-k-k-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קע-קעא"
+    },
+    "shonim-shyhvt-hrn-kkh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קכ"
+    },
+    "shonim-shyhvt-hrn-kkh-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קכ II"
+    },
+    "shonim-shyhvt-hrn-kkha": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קכא"
+    },
+    "shonim-shyhvt-hrn-kkha-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קכא II"
+    },
+    "shonim-shyhvt-hrn-kkhd": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קכד"
+    },
+    "shonim-shyhvt-hrn-kkhh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קכה"
+    },
+    "shonim-shyhvt-hrn-kkhh-dup2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קכח"
+    },
+    "shonim-shyhvt-hrn-kkht": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קכט"
+    },
+    "shonim-shyhvt-hrn-kkhv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 5,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קכו"
+    },
+    "shonim-shyhvt-hrn-kkhv-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קכו II"
+    },
+    "shonim-shyhvt-hrn-kkhz": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קכז"
+    },
+    "shonim-shyhvt-hrn-kl": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קל"
+    },
+    "shonim-shyhvt-hrn-kl-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קל II"
+    },
+    "shonim-shyhvt-hrn-klb": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קלב"
+    },
+    "shonim-shyhvt-hrn-kld": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קלד"
+    },
+    "shonim-shyhvt-hrn-klg": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קלג"
+    },
+    "shonim-shyhvt-hrn-klh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קלה"
+    },
+    "shonim-shyhvt-hrn-klh-dup2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קלח"
+    },
+    "shonim-shyhvt-hrn-klt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קלט"
+    },
+    "shonim-shyhvt-hrn-klv-klz": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קלו-קלז"
+    },
+    "shonim-shyhvt-hrn-km": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קמ"
+    },
+    "shonim-shyhvt-hrn-km-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קמ II"
+    },
+    "shonim-shyhvt-hrn-kmd": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קמד"
+    },
+    "shonim-shyhvt-hrn-kmg": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קמג"
+    },
+    "shonim-shyhvt-hrn-kmh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קמח"
+    },
+    "shonim-shyhvt-hrn-kmt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קמט"
+    },
+    "shonim-shyhvt-hrn-kmv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קמו"
+    },
+    "shonim-shyhvt-hrn-kmz": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קמז"
+    },
+    "shonim-shyhvt-hrn-kn": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קנ"
+    },
+    "shonim-shyhvt-hrn-kna": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קנא"
+    },
+    "shonim-shyhvt-hrn-knb": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קנב"
+    },
+    "shonim-shyhvt-hrn-knd": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קנד"
+    },
+    "shonim-shyhvt-hrn-kng": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קנג"
+    },
+    "shonim-shyhvt-hrn-knh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קנח"
+    },
+    "shonim-shyhvt-hrn-knh-dup2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קנה"
+    },
+    "shonim-shyhvt-hrn-knh-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קנח II"
+    },
+    "shonim-shyhvt-hrn-knt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קנט"
+    },
+    "shonim-shyhvt-hrn-knv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קנו"
+    },
+    "shonim-shyhvt-hrn-knvv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קנוו"
+    },
+    "shonim-shyhvt-hrn-knz": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קנז"
+    },
+    "shonim-shyhvt-hrn-ks": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קס"
+    },
+    "shonim-shyhvt-hrn-ksa-ksb": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קסא-קסב"
+    },
+    "shonim-shyhvt-hrn-ksd": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קסד"
+    },
+    "shonim-shyhvt-hrn-ksg": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קסג"
+    },
+    "shonim-shyhvt-hrn-kst": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קסט"
+    },
+    "shonim-shyhvt-hrn-ksv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קסו"
+    },
+    "shonim-shyhvt-hrn-ksz": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קסז"
+    },
+    "shonim-shyhvt-hrn-ktsb": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קצב"
+    },
+    "shonim-shyhvt-hrn-ky-h": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קי-ה"
+    },
+    "shonim-shyhvt-hrn-kyb": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיב"
+    },
+    "shonim-shyhvt-hrn-kyd": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיד"
+    },
+    "shonim-shyhvt-hrn-kyd-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיד II"
+    },
+    "shonim-shyhvt-hrn-kyg": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיג"
+    },
+    "shonim-shyhvt-hrn-kyg-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיג II"
+    },
+    "shonim-shyhvt-hrn-kyh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיח"
+    },
+    "shonim-shyhvt-hrn-kyh-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיח II"
+    },
+    "shonim-shyhvt-hrn-kyt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיט"
+    },
+    "shonim-shyhvt-hrn-kyt-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיט II"
+    },
+    "shonim-shyhvt-hrn-kyv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיו"
+    },
+    "shonim-shyhvt-hrn-kyv-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיו II"
+    },
+    "shonim-shyhvt-hrn-kyz": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיז"
+    },
+    "shonim-shyhvt-hrn-kyz-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0004",
+      "title": "שיחות הרן קיז II"
+    },
+    "shonim-shyhvt-hrn-mz": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0004",
+      "title": "שיחות הרן מז"
+    },
+    "shonim-shyhvt-hrn-pv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0004",
+      "title": "שיחות הרן פו"
+    },
+    "shonim-shyhvt-hrn-r": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן ר"
+    },
+    "shonim-shyhvt-hrn-rg": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 5,
+      "shard": "shard-0004",
+      "title": "שיחות הרן רג"
+    },
+    "shonim-shyhvt-hrn-rkh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן רכ"
+    },
+    "shonim-shyhvt-hrn-rlg": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן רלג"
+    },
+    "shonim-shyhvt-hrn-tsa": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן צא"
+    },
+    "shonim-shyhvt-hrn-tsb": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0004",
+      "title": "שיחות הרן צב"
+    },
+    "shonim-shyhvt-hrn-tsh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 5,
+      "shard": "shard-0004",
+      "title": "שיחות הרן צח"
+    },
+    "shonim-shyhvt-hrn-tst": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 2,
+      "shard": "shard-0004",
+      "title": "שיחות הרן צט"
+    },
+    "shonim-shyhvt-hrn-tsz": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0004",
+      "title": "שיחות הרן צז"
+    },
+    "shonim-shyhvt-hrn-yh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 3,
+      "shard": "shard-0004",
+      "title": "שיחות הרן יח"
+    },
+    "shonim-spr-sharyt-y-kb-mgylh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 510,
+      "shard": "shard-0004",
+      "title": "ספר שארית יעקב-מגילה"
+    },
+    "shonim-tnya1": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 43,
+      "shard": "shard-0005",
+      "title": "תניא1"
+    },
+    "shonim-tnya2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 112,
+      "shard": "shard-0005",
+      "title": "תניא2"
+    },
+    "shonim-ym-hhkhmh-hlkhvt-tpylyn-tshs-z": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 306,
+      "shard": "shard-0005",
+      "title": "ים החכמה - הלכות תפילין (תשס_ז)"
     },
     "shrbyt-hzhb": {
       "author": "Rav Kluger",
       "page_count": 643,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "שרביט הזהב",
-      "r2": "bucket1"
+      "title": "שרביט הזהב"
     },
     "shyhh-bhvkykh-brashyt-hlk-g": {
       "author": "Rav Kluger",
       "page_count": 839,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "שיחה בחוקיך - בראשית חלק ג",
-      "r2": "bucket1"
+      "title": "שיחה בחוקיך - בראשית חלק ג"
     },
     "sypvry-m-shyvt-m-shh-z-p-rb-hsd": {
       "author": "Rav Kluger",
@@ -312,19 +2328,1063 @@
       "shard": "shard-0004",
       "title": "סיפורי מעשיות מעשה ז - ע_פ רב חסד"
     },
+    "tlmd-alvl-rash-hshnh-tshp-h": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 152,
+      "shard": "shard-0005",
+      "title": "אלול, ראש השנה תשפ_ה"
+    },
+    "tlmd-avtsrvt-hyym-sh-r-h-ygvlym-byavr-bdrkh-bvdh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 84,
+      "shard": "shard-0005",
+      "title": "אוצרות חיים שער העיגולים - ביאור בדרך עבודה"
+    },
+    "tlmd-b-nyn-yvm-hhvph-vayrvsyn-vnyshvayn-bdrkh-hpsht-tsh-t-1": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 22,
+      "shard": "shard-0005",
+      "title": "בענין יום החופה ואירוסין ונישואין בדרך הפשט תשע_ט (1)"
+    },
+    "tlmd-b-nyn-yvm-hhvph-vsdr-ayrvsyn-vnyshvayn-vshmht-htn-vkhlh-1": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 17,
+      "shard": "shard-0005",
+      "title": "בענין יום החופה וסדר אירוסין ונישואין ושמחת חתן וכלה (1)"
+    },
+    "tlmd-b-yam-darkecha-avodas-hashem-nisyonos-and-difficulties": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0005",
+      "title": "B_Yam Darkecha Avodas Hashem - Nisyonos and Difficulties"
+    },
+    "tlmd-b-yam-darkecha-bittul": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 36,
+      "shard": "shard-0005",
+      "title": "B_Yam Darkecha - Bittul"
+    },
+    "tlmd-b-yam-darkecha-d-veykus": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 39,
+      "shard": "shard-0005",
+      "title": "B_Yam Darkecha - D_veykus"
+    },
+    "tlmd-b-yam-darkecha-katnus": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 68,
+      "shard": "shard-0005",
+      "title": "B_yam Darkecha - Katnus"
+    },
+    "tlmd-b-yam-darkecha-purim-english": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 50,
+      "shard": "shard-0005",
+      "title": "B_Yam Darkecha - Purim - English"
+    },
+    "tlmd-b-yam-darkecha-rochel-leah": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 144,
+      "shard": "shard-0005",
+      "title": "B_yam Darkecha - Rochel _ Leah"
+    },
+    "tlmd-b-yam-darkecha-rochel-leah-2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 144,
+      "shard": "shard-0005",
+      "title": "B_yam Darkecha - Rochel _ Leah (2)"
+    },
+    "tlmd-b-yam-darkecha-simcha": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 29,
+      "shard": "shard-0005",
+      "title": "B_Yam Darkecha - Simcha"
+    },
+    "tlmd-b-yam-darkecha-the-final-test": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 20,
+      "shard": "shard-0005",
+      "title": "B_Yam Darkecha - The Final Test"
+    },
+    "tlmd-b-yam-darkecha-the-secrets-to-finding-pleasure": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 19,
+      "shard": "shard-0005",
+      "title": "B_Yam Darkecha - The Secrets To Finding Pleasure"
+    },
+    "tlmd-barts-drkhkh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 22,
+      "shard": "shard-0005",
+      "title": "בארץ דרכך"
+    },
+    "tlmd-bym-drkhkh-byavr-nnv-hgdvl-shl-hrshsh-lshvbbym-bdrkh-bvdh-1": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 28,
+      "shard": "shard-0005",
+      "title": "בים דרכך ביאור עננו הגדול  של הרשש לשובבים בדרך עבודה (1)"
+    },
+    "tlmd-bym-drkhkh-hvph-vkydvshyn-mhdv-shnyh-alvl-p-d": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 104,
+      "shard": "shard-0005",
+      "title": "בים דרכך חופה וקידושין מהדו_ שניה אלול פ_ד"
+    },
+    "tlmd-bym-drkhkh-kblh-ymym-nvraym": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 110,
+      "shard": "shard-0005",
+      "title": "((בים-דרכך-קבלה-ימים נוראים))"
+    },
+    "tlmd-bym-drkhkh-kblh-ymym-nvraym-1": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 110,
+      "shard": "shard-0005",
+      "title": "בים-דרכך-קבלה-ימים נוראים (1)"
+    },
+    "tlmd-bym-drkhkh-l-avtsrvt-hyym-sh-r-tnta": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 104,
+      "shard": "shard-0005",
+      "title": "בים דרכך על אוצרות חיים שער טנתא"
+    },
+    "tlmd-bym-drkhkh-l-shbt-kvdsh-kvntrs": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 90,
+      "shard": "shard-0005",
+      "title": "בים דרכך על שבת קודש - קונטרס"
+    },
+    "tlmd-bym-drkhkh-mtb-brkhh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 58,
+      "shard": "shard-0005",
+      "title": "בים דרכך מטבע ברכה"
+    },
+    "tlmd-bym-drkhkh-psh-kblh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 67,
+      "shard": "shard-0005",
+      "title": "בים דרכך פסח קבלה"
+    },
+    "tlmd-bym-drkhkh-psh-psht": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 74,
+      "shard": "shard-0005",
+      "title": "בים דרכך פסח פשט"
+    },
+    "tlmd-bym-drkhkh-pvrym-kblh-tshp-a-yshn": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 34,
+      "shard": "shard-0005",
+      "title": "בים דרכך פורים קבלה תשפ_א (ישן)"
+    },
+    "tlmd-bym-drkhkh-pvrym-khh-ad-a-p-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 68,
+      "shard": "shard-0005",
+      "title": "בים דרכך פורים כח אד_א פ_ב"
+    },
+    "tlmd-bym-drkhkh-pvrym-psht": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 48,
+      "shard": "shard-0005",
+      "title": "בים דרכך פורים פשט"
+    },
+    "tlmd-bym-drkhkh-rash-hshnh-shyt-yvm-khypvr-rgyl-1": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 116,
+      "shard": "shard-0005",
+      "title": "בים דרכך ראש השנה. עשית.  יום כיפור  רגיל (1)"
+    },
+    "tlmd-bym-drkhkh-svkhvt-hvsh-nh-rbh-shmht-tvrh-1": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 60,
+      "shard": "shard-0005",
+      "title": "בים דרכך סוכות ,הושענה רבה, שמחת תורה (1)"
+    },
+    "tlmd-byn-hmtsryym-hdsh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 52,
+      "shard": "shard-0005",
+      "title": "בין המצריים חדש"
+    },
+    "tlmd-dbry-shlvm-vamt-pvrym-tshpa": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 293,
+      "shard": "shard-0005",
+      "title": "דברי שלום ואמת -פורים - תשפא"
+    },
+    "tlmd-drkhy-hnpshvt-rhl-vlah": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 104,
+      "shard": "shard-0005",
+      "title": "דרכי הנפשות - רחל ולאה"
+    },
+    "tlmd-entering-sea-of-wisdom": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 142,
+      "shard": "shard-0005",
+      "title": "Entering Sea of Wisdom"
+    },
+    "tlmd-hnvkhh-m-byavr-hrsh-sh-tshp-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 56,
+      "shard": "shard-0005",
+      "title": "חנוכה עם ביאור הרש_ש תשפ_א"
+    },
+    "tlmd-hnysyvn-hahrvn-1": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 16,
+      "shard": "shard-0005",
+      "title": "הניסיון האחרון (1)"
+    },
+    "tlmd-khrykhh-hvbrt-bym-drkhkh-hvph-vkydvshyn2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 1,
+      "shard": "shard-0005",
+      "title": "כריכה חוברת בים דרכך חופה וקידושין2"
+    },
+    "tlmd-kvntrs-hvspvt-lspr-khtr-tvrh-tsh-t": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 36,
+      "shard": "shard-0005",
+      "title": "קונטרס הוספות לספר כתר תורה - תשע_ט"
+    },
+    "tlmd-kvntrs-l-g-b-vmr": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 18,
+      "shard": "shard-0005",
+      "title": "קונטרס ל_ג בעומר"
+    },
+    "tlmd-kvntrs-mshvsh-htn-l-khlh-tshp-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 75,
+      "shard": "shard-0005",
+      "title": "קונטרס משוש חתן על כלה תשפ_א"
+    },
+    "tlmd-sdr-khvvnt-shb-brkhvt-htnym-mhdvra-tlytah-syvn-tsh-t-1": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 22,
+      "shard": "shard-0005",
+      "title": "סדר כוונת שבע ברכות חתנים מהדורא תליתאה סיון תשע_ט (1)"
+    },
+    "tlmd-sh-r-hkhvvnvt-vrsh-sh-pvrym-tshp-h": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 348,
+      "shard": "shard-0005",
+      "title": "שער הכוונות ורש_ש פורים תשפ_ה"
+    },
+    "tlmd-shbv-vt-kblh-lmyyl": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 28,
+      "shard": "shard-0005",
+      "title": "שבועות קבלה למייל"
+    },
+    "tlmd-shbv-vt-psht-lmyyl": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 45,
+      "shard": "shard-0005",
+      "title": "שבועות פשט למייל"
+    },
+    "tlmd-shovavim-kedusha-byam-darkecha": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 110,
+      "shard": "shard-0005",
+      "title": "Shovavim Kedusha Byam Darkecha"
+    },
+    "tlmd-shvbbym-tv-bshbt-psht": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 50,
+      "shard": "shard-0005",
+      "title": "שובבים טו בשבט  פשט"
+    },
+    "tlmd-spr-khtr-mlvkhh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 406,
+      "shard": "shard-0005",
+      "title": "ספר כתר מלוכה"
+    },
+    "tlmd-spr-khtr-tvrh-m-vmd-lhdpsh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 248,
+      "shard": "shard-0005",
+      "title": "ספר כתר תורה מעומד להדפסה"
+    },
+    "tlmd-svd-hphd-vhbthvn": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 34,
+      "shard": "shard-0005",
+      "title": "סוד הפחד והבטחון"
+    },
+    "tlmd-svd-ht-nvg-lhptsh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 40,
+      "shard": "shard-0005",
+      "title": "סוד התענוג להפצה"
+    },
+    "tlmd-tyh-ahavasyisroelpdf": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 22,
+      "shard": "shard-0005",
+      "title": "TYH_AhavasYisroelpdf"
+    },
+    "tlmd-tyh-teshuva": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 23,
+      "shard": "shard-0005",
+      "title": "TYH_Teshuva"
+    },
+    "tlmd-yhvd-hyrah-yhvd-hgn-svpy-yh-tmvz-tshpa": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 260,
+      "shard": "shard-0005",
+      "title": "יחוד היראה יחוד הגן סופי יח תמוז תשפא"
+    },
+    "trans-1-bereshit-2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 19,
+      "shard": "shard-0005",
+      "title": "1 BERESHIT 2"
+    },
+    "trans-1-ve-eleh-shemot-bnei-israel-y-estos-son-los-nombres-de-los-hijos": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 1,
+      "shard": "shard-0005",
+      "title": "1 Ve’eleh Shemot Bnei Israel…, Y éstos son los nombres de los hijos…"
+    },
+    "trans-2-noaj": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "2 Noaj"
+    },
+    "trans-2-vaera": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 4,
+      "shard": "shard-0005",
+      "title": "2 Vaerá"
+    },
+    "trans-3-leja-leja": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0005",
+      "title": "3 Leja Leja"
+    },
+    "trans-5-jayey-sara-5767-2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0005",
+      "title": "5 JAYEY SARA 5767 2"
+    },
+    "trans-6-toldot": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0005",
+      "title": "6 TOLDOT"
+    },
+    "trans-7-parasha-vayeitze": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 5,
+      "shard": "shard-0005",
+      "title": "7 Parashá Vayeitze"
+    },
+    "trans-8-parasha-vayishlaj": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "8 Parasha Vayishlaj"
+    },
+    "trans-achrei-mos-pesach-english": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0005",
+      "title": "Achrei Mos - Pesach, English"
+    },
+    "trans-beyam-darkeja-el-bitul": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 25,
+      "shard": "shard-0005",
+      "title": "BeYam Darkeja el Bitul"
+    },
+    "trans-dbry-hyzvk-vamvnh-lavr-hmavr-hkshh-bmyrvn": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "דברי חיזוק ואמונה לאור המאורע הקשה במירון"
+    },
+    "trans-derech-hayichud-part2-section-1": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0005",
+      "title": "Derech_HaYichud_Part2 - Section 1"
+    },
+    "trans-final-takonos-part-1-english-2-0": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 39,
+      "shard": "shard-0005",
+      "title": "FINAL Takonos (Part 1) - English 2.0"
+    },
+    "trans-gmr-khz-shbt-2-chast-drkh-hyhvd-hlk-a-h1-2-333": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 46,
+      "shard": "shard-0005",
+      "title": "גמר  כז שבט-2 часть דרך היחוד חלק א_ _ה1 (2)333"
+    },
+    "trans-la-avoda-de-yom-kipur": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 26,
+      "shard": "shard-0005",
+      "title": "La Avodá de Yom Kipur"
+    },
+    "trans-likutei-yam-hachochmah-emunah": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 23,
+      "shard": "shard-0005",
+      "title": "Likutei Yam HaChochmah - Emunah"
+    },
+    "trans-likutei-yam-hachochmah-festival-series-18-sivan-shavuos": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 69,
+      "shard": "shard-0005",
+      "title": "likutei_yam_hachochmah_festival_series_18___sivan_shavuos"
+    },
+    "trans-likutei-yam-hachochmah-festivals-series-14-purim": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 80,
+      "shard": "shard-0005",
+      "title": "Likutei Yam HaChochmah Festivals Series 14 - Purim"
+    },
+    "trans-likutei-yam-hachochmah-festivals-series-15-pesach": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 73,
+      "shard": "shard-0005",
+      "title": "likutei yam hachochmah festivals series 15 pesach"
+    },
+    "trans-likutei-yam-hachochmah-festivals-series-17-lag-b-omer-pesach-sheini": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 41,
+      "shard": "shard-0005",
+      "title": "likutei_yam_hachochmah_festivals_series_17___lag_b_omer___pesach_sheini"
+    },
+    "trans-likutei-yam-hachochmah-festivals-series-adar": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 22,
+      "shard": "shard-0005",
+      "title": "likutei_yam_hachochmah_festivals_series___adar"
+    },
+    "trans-likutei-yam-hachochmah-festivals-series-cheshvan": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 29,
+      "shard": "shard-0005",
+      "title": "likutei yam hachochmah festivals series cheshvan"
+    },
+    "trans-likutei-yam-hachochmah-festivals-series-elul": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 49,
+      "shard": "shard-0005",
+      "title": "Likutei Yam HaChochmah Festivals Series - Elul"
+    },
+    "trans-likutei-yam-hachochmah-festivals-series-kisleiv-chanukah": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 61,
+      "shard": "shard-0005",
+      "title": "likutei yam hachochmah festivals series kisleiv chanukah"
+    },
+    "trans-likutei-yam-hachochmah-festivals-series-shevat": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 18,
+      "shard": "shard-0005",
+      "title": "likutei yam hachochmah festivals series shevat"
+    },
+    "trans-likutei-yam-hachochmah-festivals-series-succos": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 48,
+      "shard": "shard-0005",
+      "title": "likutei yam hachochmah festivals series succos"
+    },
+    "trans-likutei-yam-hachochmah-festivals-series-teves-shovavim": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 44,
+      "shard": "shard-0005",
+      "title": "likutei yam hachochmah festivals series teves shovavim"
+    },
+    "trans-likutei-yam-hachochmah-festivals-series-tu-b-av": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 28,
+      "shard": "shard-0005",
+      "title": "Likutei Yam HaChochmah Festivals Series - Tu B_Av"
+    },
+    "trans-likutei-yam-hachochmah-heilige-motzei-shabbos": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "likutei_yam hachochmah heilige motzei shabbos"
+    },
+    "trans-likutei-yam-hachochmah-pnimiyus-hatorah": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 39,
+      "shard": "shard-0005",
+      "title": "Likutei Yam HaChochmah - Pnimiyus haTorah"
+    },
+    "trans-likutei-yam-hachochmah-secrets-of-beraishis": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 126,
+      "shard": "shard-0005",
+      "title": "likutei yam hachochmah secrets of_beraishis"
+    },
+    "trans-likutei-yam-hachochmah-shechinah-tikkun-chatzos": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 66,
+      "shard": "shard-0005",
+      "title": "Likutei Yam HaChochmah - Shechinah _ Tikkun Chatzos"
+    },
+    "trans-likutei-yam-hachochmah-the-avodah-of-bedtime-kerias-shema": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 29,
+      "shard": "shard-0005",
+      "title": "Likutei Yam HaChochmah - The Avodah of Bedtime Kerias Shema"
+    },
+    "trans-likutei-yam-hachochmah-under-the-waters-of-the-mikveh-v2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 20,
+      "shard": "shard-0005",
+      "title": "Likutei Yam HaChochmah - Under The Waters of the Mikveh V2"
+    },
+    "trans-likutei-yam-hachochmah-yom-kippur": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 41,
+      "shard": "shard-0005",
+      "title": "likutei yam hachochmah yom kippur"
+    },
+    "trans-mar-de-la-sabiduria-rosh-hashanah-spanish-sea-of-wisdom-rh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 20,
+      "shard": "shard-0005",
+      "title": "Mar de la Sabiduria Rosh Hashanah - Spanish Sea of Wisdom RH"
+    },
+    "trans-ntyb-hyym-banglytnesiv-chaim-1-23": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 332,
+      "shard": "shard-0005",
+      "title": "נתיב חיים באנגליתnesiv chaim 1-23"
+    },
+    "trans-ohr-zarua-latzaddik-part-1-6-avr-zrv-ltsdyk": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 57,
+      "shard": "shard-0005",
+      "title": "Ohr Zarua LaTzaddik, Part 1-6-אור זרוע לצדיק"
+    },
+    "trans-parshas-b-chukosai-english": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 15,
+      "shard": "shard-0005",
+      "title": "Parshas B_chukosai-English"
+    },
+    "trans-parshas-b-shalach-english-5768": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "Parshas B_shalach, English, 5768"
+    },
+    "trans-parshas-bamidbar-shavuos-english-5767": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0005",
+      "title": "Parshas Bamidbar - Shavuos, English, 5767"
+    },
+    "trans-parshas-bo-english-5767": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 15,
+      "shard": "shard-0005",
+      "title": "Parshas Bo, English, 5767"
+    },
+    "trans-parshas-mishpatim-english-5767": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0005",
+      "title": "Parshas Mishpatim, English, 5767"
+    },
+    "trans-parshas-shemos-english-5766": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 18,
+      "shard": "shard-0005",
+      "title": "Parshas Shemos, English, 5766"
+    },
+    "trans-parshas-terumah-english-5767": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0005",
+      "title": "Parshas Terumah, English, 5767"
+    },
+    "trans-parshas-terumah-english-5768": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0005",
+      "title": "Parshas Terumah, English, 5768"
+    },
+    "trans-parshas-tetzave-english-5766": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 16,
+      "shard": "shard-0005",
+      "title": "Parshas Tetzave, English, 5766"
+    },
+    "trans-parshas-tetzave-english-5768": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 16,
+      "shard": "shard-0005",
+      "title": "Parshas Tetzave, English, 5768"
+    },
+    "trans-parshas-toldot-english-5768": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 20,
+      "shard": "shard-0005",
+      "title": "Parshas Toldot, English, 5768"
+    },
+    "trans-parshas-vayakhel-english-5766": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 18,
+      "shard": "shard-0005",
+      "title": "Parshas Vayakhel, English, 5766"
+    },
+    "trans-parshas-vayakhel-english-5767": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0005",
+      "title": "Parshas Vayakhel, English, 5767"
+    },
+    "trans-parshas-yisro-english-5768": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "Parshas Yisro, English, 5768"
+    },
+    "trans-prsht-ahry-mvt-kdvshym-tshsv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0005",
+      "title": "פרשת אחרי מות קדושים, תשסו"
+    },
+    "trans-prsht-amvr-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0005",
+      "title": "פרשת אמור, תשסו, אידיש"
+    },
+    "trans-prsht-ba-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "פרשת בא, תשסו, אידיש"
+    },
+    "trans-prsht-ba-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0005",
+      "title": "פרשת בא, תשסז, אידיש"
+    },
+    "trans-prsht-bh-lvtkh-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0005",
+      "title": "פרשת בהעלותך, תשסו, אידיש"
+    },
+    "trans-prsht-bhr-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0005",
+      "title": "פרשת בהר, תשסו, אידיש"
+    },
+    "trans-prsht-blk-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0005",
+      "title": "פרשת בלק, תשסו, אידיש"
+    },
+    "trans-prsht-bmdbr-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "פרשת במדבר, תשסו, אידיש"
+    },
+    "trans-prsht-brashyt-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0005",
+      "title": "פרשת בראשית, תשסו, אידיש"
+    },
+    "trans-prsht-bshlh-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "פרשת בשלח, תשסו, אידיש"
+    },
+    "trans-prsht-bshlh-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0005",
+      "title": "פרשת בשלח, תשסז, אידיש"
+    },
+    "trans-prsht-dbrym-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "פרשת דברים, תשסו, אידיש"
+    },
+    "trans-prsht-hazynv-tshsh-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0005",
+      "title": "פרשת האזינו, תשסח, אידיש"
+    },
+    "trans-prsht-hkt-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0005",
+      "title": "פרשת חקת, תשסו, אידיש"
+    },
+    "trans-prsht-hyy-shrh-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פרשת חיי שרה, תשסו, אידיש"
+    },
+    "trans-prsht-hyy-shrh-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0005",
+      "title": "פרשת חיי שרה, תשסז, אידיש"
+    },
+    "trans-prsht-kb-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "פרשת עקב, תשסו, אידיש"
+    },
+    "trans-prsht-khy-tba-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פרשת כי תבא, תשסו, אידיש"
+    },
+    "trans-prsht-khy-tsha-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0005",
+      "title": "פרשת כי תשא, תשסו, אידיש"
+    },
+    "trans-prsht-khy-ttsa-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "פרשת כי תצא, תשסו, אידיש"
+    },
+    "trans-prsht-krh-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0005",
+      "title": "פרשת קרח, תשסו, אידיש"
+    },
+    "trans-prsht-lkh-lkh-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0005",
+      "title": "פרשת לך לך, תשסו, אידיש"
+    },
+    "trans-prsht-lkh-lkh-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "פרשת לך לך, תשסז, אידיש"
+    },
+    "trans-prsht-mkts-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0005",
+      "title": "פרשת מקץ, תשסו, אידיש"
+    },
+    "trans-prsht-mshptym-shklym-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0005",
+      "title": "פרשת משפטים - שקלים, תשסו, אידיש"
+    },
+    "trans-prsht-mshptym-shklym-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0005",
+      "title": "פרשת משפטים - שקלים, תשסז, אידיש"
+    },
+    "trans-prsht-mtvt-ms-y-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0005",
+      "title": "פרשת מטות מסעי, תשסו, אידיש"
+    },
+    "trans-prsht-nh-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פרשת נח, תשסז, אידיש"
+    },
+    "trans-prsht-nsha-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פרשת נשא, תשסו, אידיש"
+    },
+    "trans-prsht-pnhs-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פרשת פנחס, תשסו, אידיש"
+    },
+    "trans-prsht-rah-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 16,
+      "shard": "shard-0005",
+      "title": "פרשת ראה, תשסו, אידיש"
+    },
+    "trans-prsht-shlh-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0005",
+      "title": "פרשת שלח, תשסו, אידיש"
+    },
+    "trans-prsht-shmvt-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פרשת שמות, תשסו, אידיש"
+    },
+    "trans-prsht-shvptym-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פרשת שופטים, תשסו, אידיש"
+    },
+    "trans-prsht-trvmh-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0005",
+      "title": "פרשת תרומה, תשסו, אידיש"
+    },
+    "trans-prsht-trvmh-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0005",
+      "title": "פרשת תרומה, תשסז, אידיש"
+    },
+    "trans-prsht-tsv-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פרשת צו, תשסו, אידיש"
+    },
+    "trans-prsht-ttsvh-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פרשת תצוה, תשסו, אידיש"
+    },
+    "trans-prsht-tvldvt-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פרשת תולדות, תשסו, אידיש"
+    },
+    "trans-prsht-tvldvt-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "פרשת תולדות, תשסז, אידיש"
+    },
+    "trans-prsht-vara-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "פרשת וארא, תשסו, אידיש"
+    },
+    "trans-prsht-vara-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0005",
+      "title": "פרשת וארא, תשסז, אידיש"
+    },
+    "trans-prsht-vathnn-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פרשת ואתחנן, תשסו, אידיש"
+    },
+    "trans-prsht-vygsh-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "פרשת ויגש, תשסו, אידיש"
+    },
+    "trans-prsht-vygsh-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פרשת ויגש, תשסז, אידיש"
+    },
+    "trans-prsht-vyhy-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 11,
+      "shard": "shard-0005",
+      "title": "פרשת ויחי, תשסו, אידיש"
+    },
+    "trans-prsht-vyhy-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 8,
+      "shard": "shard-0005",
+      "title": "פרשת ויחי, תשסז, אידיש"
+    },
+    "trans-prsht-vykhl-pkvdy-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0005",
+      "title": "פרשת ויקהל פקודי, תשסו, אידיש"
+    },
+    "trans-prsht-vyra-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0005",
+      "title": "פרשת וירא, תשסז, אידיש"
+    },
+    "trans-prsht-vyra-tshsz-aydysh-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "פרשת וירא, תשסז, אידיש II"
+    },
+    "trans-prsht-vyshb-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0005",
+      "title": "פרשת וישב, תשסז, אידיש"
+    },
+    "trans-prsht-vyshlh-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "פרשת וישלח, תשסו, אידיש"
+    },
+    "trans-prsht-vyshlh-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0005",
+      "title": "פרשת וישלח, תשסז, אידיש"
+    },
+    "trans-prsht-vytsa-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0005",
+      "title": "פרשת ויצא, תשסז, אידיש"
+    },
+    "trans-prsht-vytsa-tshsz-aydysh-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 13,
+      "shard": "shard-0005",
+      "title": "פרשת ויצא, תשסז, אידיש II"
+    },
+    "trans-prsht-ytrv-tshsv-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 9,
+      "shard": "shard-0005",
+      "title": "פרשת יתרו, תשסו, אידיש"
+    },
+    "trans-prsht-ytrv-tshsz-aydysh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 14,
+      "shard": "shard-0005",
+      "title": "פרשת יתרו, תשסז, אידיש"
+    },
+    "trans-psh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 10,
+      "shard": "shard-0005",
+      "title": "פסח"
+    },
+    "trans-psh-ii": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 19,
+      "shard": "shard-0005",
+      "title": "פסח II"
+    },
+    "trans-rav-morgenstern-on-purim-getting-rid-of-smart-devices": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 1,
+      "shard": "shard-0005",
+      "title": "Rav Morgenstern On Purim _ Getting Rid of Smart Devices"
+    },
+    "trans-rav-morgenstern-on-the-meiron-tragedy": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 6,
+      "shard": "shard-0005",
+      "title": "Rav Morgenstern on the Meiron Tragedy"
+    },
+    "trans-rosh-hashanah-english-5771": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 12,
+      "shard": "shard-0005",
+      "title": "Rosh Hashanah, English, 5771"
+    },
+    "trans-takonos-and-rulings-in-english-part-2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 26,
+      "shard": "shard-0005",
+      "title": "Takonos and Rulings in English - PART 2"
+    },
+    "trans-tania-1-25-tnya-banglyt-rvkh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 258,
+      "shard": "shard-0005",
+      "title": "tania  1-25-תניא באנגלית ערוך"
+    },
+    "trans-the-three-weeks": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 32,
+      "shard": "shard-0005",
+      "title": "The Three Weeks"
+    },
+    "trans-the-way-of-unity-part-1-8-drkh-hyhvd-banglyt-hlk-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 84,
+      "shard": "shard-0005",
+      "title": "The Way of Unity Part 1-8-דרך היחוד באנגלית חלק א_"
+    },
+    "trans-tsrptytnetiv-haim": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 27,
+      "shard": "shard-0005",
+      "title": "צרפתיתNetiv _Haim"
+    },
+    "trans-ushpiza-de-abraham-avinu": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 7,
+      "shard": "shard-0005",
+      "title": "Ushpiza de Abraham Avinu"
+    },
+    "trans-yom-kippur-english": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 15,
+      "shard": "shard-0005",
+      "title": "Yom Kippur, English"
+    },
     "tsrvph-amrtkh-vtmrvn-hydvsha-hlk-a": {
       "author": "Rav Kluger",
       "page_count": 643,
+      "r2": "bucket1",
       "shard": "shard-0004",
-      "title": "צרופה אמרתך - ותמרון חידושא - חלק א_",
-      "r2": "bucket1"
+      "title": "צרופה אמרתך - ותמרון חידושא - חלק א_"
     },
     "tsrvph-amrtkh-vtmrvn-hydvsha-hlk-b": {
       "author": "Rav Kluger",
       "page_count": 635,
+      "r2": "bucket1",
       "shard": "shard-0004",
-      "title": "צרופה אמרתך - ותמרון חידושא - חלק ב",
-      "r2": "bucket1"
+      "title": "צרופה אמרתך - ותמרון חידושא - חלק ב"
     },
     "vhtkdyshty": {
       "author": "Rav Kluger",
@@ -335,30 +3395,30 @@
     "vshkhnty-btvkhm-hbynny-vahyh": {
       "author": "Rav Kluger",
       "page_count": 572,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "ושכנתי בתוכם - הבינני ואחיה",
-      "r2": "bucket1"
+      "title": "ושכנתי בתוכם - הבינני ואחיה"
     },
     "vyvsht-hmlkh": {
       "author": "Rav Kluger",
       "page_count": 340,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "ויושט המלך",
-      "r2": "bucket1"
+      "title": "ויושט המלך"
     },
     "yhvd-hshbt": {
       "author": "Rav Kluger",
       "page_count": 679,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "יחוד השבת",
-      "r2": "bucket1"
+      "title": "יחוד השבת"
     },
     "yhvd-hshbt-hlk-g": {
       "author": "Rav Kluger",
       "page_count": 608,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "יחוד השבת - חלק ג",
-      "r2": "bucket1"
+      "title": "יחוד השבת - חלק ג"
     },
     "yichud-hahisbodedus": {
       "author": "Rav Kluger",
@@ -441,9 +3501,9 @@
     "ym-brashyt-hlk-a": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 357,
+      "r2": "bucket1",
       "shard": "shard-0000",
-      "title": "בראשית חלק א",
-      "r2": "bucket1"
+      "title": "בראשית חלק א"
     },
     "ym-bym-drkhkh-byavr-nnv-hgdvl-shl-hrshsh-lshvbbym-bdrkh-bvdh-1": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -569,65 +3629,65 @@
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/12sLFfA4FpLctwTC2etBvm2j-c7J0Svto/view",
       "page_count": 726,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ליקוטי ים החכמה - מועדים",
-      "r2": "bucket1"
+      "title": "ליקוטי ים החכמה - מועדים"
     },
     "ym-lykvty-ym-hhkhmh-nyynym-b-bvdt-h-hlk-a": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1V5_OUM6vKfWZOv3oYVJPej88LLDV4u6f/view",
       "page_count": 682,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ליקוטי ים החכמה - עניינים בעבודת ה_ - חלק א",
-      "r2": "bucket1"
+      "title": "ליקוטי ים החכמה - עניינים בעבודת ה_ - חלק א"
     },
     "ym-lykvty-ym-hhkhmh-nyynym-b-bvdt-h-hlk-b": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/10uGTWGBn7HnK2podXWLkaPF_StTuZB_0/view",
       "page_count": 631,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ליקוטי ים החכמה - עניינים בעבודת ה_ - חלק ב",
-      "r2": "bucket1"
+      "title": "ליקוטי ים החכמה - עניינים בעבודת ה_ - חלק ב"
     },
     "ym-lykvty-ym-hhkhmh-pvrym": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1ycYpXVekFcfA_ba_ChlZ0exU7R_CEnX8/view",
       "page_count": 820,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ליקוטי ים החכמה - פורים",
-      "r2": "bucket1"
+      "title": "ליקוטי ים החכמה - פורים"
     },
     "ym-lykvty-ym-hhkhmh-shbt-lylh": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1ZvDeAGWd-IzSMaGjaxGpzvLLlVhwRrFl/view",
       "page_count": 429,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ליקוטי ים החכמה שבת-לילה",
-      "r2": "bucket1"
+      "title": "ליקוטי ים החכמה שבת-לילה"
     },
     "ym-lykvty-ym-hhkhmh-yrh-haytnym": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1xRdN2_B78pTk5mxD-2_00SumRB5VJ1Ov/view",
       "page_count": 819,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ליקוטי ים החכמה - ירח האיתנים",
-      "r2": "bucket1"
+      "title": "ליקוטי ים החכמה - ירח האיתנים"
     },
     "ym-mpth-d-h-hkhmh-vym-hhkhmh-mhdvrh-m-vdkhnt": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1zy3yq90E_yZ1oQwQfUU0WEs77qCHvzkU/view",
       "page_count": 422,
+      "r2": "bucket1",
       "shard": "shard-0001",
-      "title": "מפתח דעה חכמה וים החכמה מהדורה מעודכנת",
-      "r2": "bucket1"
+      "title": "מפתח דעה חכמה וים החכמה מהדורה מעודכנת"
     },
     "ym-nshmtyn-hdtyn-a": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1lHctoBSkPFB22HAmIAe2I1RPhU3-BDzi/view",
       "page_count": 748,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "נשמתין חדתין ע עא",
-      "r2": "bucket1"
+      "title": "נשמתין חדתין ע עא"
     },
     "ym-prsht-nh-tshsh-bryt": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -650,17 +3710,17 @@
     "ym-shy-vry-ym-hhkhmh-kblh-tshp": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 557,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "שיעורי ים החכמה-קבלה -תשפ",
-      "r2": "bucket1"
+      "title": "שיעורי ים החכמה-קבלה -תשפ"
     },
     "ym-spr-nshmtyn-hdtyn-shmvt": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1NoRYrwEo5_oHdp9fooka9-xGfUMnny9w/view",
       "page_count": 505,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ספר נשמתין חדתין שמות",
-      "r2": "bucket1"
+      "title": "ספר נשמתין חדתין שמות"
     },
     "ym-svd-hphd-vhbthvn": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -695,37 +3755,37 @@
     "ym-ym-hhkhmh-tsh": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 895,
+      "r2": "bucket1",
       "shard": "shard-0001",
-      "title": "ים החכמה תשע",
-      "r2": "bucket1"
+      "title": "ים החכמה תשע"
     },
     "ym-ym-hhkhmh-tsh-a": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 912,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ים החכמה תשעא",
-      "r2": "bucket1"
+      "title": "ים החכמה תשעא"
     },
     "ym-ym-hhkhmh-tsh-b": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 842,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ים החכמה תשעב",
-      "r2": "bucket1"
+      "title": "ים החכמה תשעב"
     },
     "ym-ym-hhkhmh-tsh-d": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 941,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ים החכמה תשעד",
-      "r2": "bucket1"
+      "title": "ים החכמה תשעד"
     },
     "ym-ym-hhkhmh-tsh-g": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 664,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ים החכמה תשעג",
-      "r2": "bucket1"
+      "title": "ים החכמה תשעג"
     },
     "ym-ym-hhkhmh-tshnd": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -797,9 +3857,9 @@
     "ym-ym-hhkhmh-tshsh": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 732,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ים החכמה תשסח",
-      "r2": "bucket1"
+      "title": "ים החכמה תשסח"
     },
     "ym-ym-hhkhmh-tshsh-dup2": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -810,31 +3870,31 @@
     "ym-ym-hhkhmh-tshst": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 880,
+      "r2": "bucket1",
       "shard": "shard-0001",
-      "title": "ים החכמה תשסט",
-      "r2": "bucket1"
+      "title": "ים החכמה תשסט"
     },
     "ym-ym-hhkhmh-tshsv": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1UdifrI4qITo9mS0Am1wsDiv-DNskBPVq/view",
       "page_count": 560,
+      "r2": "bucket1",
       "shard": "shard-0003",
-      "title": "ים החכמה תשסו",
-      "r2": "bucket1"
+      "title": "ים החכמה תשסו"
     },
     "ym-ym-hhkhmh-tshsz": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 736,
+      "r2": "bucket1",
       "shard": "shard-0001",
-      "title": "ים החכמה תשסז",
-      "r2": "bucket1"
+      "title": "ים החכמה תשסז"
     },
     "yshral-bhyry-a": {
       "author": "Rav Kluger",
       "page_count": 475,
+      "r2": "bucket1",
       "shard": "shard-0001",
-      "title": "ישראל בחירי - א",
-      "r2": "bucket1"
+      "title": "ישראל בחירי - א"
     },
     "yshral-bhyry-b": {
       "author": "Rav Kluger",
