@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState, useRef } from "react";
+import Head from "next/head";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import PageViewer from "../components/PageViewer";
@@ -246,9 +247,12 @@ export default function Home() {
 
   const searchColumn = (
     <div className="page">
+      <Head>
+        <title>אוצר הספרים · Otzar HaSefarim</title>
+      </Head>
       <div className="search-sticky">
         <div className="masthead">
-          <h1>חפש בספרים</h1>
+          <h1>אוצר הספרים</h1>
           <div className="subtitle">Full-text search across the archive</div>
           <div className="masthead-rule" />
         </div>
