@@ -3,7 +3,8 @@ import { useRouter } from "next/router";
 
 export default function Viewer() {
   const router = useRouter();
-  const { book, page, q } = router.query;
+  const { book, page, q, books } = router.query;
+  const booksQS = books ? `&books=${encodeURIComponent(books)}` : "";
   const [data, setData] = useState(null);
   const [displaySize, setDisplaySize] = useState(null);
   const imgRef = useRef(null);
@@ -33,7 +34,7 @@ export default function Viewer() {
 
   function goTo(n) {
     if (n < 1 || (pageCount && n > pageCount)) return;
-    router.push(`/v/${book}/${n}${q ? `?q=${encodeURIComponent(q)}` : ""}`);
+    router.push(`/v/${book}/${n}${q ? `?q=${encodeURIComponent(q)}${booksQS}` : ""}`);
   }
 
   return (
@@ -49,9 +50,19 @@ export default function Viewer() {
           {data?.bookTitle || book} · {pageNum}
           {pageCount ? ` / ${pageCount}` : ""}
         </div>
-        <a href="/" style={{ color: "white" }}>
+        <a href={`/?q=${encodeURIComponent(q || "")}${booksQS}`} style={{ color: "white" }}>
           ← Search
         </a>
+        {data?.driveUrl && (
+          <a
+            href={data.driveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "white", textDecoration: "underline" }}
+          >
+            Open in Drive ↗
+          </a>
+        )}
       </div>
       <div className="viewer-page-wrap">
         <div className="viewer-page">

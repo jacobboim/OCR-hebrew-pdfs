@@ -33,5 +33,6 @@ export default function handler(req, res) {
     boxes,
     bookTitle: bookMeta?.title ?? book,
     pageCount: bookMeta?.page_count ?? null,
+    driveUrl: bookMeta?.drive_url ?? null,
   });
 }

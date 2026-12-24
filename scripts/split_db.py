@@ -132,6 +132,33 @@ def split_book_into_search_shard(src, slug, title, author, page_count, manifest)
     return shard_name
 
 
+DRIVE_LINKS_PATH = Path(__file__).resolve().parent.parent / "data" / "drive_links.json"
+
+
+def load_drive_links():
+    """Optional slug -> Google Drive URL map (data/drive_links.json), built
+    up separately as we learn each book's source file in Drive. Not every
+    book will have one (e.g. ones the user downloaded/unzipped directly) —
+    the app just hides the "Open in Drive" link when it's missing."""
+    if DRIVE_LINKS_PATH.exists():
+        return json.loads(DRIVE_LINKS_PATH.read_text(encoding="utf-8"))
+    return {}
+
+
+def apply_drive_links(manifest):
+    """Backfill manifest['books'][slug]['drive_url'] from drive_links.json.
+    Cheap to re-run every time, so new links discovered later (for books
+    already split) still make it into the manifest on the next run."""
+    links = load_drive_links()
+    changed = False
+    for slug, url in links.items():
+        book = manifest["books"].get(slug)
+        if book and book.get("drive_url") != url:
+            book["drive_url"] = url
+            changed = True
+    return changed
+
+
 def main():
     if not SOURCE_DB.exists():
         print(f"No source db at {SOURCE_DB}, nothing to split.")
@@ -152,6 +179,10 @@ def main():
         save_manifest(manifest)  # save incrementally so a Ctrl-C/crash mid-run loses no progress
         split_count += 1
         print(f"  {slug}: -> data/books/{slug}.db, search -> {shard_name}")
+
+    if apply_drive_links(manifest):
+        save_manifest(manifest)
+        print("Applied drive_links.json updates to manifest.")
 
     print(f"Done. Split {split_count} new book(s). {len(manifest['books'])} total in manifest.")
     # Report shard sizes for visibility.
