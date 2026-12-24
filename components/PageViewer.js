@@ -45,40 +45,46 @@ export default function PageViewer({ book, page, q, onGoTo, backHref, onClose, e
   return (
     <div className={embedded ? "viewer viewer-embedded" : "viewer"}>
       <div className="viewer-bar">
-        <button onClick={() => onGoTo(pageNum - 1)} disabled={pageNum <= 1}>
-          ▶ הקודם
-        </button>
-        <button onClick={() => onGoTo(pageNum + 1)} disabled={pageCount ? pageNum >= pageCount : false}>
-          הבא ◀
-        </button>
-        <div className="title">
-          {data?.bookTitle || book}
-          <span className="page-of">
-            {" "}
-            {pageNum}
-            {pageCount ? ` / ${pageCount}` : ""}
-          </span>
+        <div className="bar-left">
+          {embedded ? (
+            <button type="button" className="close-btn" onClick={onClose}>
+              ✕ Close
+            </button>
+          ) : (
+            <a href={backHref}>← Back to search</a>
+          )}
         </div>
-        {embedded ? (
-          <button type="button" className="close-btn" onClick={onClose}>
-            ✕ סגור
+        <div className="bar-center">
+          <button onClick={() => onGoTo(pageNum - 1)} disabled={pageNum <= 1}>
+            ◀ Previous
           </button>
-        ) : (
-          <a href={backHref}>← לחיפוש</a>
-        )}
-        {data?.driveUrl && (
-          <a href={data.driveUrl} target="_blank" rel="noopener noreferrer" className="drive-link">
-            פתח בדרייב
+          <div className="title">
+            {data?.bookTitle || book}
+            <span className="page-of">
+              {" "}
+              {pageNum}
+              {pageCount ? ` / ${pageCount}` : ""}
+            </span>
+          </div>
+          <button onClick={() => onGoTo(pageNum + 1)} disabled={pageCount ? pageNum >= pageCount : false}>
+            Next ▶
+          </button>
+        </div>
+        <div className="bar-right">
+          {data?.driveUrl && (
+            <a href={data.driveUrl} target="_blank" rel="noopener noreferrer" className="drive-link">
+              Open in Drive
+            </a>
+          )}
+          <a
+            href={`/api/pdf?book=${book}#page=${pageNum}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="pdf-link"
+          >
+            Open PDF
           </a>
-        )}
-        <a
-          href={`/api/pdf?book=${book}#page=${pageNum}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="pdf-link"
-        >
-          פתח PDF
-        </a>
+        </div>
       </div>
       <div className="viewer-page-wrap">
         <div className="viewer-page">
