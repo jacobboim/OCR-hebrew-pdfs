@@ -443,7 +443,6 @@ body {
   background: white;
   box-shadow: 0 10px 34px rgba(0, 0, 0, 0.4);
   border-radius: 6px;
-  overflow: hidden;
   margin: 0 auto;
 }
 
@@ -451,6 +450,7 @@ body {
   display: block;
   max-width: 100%;
   height: auto;
+  border-radius: 6px;
 }
 
 .highlight-box {
