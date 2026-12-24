@@ -1,0 +1,42 @@
+name: R2 bucket audit (read-only)
+
+# Manually-triggered, read-only workflow that lists every object actually
+# in a Cloudflare R2 bucket right now and reports total object count +
+# bytes. Never deletes or uploads anything. Mirrors r2-migrate.yml /
+# r2-delete.yml's bucket-secret selection.
+on:
+  workflow_dispatch:
+    inputs:
+      bucket:
+        description: "Which bucket's secrets to use"
+        type: choice
+        options: [bucket1, bucket2]
+        default: bucket2
+      prefix:
+        description: "Key prefix to list (default: all page images)"
+        type: string
+        default: pages/
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install boto3
+        run: pip install boto3
+
+      - name: List R2 bucket contents
+        env:
+          R2_ACCOUNT_ID: ${{ inputs.bucket == 'bucket2' && secrets.R2_ACCOUNT_ID_2 || secrets.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ inputs.bucket == 'bucket2' && secrets.R2_BUCKET_2 || secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ inputs.bucket == 'bucket2' && secrets.R2_ACCESS_KEY_ID_2 || secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ inputs.bucket == 'bucket2' && secrets.R2_SECRET_ACCESS_KEY_2 || secrets.R2_SECRET_ACCESS_KEY }}
+        run: python3 scripts/list_r2.py "${{ inputs.prefix }}"
