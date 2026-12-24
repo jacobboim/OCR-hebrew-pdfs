@@ -1,18 +1,74 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 
 export default function Home() {
   const [q, setQ] = useState("");
-  const [author, setAuthor] = useState("");
-  const [authors, setAuthors] = useState([]);
+  const [books, setBooks] = useState([]);
+  const [selected, setSelected] = useState(null); // null until loaded; then Set<slug>
+  const [filterOpen, setFilterOpen] = useState(false);
+  const [expanded, setExpanded] = useState({}); // author -> bool
   const [results, setResults] = useState(null);
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
-    fetch("/api/authors")
+    fetch("/api/books")
       .then((r) => r.json())
-      .then((data) => setAuthors(data.authors || []));
+      .then((data) => {
+        const list = data.books || [];
+        setBooks(list);
+        setSelected(new Set(list.map((b) => b.slug)));
+      });
   }, []);
+
+  const byAuthor = useMemo(() => {
+    const m = new Map();
+    for (const b of books) {
+      if (!m.has(b.author)) m.set(b.author, []);
+      m.get(b.author).push(b);
+    }
+    return m;
+  }, [books]);
+
+  const allSelected = selected && books.length > 0 && selected.size === books.length;
+  const noneSelected = selected && selected.size === 0;
+
+  function toggleBook(slug) {
+    setSelected((prev) => {
+      const next = new Set(prev);
+      if (next.has(slug)) next.delete(slug);
+      else next.add(slug);
+      return next;
+    });
+  }
+
+  function authorState(author) {
+    const authorBooks = byAuthor.get(author) || [];
+    const n = authorBooks.filter((b) => selected?.has(b.slug)).length;
+    if (n === 0) return "none";
+    if (n === authorBooks.length) return "all";
+    return "some";
+  }
+
+  function toggleAuthor(author) {
+    const state = authorState(author);
+    const authorBooks = byAuthor.get(author) || [];
+    setSelected((prev) => {
+      const next = new Set(prev);
+      const turnOn = state !== "all"; // "all" -> turn off; "none"/"some" -> turn on
+      for (const b of authorBooks) {
+        if (turnOn) next.add(b.slug);
+        else next.delete(b.slug);
+      }
+      return next;
+    });
+  }
+
+  function selectAll() {
+    setSelected(new Set(books.map((b) => b.slug)));
+  }
+  function selectNone() {
+    setSelected(new Set());
+  }
 
   async function runSearch(e) {
     e.preventDefault();
@@ -20,7 +76,9 @@ export default function Home() {
     setLoading(true);
     try {
       const params = new URLSearchParams({ q });
-      if (author) params.set("author", author);
+      if (selected && !allSelected) {
+        params.set("books", [...selected].join(","));
+      }
       const res = await fetch(`/api/search?${params.toString()}`);
       const data = await res.json();
       setResults(data.results);
@@ -40,19 +98,85 @@ export default function Home() {
           onChange={(e) => setQ(e.target.value)}
           dir="rtl"
         />
-        <select value={author} onChange={(e) => setAuthor(e.target.value)}>
-          <option value="">All authors · כל המחברים</option>
-          {authors.map((a) => (
-            <option key={a.author} value={a.author}>
-              {a.author} ({a.book_count})
-            </option>
-          ))}
-        </select>
+        <button
+          type="button"
+          className="filter-toggle"
+          onClick={() => setFilterOpen((v) => !v)}
+        >
+          Filter sefarim · סינון {!allSelected && selected ? `(${selected.size}/${books.length})` : ""}
+        </button>
         <button type="submit">{loading ? "…" : "Search · חפש"}</button>
       </form>
       <div className="hint">
         Ignores nikud. Several words = all on the same page. Click a result to open the page with your words highlighted.
       </div>
+
+      {filterOpen && (
+        <div className="filter-panel">
+          <div className="filter-panel-head">
+            <button type="button" onClick={selectAll}>
+              Select all · הכל
+            </button>
+            <button type="button" onClick={selectNone}>
+              Select none · כלום
+            </button>
+            <span className="filter-count">
+              {selected ? `${selected.size} / ${books.length} selected` : "loading…"}
+            </span>
+          </div>
+          {[...byAuthor.keys()].map((author) => {
+            const authorBooks = byAuthor.get(author) || [];
+            const state = authorState(author);
+            const isOpen = !!expanded[author];
+            return (
+              <div className="author-group" key={author}>
+                <div className="author-row">
+                  <label>
+                    <input
+                      type="checkbox"
+                      checked={state === "all"}
+                      ref={(el) => {
+                        if (el) el.indeterminate = state === "some";
+                      }}
+                      onChange={() => toggleAuthor(author)}
+                    />
+                    <strong>
+                      {author} ({authorBooks.length})
+                    </strong>
+                  </label>
+                  <button
+                    type="button"
+                    className="expand-btn"
+                    onClick={() => setExpanded((e) => ({ ...e, [author]: !e[author] }))}
+                  >
+                    {isOpen ? "▲" : "▼"}
+                  </button>
+                </div>
+                {isOpen && (
+                  <div className="book-list">
+                    {authorBooks.map((b) => (
+                      <label className="book-row" key={b.slug}>
+                        <input
+                          type="checkbox"
+                          checked={selected?.has(b.slug) || false}
+                          onChange={() => toggleBook(b.slug)}
+                        />
+                        {b.title}
+                      </label>
+                    ))}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {noneSelected && filterOpen && (
+        <div className="hint" style={{ color: "#a33" }}>
+          No sefarim selected — search will return nothing until you select at least one.
+        </div>
+      )}
 
       {results !== null && (
         <div style={{ marginTop: 20 }}>
