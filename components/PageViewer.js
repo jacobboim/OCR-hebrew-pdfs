@@ -59,7 +59,7 @@ export default function PageViewer({ book, page, q, onGoTo, backHref, onClose, e
             ◀ Previous
           </button>
           <div className="title">
-            {data?.bookTitle || book}
+            <span className="title-text">{data?.bookTitle || book}</span>
             <span className="page-of">
               {" "}
               {pageNum}
