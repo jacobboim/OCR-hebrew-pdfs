@@ -246,30 +246,32 @@ export default function Home() {
 
   const searchColumn = (
     <div className="page">
-      <div className="masthead">
-        <h1>חפש בספרים</h1>
-        <div className="subtitle">Full-text search across the archive</div>
-        <div className="masthead-rule" />
-      </div>
-      <form className="search-row" onSubmit={runSearch}>
-        <input
-          type="text"
-          placeholder="חפש בעברית"
-          value={q}
-          onChange={(e) => setQ(e.target.value)}
-          dir="rtl"
-        />
-        <button
-          type="button"
-          className="filter-toggle"
-          onClick={() => setFilterOpen((v) => !v)}
-        >
-          Filter{!allSelected && selected ? ` (${selected.size}/${books.length})` : ""}
-        </button>
-        <button type="submit">{loading ? "…" : "Search"}</button>
-      </form>
-      <div className="hint">
-        Ignores nikud. Several words = all on the same page. Click a result to open the page with your words highlighted.
+      <div className="search-sticky">
+        <div className="masthead">
+          <h1>חפש בספרים</h1>
+          <div className="subtitle">Full-text search across the archive</div>
+          <div className="masthead-rule" />
+        </div>
+        <form className="search-row" onSubmit={runSearch}>
+          <input
+            type="text"
+            placeholder="חפש בעברית"
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            dir="rtl"
+          />
+          <button
+            type="button"
+            className="filter-toggle"
+            onClick={() => setFilterOpen((v) => !v)}
+          >
+            Filter{!allSelected && selected ? ` (${selected.size}/${books.length})` : ""}
+          </button>
+          <button type="submit">{loading ? "…" : "Search"}</button>
+        </form>
+        <div className="hint">
+          Ignores nikud. Several words = all on the same page. Click a result to open the page with your words highlighted.
+        </div>
       </div>
 
       {filterOpen && (

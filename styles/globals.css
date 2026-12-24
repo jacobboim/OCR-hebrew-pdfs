@@ -64,6 +64,15 @@ body {
   display: none;
 }
 
+.search-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--bg);
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
 .search-row {
   display: flex;
   gap: 10px;
@@ -422,10 +431,10 @@ body {
 
 .viewer-page-wrap {
   display: flex;
-  justify-content: center;
   padding: 28px 20px;
   background: #0f2230;
   min-height: calc(100vh - 54px);
+  overflow-x: auto;
 }
 
 .viewer-page {
@@ -434,6 +443,7 @@ body {
   box-shadow: 0 10px 34px rgba(0, 0, 0, 0.4);
   border-radius: 6px;
   overflow: hidden;
+  margin: 0 auto;
 }
 
 .viewer-page img {
@@ -494,6 +504,7 @@ body {
   flex: 1;
   min-height: 0;
   overflow-y: auto;
+  overflow-x: auto;
 }
 
 .result.result-active {
