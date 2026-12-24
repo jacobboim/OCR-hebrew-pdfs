@@ -96,11 +96,23 @@
       "shard": "shard-0000",
       "title": "מכון שבתך - פרק שירה פרק ג_ וד_"
     },
+    "mkhvn-shbtkh-thrvt-nynym-shvnym": {
+      "author": "Rav Kluger",
+      "page_count": 808,
+      "shard": "shard-0001",
+      "title": "מכון שבתך- טהרות - ענינים שונים"
+    },
     "mkhvn-shbtkh-tshry": {
       "author": "Rav Kluger",
       "page_count": 723,
       "shard": "shard-0001",
       "title": "מכון שבתך - תשרי"
+    },
+    "mlvkh-rash-hshnh-hlk-a": {
+      "author": "Rav Kluger",
+      "page_count": 540,
+      "shard": "shard-0002",
+      "title": "מלוך - ראש השנה חלק א_"
     },
     "my-soul-desire-1": {
       "author": "Rav Kluger",
@@ -402,6 +414,30 @@
       "shard": "shard-0000",
       "title": "Likutei Yam HaChochmah - Under The Waters of the Mikveh V2"
     },
+    "ym-lykvty-ym-hhkhmh-mv-dym": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 726,
+      "shard": "shard-0002",
+      "title": "ליקוטי ים החכמה - מועדים"
+    },
+    "ym-lykvty-ym-hhkhmh-nyynym-b-bvdt-h-hlk-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 682,
+      "shard": "shard-0002",
+      "title": "ליקוטי ים החכמה - עניינים בעבודת ה_ - חלק א"
+    },
+    "ym-lykvty-ym-hhkhmh-nyynym-b-bvdt-h-hlk-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 631,
+      "shard": "shard-0002",
+      "title": "ליקוטי ים החכמה - עניינים בעבודת ה_ - חלק ב"
+    },
+    "ym-lykvty-ym-hhkhmh-pvrym": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 820,
+      "shard": "shard-0002",
+      "title": "ליקוטי ים החכמה - פורים"
+    },
     "ym-lykvty-ym-hhkhmh-shbt-lylh": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 429,
@@ -420,6 +456,12 @@
       "shard": "shard-0001",
       "title": "מפתח דעה חכמה וים החכמה מהדורה מעודכנת"
     },
+    "ym-nshmtyn-hdtyn-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 748,
+      "shard": "shard-0002",
+      "title": "נשמתין חדתין ע עא"
+    },
     "ym-prsht-nh-tshsh-bryt": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 9,
@@ -437,6 +479,12 @@
       "page_count": 45,
       "shard": "shard-0001",
       "title": "שבועות פשט למייל"
+    },
+    "ym-spr-nshmtyn-hdtyn-shmvt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 505,
+      "shard": "shard-0002",
+      "title": "ספר נשמתין חדתין שמות"
     },
     "ym-svd-hphd-vhbthvn": {
       "author": "Rav Itchie Meir Morgenstern",
