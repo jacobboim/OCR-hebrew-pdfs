@@ -78,6 +78,12 @@
       "shard": "shard-0000",
       "title": "הגדה של פסח - בני בכורי ישראל"
     },
+    "krbh-al-npshy": {
+      "author": "Rav Kluger",
+      "page_count": 348,
+      "shard": "shard-0003",
+      "title": "קרבה אל נפשי"
+    },
     "mamry-shyr-hshyrym": {
       "author": "Rav Kluger",
       "page_count": 122,
@@ -162,6 +168,12 @@
       "shard": "shard-0002",
       "title": "נר לרגלי - חנוכה"
     },
+    "nr-lrgly-hnvkhh-hlk-b": {
+      "author": "Rav Kluger",
+      "page_count": 681,
+      "shard": "shard-0003",
+      "title": "נר לרגלי - חנוכה חלק ב"
+    },
     "nzr-yshral-a": {
       "author": "Rav Kluger",
       "page_count": 720,
@@ -191,6 +203,18 @@
       "page_count": 526,
       "shard": "shard-0002",
       "title": "נזר ישראל - נישואין"
+    },
+    "rb-hsd-sypvry-m-shyvt-hlk-a": {
+      "author": "Rav Kluger",
+      "page_count": 443,
+      "shard": "shard-0003",
+      "title": "רב חסד - סיפורי מעשיות חלק א_"
+    },
+    "rb-hsd-sypvry-m-shyvt-hlk-b": {
+      "author": "Rav Kluger",
+      "page_count": 445,
+      "shard": "shard-0003",
+      "title": "רב חסד - סיפורי מעשיות חלק ב_"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh": {
       "author": "Rav Mottel",
@@ -233,6 +257,36 @@
       "page_count": 316,
       "shard": "shard-0003",
       "title": "קובץ שיעורי לקוטי מוהר_ן"
+    },
+    "shrbyt-hzhb": {
+      "author": "Rav Kluger",
+      "page_count": 643,
+      "shard": "shard-0003",
+      "title": "שרביט הזהב"
+    },
+    "shyhh-bhvkykh-brashyt-hlk-g": {
+      "author": "Rav Kluger",
+      "page_count": 839,
+      "shard": "shard-0003",
+      "title": "שיחה בחוקיך - בראשית חלק ג"
+    },
+    "sypvry-m-shyvt-m-shh-z-p-rb-hsd": {
+      "author": "Rav Kluger",
+      "page_count": 154,
+      "shard": "shard-0004",
+      "title": "סיפורי מעשיות מעשה ז - ע_פ רב חסד"
+    },
+    "tsrvph-amrtkh-vtmrvn-hydvsha-hlk-a": {
+      "author": "Rav Kluger",
+      "page_count": 643,
+      "shard": "shard-0004",
+      "title": "צרופה אמרתך - ותמרון חידושא - חלק א_"
+    },
+    "tsrvph-amrtkh-vtmrvn-hydvsha-hlk-b": {
+      "author": "Rav Kluger",
+      "page_count": 635,
+      "shard": "shard-0004",
+      "title": "צרופה אמרתך - ותמרון חידושא - חלק ב"
     },
     "vhtkdyshty": {
       "author": "Rav Kluger",
