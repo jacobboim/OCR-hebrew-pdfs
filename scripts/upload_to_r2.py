@@ -59,7 +59,16 @@ def main():
         endpoint_url=env["R2_ENDPOINT"],
         aws_access_key_id=env["R2_ACCESS_KEY_ID"],
         aws_secret_access_key=env["R2_SECRET_ACCESS_KEY"],
-        config=Config(signature_version="s3v4", max_pool_connections=64),
+        config=Config(
+            signature_version="s3v4",
+            max_pool_connections=64,
+            # botocore >= 1.36 defaults to adding x-amz-checksum-* headers/
+            # trailers to every request, which R2 doesn't fully support and
+            # rejects with a (misleading) SignatureDoesNotMatch. Disable
+            # that unless an operation specifically requires it.
+            request_checksum_calculation="when_required",
+            response_checksum_validation="when_required",
+        ),
         region_name="auto",
     )
     bucket = env["R2_BUCKET"]
