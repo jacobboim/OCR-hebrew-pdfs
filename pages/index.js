@@ -1,11 +1,18 @@
 import { useEffect, useMemo, useState, useRef } from "react";
 import Link from "next/link";
 import { useRouter } from "next/router";
+import PageViewer from "../components/PageViewer";
 
 // Session-only cache of the last search (query + filter + results), so
 // coming back from the page viewer restores exactly where you left off
 // instead of resetting to a blank search box.
 const CACHE_KEY = "ocr-search-last";
+
+// Above this width, clicking a result opens it inline in a right-hand
+// pane instead of navigating away (see .split-view in globals.css).
+// Below it (phones/narrow tablets), a click does a full-screen
+// navigation to /v/[book]/[page] as before.
+const DESKTOP_QUERY = "(min-width: 900px)";
 
 export default function Home() {
   const router = useRouter();
@@ -16,7 +23,17 @@ export default function Home() {
   const [expanded, setExpanded] = useState({}); // author -> bool
   const [results, setResults] = useState(null);
   const [loading, setLoading] = useState(false);
+  const [isDesktop, setIsDesktop] = useState(false);
+  const [open, setOpen] = useState(null); // { book, page } | null — inline-opened result
   const restoredFromUrl = useRef(false);
+
+  useEffect(() => {
+    const mql = window.matchMedia(DESKTOP_QUERY);
+    setIsDesktop(mql.matches);
+    const onChange = (e) => setIsDesktop(e.matches);
+    mql.addEventListener("change", onChange);
+    return () => mql.removeEventListener("change", onChange);
+  }, []);
 
   useEffect(() => {
     fetch("/api/books")
@@ -146,9 +163,18 @@ export default function Home() {
     e.preventDefault();
     const booksParamStr = selected && !allSelected ? [...selected].join(",") : "";
     runSearchFor(q, booksParamStr);
+    setOpen(null);
   }
 
-  return (
+  function onResultClick(e, r) {
+    if (!isDesktop) return; // let the <Link> do its normal full-page navigation
+    e.preventDefault();
+    setOpen({ book: r.book_slug, page: r.page });
+  }
+
+  const booksQS = selected && !allSelected ? [...selected].join(",") : "";
+
+  const searchColumn = (
     <div className="page">
       <div className="masthead">
         <h1>חפש בספרים</h1>
@@ -247,13 +273,17 @@ export default function Home() {
         <div style={{ marginTop: 28 }}>
           <div className="results-count">{results.length} results</div>
           {results.map((r, i) => (
-            <div className="result" key={i}>
+            <div
+              className={
+                "result" + (open && open.book === r.book_slug && open.page === r.page ? " result-active" : "")
+              }
+              key={i}
+            >
               <Link
                 href={`/v/${r.book_slug}/${r.page}?q=${encodeURIComponent(q)}${
-                  selected && !allSelected
-                    ? `&books=${encodeURIComponent([...selected].join(","))}`
-                    : ""
+                  booksQS ? `&books=${encodeURIComponent(booksQS)}` : ""
                 }`}
+                onClick={(e) => onResultClick(e, r)}
               >
                 {r.book_title}
               </Link>
@@ -272,4 +302,28 @@ export default function Home() {
       )}
     </div>
   );
+
+  if (isDesktop && open) {
+    return (
+      <div className="split-view">
+        <div className="search-col">{searchColumn}</div>
+        <div className="viewer-col">
+          <PageViewer
+            embedded
+            book={open.book}
+            page={open.page}
+            q={q}
+            onGoTo={(n) => {
+              if (n < 1) return;
+              setOpen((o) => ({ ...o, page: n }));
+            }}
+            onClose={() => setOpen(null)}
+          />
+        </div>
+      </div>
+    );
+  }
+
+  return searchColumn;
 }
+
