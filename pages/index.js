@@ -310,7 +310,7 @@ export default function Home() {
                     className="expand-btn"
                     onClick={() => setExpanded((e) => ({ ...e, [author]: !e[author] }))}
                   >
-                    {isOpen ? "▲" : "▼"}
+                    {isOpen ? "▼" : "▶"}
                   </button>
                 </div>
                 {isOpen && (
@@ -350,7 +350,7 @@ export default function Home() {
                                     })
                                   }
                                 >
-                                  {expandedSeries[`${author}::${g.key}`] ? "▲" : "▼"}
+                                  {expandedSeries[`${author}::${g.key}`] ? "▼" : "▶"}
                                 </button>
                               </div>
                               {expandedSeries[`${author}::${g.key}`] && (
