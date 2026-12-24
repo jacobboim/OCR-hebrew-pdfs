@@ -39,12 +39,32 @@ def load_env():
     for key in ("R2_ACCOUNT_ID", "R2_BUCKET", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY"):
         if os.environ.get(key):
             env[key] = os.environ[key]
+    # Defensively strip whitespace/newlines -- a stray trailing newline or
+    # space from copy-pasting into a GitHub Actions secret is invisible but
+    # breaks SigV4 signing with a misleading SignatureDoesNotMatch.
+    for key in list(env.keys()):
+        env[key] = env[key].strip()
     if "R2_ENDPOINT" not in env and env.get("R2_ACCOUNT_ID"):
         env["R2_ENDPOINT"] = f"https://{env['R2_ACCOUNT_ID']}.r2.cloudflarestorage.com"
     missing = [k for k in ("R2_BUCKET", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_ENDPOINT") if not env.get(k)]
     if missing:
         print(f"Missing required R2 credentials: {missing}")
         sys.exit(1)
+    # Debug: print lengths/char-classes only, never the actual secret values,
+    # so we can confirm the secrets arrived intact without exposing them.
+    print(
+        "[debug] R2_ACCOUNT_ID len=%d R2_BUCKET=%r R2_ACCESS_KEY_ID len=%d (hex=%s) "
+        "R2_SECRET_ACCESS_KEY len=%d (hex=%s) R2_ENDPOINT=%r"
+        % (
+            len(env.get("R2_ACCOUNT_ID", "")),
+            env.get("R2_BUCKET"),
+            len(env["R2_ACCESS_KEY_ID"]),
+            all(c in "0123456789abcdef" for c in env["R2_ACCESS_KEY_ID"]),
+            len(env["R2_SECRET_ACCESS_KEY"]),
+            all(c in "0123456789abcdef" for c in env["R2_SECRET_ACCESS_KEY"]),
+            env.get("R2_ENDPOINT"),
+        )
+    )
     return env
 
 
