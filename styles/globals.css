@@ -484,6 +484,7 @@ body {
   font-size: 1.02rem;
   display: flex;
   align-items: baseline;
+  gap: 5px;
   min-width: 0;
 }
 
@@ -518,6 +519,7 @@ body {
 }
 
 .viewer-page-wrap {
+  position: relative;
   display: flex;
   padding: 28px 20px;
   background: #0f2230;
@@ -538,6 +540,30 @@ body {
   max-width: 100%;
   height: auto;
   border-radius: 6px;
+  transition: opacity 0.2s ease;
+}
+
+.page-spinner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.spinner-ring {
+  width: 42px;
+  height: 42px;
+  border: 4px solid rgba(255, 255, 255, 0.18);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spinner-rotate 0.8s linear infinite;
+}
+
+@keyframes spinner-rotate {
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .highlight-box {

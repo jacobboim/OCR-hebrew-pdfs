@@ -269,9 +269,6 @@ export default function Home() {
           </button>
           <button type="submit">{loading ? "…" : "Search"}</button>
         </form>
-        <div className="hint">
-          Ignores nikud. Several words = all on the same page. Click a result to open the page with your words highlighted.
-        </div>
       </div>
 
       {filterOpen && (

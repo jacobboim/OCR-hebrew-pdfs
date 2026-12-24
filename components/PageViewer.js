@@ -12,9 +12,15 @@ import { useEffect, useRef, useState } from "react";
 //   - onGoTo(pageNumber): called when the prev/next buttons are pressed
 //   - backHref: full mode only — renders a "← לחיפוש" link to this href
 //   - onClose: embedded mode only — renders a "✕ close" button
+// Minimum time the loading spinner stays up, so it reads as a deliberate
+// loading state instead of a flash even when the image comes from cache.
+const MIN_SPINNER_MS = 300;
+
 export default function PageViewer({ book, page, q, onGoTo, backHref, onClose, embedded }) {
   const [data, setData] = useState(null);
   const [displaySize, setDisplaySize] = useState(null);
+  const [imgLoaded, setImgLoaded] = useState(false);
+  const [minTimeDone, setMinTimeDone] = useState(false);
   const imgRef = useRef(null);
 
   useEffect(() => {
@@ -27,6 +33,16 @@ export default function PageViewer({ book, page, q, onGoTo, backHref, onClose, e
       .then(setData);
   }, [book, page, q]);
 
+  // Reset the spinner whenever we switch to a different page image, and
+  // keep it up for at least MIN_SPINNER_MS even if the image loads instantly.
+  useEffect(() => {
+    if (!book || !page) return;
+    setImgLoaded(false);
+    setMinTimeDone(false);
+    const t = setTimeout(() => setMinTimeDone(true), MIN_SPINNER_MS);
+    return () => clearTimeout(t);
+  }, [book, page]);
+
   function onImgLoad() {
     if (imgRef.current) {
       setDisplaySize({
@@ -34,7 +50,10 @@ export default function PageViewer({ book, page, q, onGoTo, backHref, onClose, e
         height: imgRef.current.clientHeight,
       });
     }
+    setImgLoaded(true);
   }
+
+  const showSpinner = !(imgLoaded && minTimeDone);
 
   if (!book || !page) return null;
 
@@ -87,6 +106,11 @@ export default function PageViewer({ book, page, q, onGoTo, backHref, onClose, e
         </div>
       </div>
       <div className="viewer-page-wrap">
+        {showSpinner && (
+          <div className="page-spinner" aria-label="Loading page">
+            <div className="spinner-ring" />
+          </div>
+        )}
         <div className="viewer-page">
           <img
             ref={imgRef}
@@ -97,6 +121,7 @@ export default function PageViewer({ book, page, q, onGoTo, backHref, onClose, e
             }
             alt={`page ${pageNum}`}
             onLoad={onImgLoad}
+            style={{ opacity: showSpinner ? 0 : 1 }}
           />
           {data &&
             displaySize &&
