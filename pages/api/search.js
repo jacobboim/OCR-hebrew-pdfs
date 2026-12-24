@@ -1,9 +1,19 @@
 const { getShardDbs } = require("../../lib/db");
-const { normalize } = require("../../lib/normalize");
+const { normalize, prefixVariants } = require("../../lib/normalize");
 
 // FTS5 special characters that need escaping when a token is wrapped in quotes.
 function ftsQuote(token) {
   return `"${token.replace(/"/g, '""')}"`;
+}
+
+// Build an FTS5 OR-group covering every prefix variant of a token (see
+// lib/normalize.js's prefixVariants — a bare word also matches with ה/ב/ל/ו/מ/כ/ש
+// stuck on the front, and a word typed with one of those prefixes also matches
+// the bare form), so a search for "תורה" also finds "בתורה", "והתורה", etc.
+function variantGroup(token) {
+  const variants = prefixVariants(token);
+  if (variants.length === 1) return ftsQuote(variants[0]);
+  return `(${variants.map(ftsQuote).join(" OR ")})`;
 }
 
 export default async function handler(req, res) {
@@ -14,7 +24,7 @@ export default async function handler(req, res) {
   const tokens = normQ.split(/\s+/).filter(Boolean);
   if (tokens.length === 0) return res.status(200).json({ results: [], total: 0 });
 
-  const matchQuery = tokens.map(ftsQuote).join(" "); // implicit AND between quoted tokens
+  const matchQuery = tokens.map(variantGroup).join(" "); // implicit AND between quoted tokens
   // When the query has 2+ words, also build a NEAR() query: FTS5's native
   // proximity operator, true only when every token appears within N tokens
   // of the others on the same page (order-independent). We use this to
@@ -22,6 +32,10 @@ export default async function handler(req, res) {
   // pages that merely contain all the words scattered far apart — the
   // former is almost always what someone searching a multi-word phrase
   // actually means.
+  // NEAR() requires each argument to be a single bare term (FTS5 rejects an
+  // OR-group inside it), so the proximity tier matches the literal typed
+  // tokens only; prefix-variant matching is still applied in matchQuery below
+  // so a variant-only match still turns up, just outside the "close match" tier.
   const nearQuery =
     tokens.length > 1 ? `NEAR(${tokens.map(ftsQuote).join(" ")}, 12)` : null;
 
