@@ -1,104 +1,201 @@
+@import url("https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;600;700&family=Libre+Franklin:wght@400;500;600&display=swap");
+
+:root {
+  --ink: #221d16;
+  --ink-soft: #5c5345;
+  --parchment: #f3ecd9;
+  --parchment-panel: #fbf6e8;
+  --rule: #ddccA0;
+  --rule-soft: #e9ddbb;
+  --brass: #92641c;
+  --brass-deep: #6b4813;
+  --ember: #8a3324;
+  --highlight: #f0c552;
+}
+
 * {
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
-  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-  background: #faf9f6;
-  color: #222;
+  font-family: "Libre Franklin", "Segoe UI", Tahoma, Arial, sans-serif;
+  background: var(--parchment);
+  background-image: radial-gradient(
+      ellipse 900px 500px at 50% -10%,
+      rgba(146, 100, 28, 0.08),
+      transparent 60%
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(34, 29, 22, 0.015) 0px,
+      rgba(34, 29, 22, 0.015) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
 }
 
 .page {
-  max-width: 860px;
+  max-width: 720px;
   margin: 0 auto;
-  padding: 28px 16px 80px;
+  padding: 48px 20px 90px;
 }
 
-h1 {
-  font-size: 1.5rem;
+.masthead {
   text-align: center;
-  margin-bottom: 18px;
+  margin-bottom: 30px;
+}
+
+.masthead h1 {
+  font-family: "Frank Ruhl Libre", serif;
+  font-weight: 600;
+  font-size: 2.1rem;
+  margin: 0;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+}
+
+.masthead .subtitle {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  margin-top: 6px;
+  letter-spacing: 0.04em;
+}
+
+.masthead-rule {
+  width: 72px;
+  height: 3px;
+  background: var(--brass);
+  margin: 16px auto 0;
+  border-radius: 2px;
 }
 
 .search-row {
   display: flex;
-  gap: 8px;
+  gap: 10px;
+  margin-top: 36px;
 }
 
 .search-row input {
   flex: 1;
-  font-size: 1.1rem;
-  padding: 10px 14px;
-  border: 1px solid #ccc;
-  border-radius: 6px;
+  font-family: "Frank Ruhl Libre", serif;
+  font-size: 1.15rem;
+  padding: 13px 16px;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
   direction: rtl;
+  background: var(--parchment-panel);
+  color: var(--ink);
+  box-shadow: inset 0 1px 2px rgba(34, 29, 22, 0.06);
+}
+
+.search-row input::placeholder {
+  color: #a79a7d;
+}
+
+.search-row input:focus {
+  border-color: var(--brass);
 }
 
 .search-row button {
-  padding: 10px 20px;
-  font-size: 1rem;
-  background: #2c5282;
-  color: white;
+  padding: 10px 22px;
+  font-family: "Libre Franklin", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  background: var(--ink);
+  color: var(--parchment-panel);
   border: none;
-  border-radius: 6px;
+  border-radius: 3px;
   cursor: pointer;
+  transition: background 0.15s ease;
 }
 
-.hint {
-  color: #777;
-  font-size: 0.85rem;
-  margin-top: 8px;
+.search-row button:hover {
+  background: var(--brass-deep);
 }
 
 .filter-toggle {
-  padding: 10px 14px;
-  font-size: 0.95rem;
-  background: #eef2f7;
-  color: #2c5282;
-  border: 1px solid #ccd9e8;
-  border-radius: 6px;
+  padding: 10px 16px;
+  font-family: "Libre Franklin", sans-serif;
+  font-size: 0.88rem;
+  background: transparent;
+  color: var(--brass-deep);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
   cursor: pointer;
   white-space: nowrap;
+  transition: border-color 0.15s ease;
+}
+
+.filter-toggle:hover {
+  border-color: var(--brass);
+}
+
+.hint {
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  margin-top: 10px;
+  line-height: 1.5;
 }
 
 .filter-panel {
-  margin-top: 10px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  background: white;
-  padding: 10px 14px;
+  margin-top: 14px;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--parchment-panel);
+  padding: 14px 18px;
   direction: rtl;
 }
 
 .filter-panel-head {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid #eee;
-  margin-bottom: 8px;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule-soft);
+  margin-bottom: 10px;
   direction: ltr;
+  font-family: "Libre Franklin", sans-serif;
 }
 
 .filter-panel-head button {
-  padding: 4px 10px;
-  font-size: 0.85rem;
-  background: #f0f0f0;
-  border: 1px solid #ccc;
-  border-radius: 5px;
+  padding: 5px 12px;
+  font-size: 0.82rem;
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
   cursor: pointer;
+  color: var(--ink-soft);
+}
+
+.filter-panel-head button:hover {
+  border-color: var(--brass);
+  color: var(--brass-deep);
 }
 
 .filter-count {
-  color: #777;
-  font-size: 0.85rem;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
   margin-right: auto;
 }
 
 .author-group {
-  border-bottom: 1px solid #f0f0f0;
-  padding: 6px 0;
+  border-bottom: 1px solid var(--rule-soft);
+  padding: 8px 0;
+}
+
+.author-group:last-child {
+  border-bottom: none;
 }
 
 .author-row {
@@ -110,25 +207,31 @@ h1 {
 .author-row label {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   cursor: pointer;
+  font-family: "Frank Ruhl Libre", serif;
+  font-size: 1.02rem;
+}
+
+.author-row label strong {
+  font-weight: 500;
 }
 
 .expand-btn {
   background: none;
   border: none;
   cursor: pointer;
-  color: #888;
-  font-size: 0.8rem;
+  color: var(--ink-soft);
+  font-size: 0.72rem;
   padding: 4px 8px;
 }
 
 .book-list {
-  margin-top: 6px;
-  margin-right: 24px;
+  margin-top: 8px;
+  margin-right: 26px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 6px;
   max-height: 260px;
   overflow-y: auto;
 }
@@ -136,86 +239,159 @@ h1 {
 .book-row {
   display: flex;
   align-items: center;
-  gap: 8px;
-  font-size: 0.92rem;
+  gap: 10px;
+  font-family: "Frank Ruhl Libre", serif;
+  font-size: 0.95rem;
   cursor: pointer;
   padding: 2px 0;
 }
 
+.results-count {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+  font-family: "Libre Franklin", sans-serif;
+}
+
 .result {
-  border-top: 1px solid #eee;
-  padding: 14px 0;
+  border-bottom: 1px solid var(--rule-soft);
+  padding: 18px 0;
   direction: rtl;
   text-align: right;
 }
 
+.result:first-child {
+  border-top: 1px solid var(--rule-soft);
+}
+
 .result a {
+  font-family: "Frank Ruhl Libre", serif;
   font-weight: 600;
-  color: #2c5282;
+  font-size: 1.08rem;
+  color: var(--ink);
   text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.result a:hover {
+  color: var(--brass-deep);
+  border-bottom-color: var(--brass);
 }
 
 .result .meta {
-  color: #888;
-  font-size: 0.85rem;
-  margin-right: 8px;
+  direction: ltr;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-soft);
+  font-family: "Libre Franklin", sans-serif;
+  font-size: 0.78rem;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.result .meta .page-badge {
+  background: var(--parchment-panel);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 1px 9px;
 }
 
 .result .snippet {
-  margin-top: 4px;
-  line-height: 1.6;
+  margin-top: 6px;
+  line-height: 1.75;
+  font-family: "Frank Ruhl Libre", serif;
+  font-size: 1rem;
+  color: var(--ink);
 }
 
 .result mark {
-  background: #ffe28a;
-  padding: 0 2px;
+  background: var(--highlight);
+  color: var(--ink);
+  padding: 1px 3px;
   border-radius: 2px;
 }
+
+/* ---- viewer ---- */
 
 .viewer-bar {
   position: sticky;
   top: 0;
-  background: #2c5282;
-  color: white;
-  padding: 10px 16px;
+  z-index: 5;
+  background: var(--ink);
+  color: #efe6d2;
+  padding: 11px 18px;
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   direction: rtl;
+  font-family: "Libre Franklin", sans-serif;
+  border-bottom: 2px solid var(--brass);
 }
 
 .viewer-bar button {
-  background: #3d6ba5;
-  border: none;
-  color: white;
+  background: rgba(239, 230, 210, 0.1);
+  border: 1px solid rgba(239, 230, 210, 0.25);
+  color: #efe6d2;
   padding: 6px 14px;
-  border-radius: 5px;
+  border-radius: 3px;
   cursor: pointer;
-  font-size: 1rem;
+  font-size: 0.95rem;
+  font-family: "Libre Franklin", sans-serif;
+  transition: background 0.15s ease;
+}
+
+.viewer-bar button:hover:not(:disabled) {
+  background: var(--brass);
+  border-color: var(--brass);
 }
 
 .viewer-bar button:disabled {
-  opacity: 0.4;
+  opacity: 0.3;
   cursor: default;
 }
 
 .viewer-bar .title {
   flex: 1;
+  font-family: "Frank Ruhl Libre", serif;
   font-weight: 600;
+  font-size: 1.02rem;
+}
+
+.viewer-bar .title .page-of {
+  font-family: "Libre Franklin", sans-serif;
+  font-weight: 400;
+  font-size: 0.86rem;
+  color: #bfae8a;
+}
+
+.viewer-bar a {
+  color: #efe6d2;
+  font-size: 0.86rem;
+  opacity: 0.85;
+  text-decoration: none;
+}
+
+.viewer-bar a:hover {
+  opacity: 1;
+}
+
+.viewer-bar a.drive-link {
+  text-decoration: underline;
 }
 
 .viewer-page-wrap {
   display: flex;
   justify-content: center;
-  padding: 20px;
-  background: #4a4a4a;
-  min-height: calc(100vh - 52px);
+  padding: 28px 20px;
+  background: #2b2520;
+  min-height: calc(100vh - 54px);
 }
 
 .viewer-page {
   position: relative;
   background: white;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.45);
 }
 
 .viewer-page img {
@@ -226,6 +402,6 @@ h1 {
 
 .highlight-box {
   position: absolute;
-  background: rgba(255, 220, 0, 0.45);
+  background: rgba(240, 197, 82, 0.4);
   border-radius: 2px;
 }

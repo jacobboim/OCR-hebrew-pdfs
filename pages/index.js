@@ -150,11 +150,15 @@ export default function Home() {
 
   return (
     <div className="page">
-      <h1>Search · חפש בספרים</h1>
+      <div className="masthead">
+        <h1>חפש בספרים</h1>
+        <div className="subtitle">Full-text search across the archive</div>
+        <div className="masthead-rule" />
+      </div>
       <form className="search-row" onSubmit={runSearch}>
         <input
           type="text"
-          placeholder="Search in Hebrew · חפש בעברית"
+          placeholder="חפש בעברית"
           value={q}
           onChange={(e) => setQ(e.target.value)}
           dir="rtl"
@@ -164,9 +168,9 @@ export default function Home() {
           className="filter-toggle"
           onClick={() => setFilterOpen((v) => !v)}
         >
-          Filter sefarim · סינון {!allSelected && selected ? `(${selected.size}/${books.length})` : ""}
+          Filter{!allSelected && selected ? ` (${selected.size}/${books.length})` : ""}
         </button>
-        <button type="submit">{loading ? "…" : "Search · חפש"}</button>
+        <button type="submit">{loading ? "…" : "Search"}</button>
       </form>
       <div className="hint">
         Ignores nikud. Several words = all on the same page. Click a result to open the page with your words highlighted.
@@ -240,8 +244,8 @@ export default function Home() {
       )}
 
       {results !== null && (
-        <div style={{ marginTop: 20 }}>
-          <div style={{ color: "#666", marginBottom: 8 }}>{results.length} results</div>
+        <div style={{ marginTop: 28 }}>
+          <div className="results-count">{results.length} results</div>
           {results.map((r, i) => (
             <div className="result" key={i}>
               <Link
@@ -254,8 +258,8 @@ export default function Home() {
                 {r.book_title}
               </Link>
               <span className="meta">
-                {" "}
-                · {r.author} · p.{r.page}
+                <span>{r.author}</span>
+                <span className="page-badge">p.{r.page}</span>
               </span>
               <div className="snippet">
                 {r.snippetParts.map((part, j) =>

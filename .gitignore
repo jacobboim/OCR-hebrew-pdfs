@@ -10,6 +10,10 @@ node_modules/
 /pdfs-ym-likutei-neshamatin/
 /pdfs-ym-shleimim/
 /pdfs-ym-shleimim-ocr/
+/pdfs-sfarim-mitorgamim/
+/pdfs-sfarim-shonim/
+/pdfs-deah-chochma/
+/pdfs-talmidei-mor/
 scripts/__pycache__/
 
 # data/index.db is the working monolithic index that ocr_index.py/text_index.py

@@ -47,20 +47,17 @@ export default function Viewer() {
           הבא ◀
         </button>
         <div className="title">
-          {data?.bookTitle || book} · {pageNum}
-          {pageCount ? ` / ${pageCount}` : ""}
+          {data?.bookTitle || book}
+          <span className="page-of">
+            {" "}
+            {pageNum}
+            {pageCount ? ` / ${pageCount}` : ""}
+          </span>
         </div>
-        <a href={`/?q=${encodeURIComponent(q || "")}${booksQS}`} style={{ color: "white" }}>
-          ← Search
-        </a>
+        <a href={`/?q=${encodeURIComponent(q || "")}${booksQS}`}>← לחיפוש</a>
         {data?.driveUrl && (
-          <a
-            href={data.driveUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ color: "white", textDecoration: "underline" }}
-          >
-            Open in Drive ↗
+          <a href={data.driveUrl} target="_blank" rel="noopener noreferrer" className="drive-link">
+            פתח בדרייב
           </a>
         )}
       </div>
