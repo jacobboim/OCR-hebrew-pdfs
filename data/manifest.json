@@ -84,11 +84,23 @@
       "shard": "shard-0000",
       "title": "מאמרי שיר השירים"
     },
+    "mkhvn-shbtkh": {
+      "author": "Rav Kluger",
+      "page_count": 907,
+      "shard": "shard-0001",
+      "title": "מכון שבתך"
+    },
     "mkhvn-shbtkh-prk-shyrh-prk-g-vd": {
       "author": "Rav Kluger",
       "page_count": 756,
       "shard": "shard-0000",
       "title": "מכון שבתך - פרק שירה פרק ג_ וד_"
+    },
+    "mkhvn-shbtkh-tshry": {
+      "author": "Rav Kluger",
+      "page_count": 723,
+      "shard": "shard-0001",
+      "title": "מכון שבתך - תשרי"
     },
     "my-soul-desire-1": {
       "author": "Rav Kluger",
@@ -113,6 +125,48 @@
       "page_count": 244,
       "shard": "shard-0000",
       "title": "ner lragli vesamron chanukah"
+    },
+    "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh": {
+      "author": "Rav Mottel",
+      "page_count": 1075,
+      "shard": "shard-0001",
+      "title": "אוצר גליוני דברי תורה סטיטשין - תש_ע"
+    },
+    "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-a": {
+      "author": "Rav Mottel",
+      "page_count": 1135,
+      "shard": "shard-0001",
+      "title": "אוצר גליוני דברי תורה סטיטשין - תשע_א_"
+    },
+    "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-b": {
+      "author": "Rav Mottel",
+      "page_count": 1128,
+      "shard": "shard-0001",
+      "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ב_"
+    },
+    "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-d": {
+      "author": "Rav Mottel",
+      "page_count": 1407,
+      "shard": "shard-0001",
+      "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ד_"
+    },
+    "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-g": {
+      "author": "Rav Mottel",
+      "page_count": 1344,
+      "shard": "shard-0001",
+      "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ג_"
+    },
+    "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshs-t": {
+      "author": "Rav Mottel",
+      "page_count": 709,
+      "shard": "shard-0001",
+      "title": "אוצר גליוני דברי תורה סטיטשין - תשס_ט"
+    },
+    "rmt-kvbts-shy-vry-lkvty-mvhr-n": {
+      "author": "Rav Mottel",
+      "page_count": 316,
+      "shard": "shard-0001",
+      "title": "קובץ שיעורי לקוטי מוהר_ן"
     },
     "vhtkdyshty": {
       "author": "Rav Kluger",
