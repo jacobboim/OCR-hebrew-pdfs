@@ -246,6 +246,37 @@ body {
   padding: 2px 0;
 }
 
+.series-group {
+  padding: 2px 0;
+}
+
+.series-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.series-row label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-family: "Frank Ruhl Libre", serif;
+  font-size: 0.95rem;
+}
+
+.series-row .expand-btn {
+  font-size: 0.62rem;
+  padding: 2px 6px;
+}
+
+.series-sublist {
+  margin-top: 4px;
+  margin-right: 22px;
+  max-height: none;
+  overflow-y: visible;
+}
+
 .results-count {
   color: var(--ink-soft);
   font-size: 0.85rem;

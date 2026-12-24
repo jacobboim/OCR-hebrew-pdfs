@@ -14,6 +14,55 @@ const CACHE_KEY = "ocr-search-last";
 // navigation to /v/[book]/[page] as before.
 const DESKTOP_QUERY = "(min-width: 900px)";
 
+// Authors whose sefarim list is long enough (many multi-volume series) to
+// benefit from a second grouping level in the filter panel: sefarim sharing
+// a base title (e.g. the 6 אשיחה בחוקיך volumes) collapse into one parent
+// checkbox with its own expand arrow. Rav Mottel has too few sefarim to need
+// this, so he's left out on purpose.
+const SERIES_GROUPED_AUTHORS = new Set(["Rav Kluger", "Rav Itchie Meir Morgenstern"]);
+
+// Derives a "series" grouping key from a book title: sefarim that reduce to
+// the same key are presented as volumes of one series. This is a heuristic,
+// not a lookup table, so it tolerates the archive's inconsistent OCR'd
+// titles (stray leading "_", missing spaces before a dash, a trailing
+// Arabic-numeral volume number) without needing per-book metadata.
+function seriesKeyFor(title) {
+  const clean = (title || "").replace(/^_+|_+$/g, "");
+  const rawTokens = clean.split(/\s+/).filter(Boolean);
+  const meaningful = [];
+  for (const raw of rawTokens) {
+    let t = raw.replace(/^[-_'"().,]+|[-_'"().,]+$/g, "");
+    if (!t) continue;
+    if (/^\d+$/.test(t)) continue; // a bare index number, not part of the name
+    t = t.replace(/\d+$/, ""); // "תניא1" -> "תניא", "desire 1" -> "desire"
+    if (!t) continue;
+    meaningful.push(t);
+    if (meaningful.length === 2) break;
+  }
+  return meaningful.join(" ") || clean;
+}
+
+// Groups one author's books into series (2+ books sharing a key) and
+// singles (everything else), in first-seen order, so the alphabetical-ish
+// order the API already returns is preserved.
+function groupBySeries(authorBooks) {
+  const byKey = new Map();
+  for (const b of authorBooks) {
+    const key = seriesKeyFor(b.title);
+    if (!byKey.has(key)) byKey.set(key, []);
+    byKey.get(key).push(b);
+  }
+  const groups = [];
+  const seen = new Set();
+  for (const b of authorBooks) {
+    const key = seriesKeyFor(b.title);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    groups.push({ key, books: byKey.get(key) });
+  }
+  return groups;
+}
+
 export default function Home() {
   const router = useRouter();
   const [q, setQ] = useState("");
@@ -21,6 +70,7 @@ export default function Home() {
   const [selected, setSelected] = useState(null); // null until loaded; then Set<slug>
   const [filterOpen, setFilterOpen] = useState(false);
   const [expanded, setExpanded] = useState({}); // author -> bool
+  const [expandedSeries, setExpandedSeries] = useState({}); // "author::seriesKey" -> bool
   const [results, setResults] = useState(null);
   const [loading, setLoading] = useState(false);
   const [isDesktop, setIsDesktop] = useState(false);
@@ -115,6 +165,26 @@ export default function Home() {
       const next = new Set(prev);
       const turnOn = state !== "all"; // "all" -> turn off; "none"/"some" -> turn on
       for (const b of authorBooks) {
+        if (turnOn) next.add(b.slug);
+        else next.delete(b.slug);
+      }
+      return next;
+    });
+  }
+
+  function groupState(groupBooks) {
+    const n = groupBooks.filter((b) => selected?.has(b.slug)).length;
+    if (n === 0) return "none";
+    if (n === groupBooks.length) return "all";
+    return "some";
+  }
+
+  function toggleGroup(groupBooks) {
+    const state = groupState(groupBooks);
+    setSelected((prev) => {
+      const next = new Set(prev);
+      const turnOn = state !== "all";
+      for (const b of groupBooks) {
         if (turnOn) next.add(b.slug);
         else next.delete(b.slug);
       }
@@ -245,16 +315,71 @@ export default function Home() {
                 </div>
                 {isOpen && (
                   <div className="book-list">
-                    {authorBooks.map((b) => (
-                      <label className="book-row" key={b.slug}>
-                        <input
-                          type="checkbox"
-                          checked={selected?.has(b.slug) || false}
-                          onChange={() => toggleBook(b.slug)}
-                        />
-                        {b.title}
-                      </label>
-                    ))}
+                    {SERIES_GROUPED_AUTHORS.has(author)
+                      ? groupBySeries(authorBooks).map((g) =>
+                          g.books.length === 1 ? (
+                            <label className="book-row" key={g.books[0].slug}>
+                              <input
+                                type="checkbox"
+                                checked={selected?.has(g.books[0].slug) || false}
+                                onChange={() => toggleBook(g.books[0].slug)}
+                              />
+                              {g.books[0].title}
+                            </label>
+                          ) : (
+                            <div className="series-group" key={g.key}>
+                              <div className="series-row">
+                                <label>
+                                  <input
+                                    type="checkbox"
+                                    checked={groupState(g.books) === "all"}
+                                    ref={(el) => {
+                                      if (el) el.indeterminate = groupState(g.books) === "some";
+                                    }}
+                                    onChange={() => toggleGroup(g.books)}
+                                  />
+                                  {g.key} ({g.books.length})
+                                </label>
+                                <button
+                                  type="button"
+                                  className="expand-btn"
+                                  onClick={() =>
+                                    setExpandedSeries((e) => {
+                                      const seriesId = `${author}::${g.key}`;
+                                      return { ...e, [seriesId]: !e[seriesId] };
+                                    })
+                                  }
+                                >
+                                  {expandedSeries[`${author}::${g.key}`] ? "▲" : "▼"}
+                                </button>
+                              </div>
+                              {expandedSeries[`${author}::${g.key}`] && (
+                                <div className="book-list series-sublist">
+                                  {g.books.map((b) => (
+                                    <label className="book-row" key={b.slug}>
+                                      <input
+                                        type="checkbox"
+                                        checked={selected?.has(b.slug) || false}
+                                        onChange={() => toggleBook(b.slug)}
+                                      />
+                                      {b.title}
+                                    </label>
+                                  ))}
+                                </div>
+                              )}
+                            </div>
+                          )
+                        )
+                      : authorBooks.map((b) => (
+                          <label className="book-row" key={b.slug}>
+                            <input
+                              type="checkbox"
+                              checked={selected?.has(b.slug) || false}
+                              onChange={() => toggleBook(b.slug)}
+                            />
+                            {b.title}
+                          </label>
+                        ))}
                   </div>
                 )}
               </div>
