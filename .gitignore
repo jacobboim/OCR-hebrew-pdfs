@@ -6,6 +6,11 @@ node_modules/
 /pdfs-source-ym/
 /pdfs-source-ym-ocr/
 /pdfs-source-already-indexed/
+/pdfs-rav-mottel/
+/pdfs-ym-likutei-neshamatin/
+/pdfs-ym-shleimim/
+/pdfs-ym-shleimim-ocr/
+scripts/__pycache__/
 
 # data/index.db is the working monolithic index that ocr_index.py/text_index.py
 # write to — it's only a build intermediate now. scripts/split_db.py converts it
