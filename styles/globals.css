@@ -51,6 +51,97 @@ h1 {
   margin-top: 8px;
 }
 
+.filter-toggle {
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  background: #eef2f7;
+  color: #2c5282;
+  border: 1px solid #ccd9e8;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.filter-panel {
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  padding: 10px 14px;
+  direction: rtl;
+}
+
+.filter-panel-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 8px;
+  direction: ltr;
+}
+
+.filter-panel-head button {
+  padding: 4px 10px;
+  font-size: 0.85rem;
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.filter-count {
+  color: #777;
+  font-size: 0.85rem;
+  margin-right: auto;
+}
+
+.author-group {
+  border-bottom: 1px solid #f0f0f0;
+  padding: 6px 0;
+}
+
+.author-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.author-row label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.expand-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #888;
+  font-size: 0.8rem;
+  padding: 4px 8px;
+}
+
+.book-list {
+  margin-top: 6px;
+  margin-right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.book-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.92rem;
+  cursor: pointer;
+  padding: 2px 0;
+}
+
 .result {
   border-top: 1px solid #eee;
   padding: 14px 0;
