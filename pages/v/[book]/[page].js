@@ -57,7 +57,7 @@ export default function Viewer() {
         <div className="viewer-page">
           <img
             ref={imgRef}
-            src={`/api/image/${book}/${pageNum}`}
+            src={`/pages/${book}/${pageNum}.jpg`}
             alt={`page ${pageNum}`}
             onLoad={onImgLoad}
           />
