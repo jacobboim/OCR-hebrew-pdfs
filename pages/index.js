@@ -109,9 +109,31 @@ export default function Home() {
   // as reconstructed by the viewer's "back to search" link) or, failing
   // that, from the session cache (e.g. browser back button). Runs once
   // router.query is populated.
+  //
+  // A real page reload (Cmd+R / F5 / the browser's reload button) is the
+  // one exception: that should always start from a blank search, not
+  // whatever was last looked up. The Navigation Timing API tells us
+  // whether this load was a "reload" as opposed to a normal navigation or
+  // a back/forward — so only that case clears the cache and strips the
+  // query string back to a bare "/".
   useEffect(() => {
     if (!router.isReady || restoredFromUrl.current) return;
     restoredFromUrl.current = true;
+
+    const navEntry = performance.getEntriesByType("navigation")[0];
+    const isReload = navEntry ? navEntry.type === "reload" : performance.navigation?.type === 1;
+    if (isReload) {
+      try {
+        sessionStorage.removeItem(CACHE_KEY);
+      } catch (e) {
+        // ignore
+      }
+      if (router.query.q) {
+        router.replace({ pathname: "/" }, undefined, { shallow: true });
+      }
+      return;
+    }
+
     const urlQ = router.query.q;
     if (typeof urlQ === "string" && urlQ) {
       setQ(urlQ);
