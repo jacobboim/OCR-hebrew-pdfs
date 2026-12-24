@@ -1,11 +1,27 @@
 name: R2 image migration (one-off)
 
-# Manually-triggered workflow to upload a fixed list of public/pages/<slug>
-# folders (scripts/r2_migrate_list.txt) to the Cloudflare R2 bucket used
-# for offloading page images out of the git repo. Safe to re-run: the
-# upload script skips files that are already present with a matching size.
+# Manually-triggered workflow to upload a list of public/pages/<slug>
+# folders to one of the Cloudflare R2 buckets used for offloading page
+# images out of the git repo. Safe to re-run: the upload script skips
+# files that are already present with a matching size.
+#
+# "bucket" picks which set of repo secrets to use:
+#   bucket1 -> R2_ACCOUNT_ID / R2_BUCKET / R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY
+#              (the original ocr-hebrew-pdfs-images bucket)
+#   bucket2 -> R2_ACCOUNT_ID_2 / R2_BUCKET_2 / R2_ACCESS_KEY_ID_2 / R2_SECRET_ACCESS_KEY_2
+#              (the second account's ocr-hebrew-pdfs-images-2 bucket)
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      bucket:
+        description: "Which bucket's secrets to use"
+        type: choice
+        options: [bucket1, bucket2]
+        default: bucket1
+      list_file:
+        description: "Path to the newline-separated list of public/pages/<slug> dirs to upload"
+        type: string
+        default: scripts/r2_migrate_list.txt
 
 jobs:
   upload:
@@ -25,8 +41,8 @@ jobs:
 
       - name: Upload to R2
         env:
-          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
-          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-        run: python3 scripts/upload_to_r2.py scripts/r2_migrate_list.txt
+          R2_ACCOUNT_ID: ${{ inputs.bucket == 'bucket2' && secrets.R2_ACCOUNT_ID_2 || secrets.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ inputs.bucket == 'bucket2' && secrets.R2_BUCKET_2 || secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ inputs.bucket == 'bucket2' && secrets.R2_ACCESS_KEY_ID_2 || secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ inputs.bucket == 'bucket2' && secrets.R2_SECRET_ACCESS_KEY_2 || secrets.R2_SECRET_ACCESS_KEY }}
+        run: python3 scripts/upload_to_r2.py "${{ inputs.list_file }}"
