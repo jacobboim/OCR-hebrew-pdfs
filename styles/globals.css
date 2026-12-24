@@ -1,16 +1,17 @@
-@import url("https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;600;700&family=Libre+Franklin:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;600;700;900&family=Inter:wght@400;500;600;700&display=swap");
 
 :root {
-  --ink: #221d16;
-  --ink-soft: #5c5345;
-  --parchment: #f3ecd9;
-  --parchment-panel: #fbf6e8;
-  --rule: #ddccA0;
-  --rule-soft: #e9ddbb;
-  --brass: #92641c;
-  --brass-deep: #6b4813;
-  --ember: #8a3324;
-  --highlight: #f0c552;
+  --ink: #0f2230;
+  --ink-soft: #4d6675;
+  --bg: #eef4f7;
+  --panel: #ffffff;
+  --border: #c3dae6;
+  --border-soft: #dceaf0;
+  --accent: #0e7490;
+  --accent-deep: #0b5a70;
+  --tag-bg: #ece3f6;
+  --tag-color: #7a4fb0;
+  --highlight: #0e749018;
 }
 
 * {
@@ -23,30 +24,18 @@ html {
 
 body {
   margin: 0;
-  font-family: "Libre Franklin", "Segoe UI", Tahoma, Arial, sans-serif;
-  background: var(--parchment);
-  background-image: radial-gradient(
-      ellipse 900px 500px at 50% -10%,
-      rgba(146, 100, 28, 0.08),
-      transparent 60%
-    ),
-    repeating-linear-gradient(
-      0deg,
-      rgba(34, 29, 22, 0.015) 0px,
-      rgba(34, 29, 22, 0.015) 1px,
-      transparent 1px,
-      transparent 3px
-    );
+  font-family: "Inter", "Segoe UI", Tahoma, Arial, sans-serif;
+  background: var(--bg);
   color: var(--ink);
 }
 
 :focus-visible {
-  outline: 2px solid var(--brass);
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
 .page {
-  max-width: 720px;
+  max-width: 760px;
   margin: 0 auto;
   padding: 48px 20px 90px;
 }
@@ -58,87 +47,83 @@ body {
 
 .masthead h1 {
   font-family: "Frank Ruhl Libre", serif;
-  font-weight: 600;
-  font-size: 2.1rem;
+  font-weight: 900;
+  font-size: 2.2rem;
   margin: 0;
   letter-spacing: 0.01em;
-  color: var(--ink);
+  color: var(--accent);
 }
 
 .masthead .subtitle {
-  font-size: 0.82rem;
+  font-size: 0.85rem;
   color: var(--ink-soft);
-  margin-top: 6px;
-  letter-spacing: 0.04em;
+  margin-top: 8px;
 }
 
 .masthead-rule {
-  width: 72px;
-  height: 3px;
-  background: var(--brass);
-  margin: 16px auto 0;
-  border-radius: 2px;
+  display: none;
 }
 
 .search-row {
   display: flex;
   gap: 10px;
-  margin-top: 36px;
+  margin-top: 30px;
 }
 
 .search-row input {
   flex: 1;
   font-family: "Frank Ruhl Libre", serif;
-  font-size: 1.15rem;
-  padding: 13px 16px;
-  border: 1px solid var(--rule);
-  border-radius: 3px;
+  font-size: 1.1rem;
+  padding: 13px 20px;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
   direction: rtl;
-  background: var(--parchment-panel);
+  background: var(--panel);
   color: var(--ink);
-  box-shadow: inset 0 1px 2px rgba(34, 29, 22, 0.06);
 }
 
 .search-row input::placeholder {
-  color: #a79a7d;
+  color: #93a8b4;
 }
 
 .search-row input:focus {
-  border-color: var(--brass);
+  border-color: var(--accent);
 }
 
 .search-row button {
-  padding: 10px 22px;
-  font-family: "Libre Franklin", sans-serif;
+  padding: 10px 26px;
+  font-family: "Inter", sans-serif;
   font-size: 0.95rem;
-  font-weight: 500;
-  background: var(--ink);
-  color: var(--parchment-panel);
+  font-weight: 700;
+  background: var(--accent);
+  color: #fff;
   border: none;
-  border-radius: 3px;
+  border-radius: 999px;
   cursor: pointer;
   transition: background 0.15s ease;
 }
 
 .search-row button:hover {
-  background: var(--brass-deep);
+  background: var(--accent-deep);
 }
 
 .filter-toggle {
-  padding: 10px 16px;
-  font-family: "Libre Franklin", sans-serif;
+  padding: 10px 18px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
   font-size: 0.88rem;
-  background: transparent;
-  color: var(--brass-deep);
-  border: 1px solid var(--rule);
-  border-radius: 3px;
+  background: var(--panel);
+  color: var(--ink-soft);
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
   cursor: pointer;
   white-space: nowrap;
-  transition: border-color 0.15s ease;
+  transition: border-color 0.15s ease, color 0.15s ease;
 }
 
 .filter-toggle:hover {
-  border-color: var(--brass);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .hint {
@@ -150,37 +135,39 @@ body {
 
 .filter-panel {
   margin-top: 14px;
-  border: 1px solid var(--rule);
-  border-radius: 4px;
-  background: var(--parchment-panel);
-  padding: 14px 18px;
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  background: var(--panel);
+  box-shadow: 0 2px 10px rgba(15, 34, 48, 0.06);
+  padding: 16px 20px;
   direction: rtl;
 }
 
 .filter-panel-head {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid var(--rule-soft);
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-soft);
   margin-bottom: 10px;
   direction: ltr;
-  font-family: "Libre Franklin", sans-serif;
+  font-family: "Inter", sans-serif;
 }
 
 .filter-panel-head button {
-  padding: 5px 12px;
-  font-size: 0.82rem;
-  background: transparent;
-  border: 1px solid var(--rule);
-  border-radius: 3px;
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--panel);
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
   cursor: pointer;
   color: var(--ink-soft);
 }
 
 .filter-panel-head button:hover {
-  border-color: var(--brass);
-  color: var(--brass-deep);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .filter-count {
@@ -190,7 +177,7 @@ body {
 }
 
 .author-group {
-  border-bottom: 1px solid var(--rule-soft);
+  border-bottom: 1px solid var(--border-soft);
   padding: 8px 0;
 }
 
@@ -211,17 +198,19 @@ body {
   cursor: pointer;
   font-family: "Frank Ruhl Libre", serif;
   font-size: 1.02rem;
+  accent-color: var(--accent);
 }
 
 .author-row label strong {
-  font-weight: 500;
+  font-weight: 600;
+  color: var(--ink);
 }
 
 .expand-btn {
   background: none;
   border: none;
   cursor: pointer;
-  color: var(--ink-soft);
+  color: var(--accent);
   font-size: 0.72rem;
   padding: 4px 8px;
 }
@@ -242,8 +231,10 @@ body {
   gap: 10px;
   font-family: "Frank Ruhl Libre", serif;
   font-size: 0.95rem;
+  color: var(--ink);
   cursor: pointer;
   padding: 2px 0;
+  accent-color: var(--accent);
 }
 
 .series-group {
@@ -263,6 +254,8 @@ body {
   cursor: pointer;
   font-family: "Frank Ruhl Libre", serif;
   font-size: 0.95rem;
+  color: var(--ink);
+  accent-color: var(--accent);
 }
 
 .series-row .expand-btn {
@@ -280,24 +273,29 @@ body {
 .results-count {
   color: var(--ink-soft);
   font-size: 0.85rem;
-  margin-bottom: 4px;
-  font-family: "Libre Franklin", sans-serif;
+  margin-bottom: 14px;
+  font-family: "Inter", sans-serif;
 }
 
 .result {
-  border-bottom: 1px solid var(--rule-soft);
-  padding: 18px 0;
+  background: var(--panel);
+  border: 1.5px solid var(--border-soft);
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(15, 34, 48, 0.06);
+  padding: 16px 20px;
+  margin-bottom: 14px;
   direction: rtl;
   text-align: right;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
 }
 
-.result:first-child {
-  border-top: 1px solid var(--rule-soft);
+.result:hover {
+  box-shadow: 0 4px 14px rgba(15, 34, 48, 0.12);
 }
 
 .result a {
   font-family: "Frank Ruhl Libre", serif;
-  font-weight: 600;
+  font-weight: 700;
   font-size: 1.08rem;
   color: var(--ink);
   text-decoration: none;
@@ -305,8 +303,7 @@ body {
 }
 
 .result a:hover {
-  color: var(--brass-deep);
-  border-bottom-color: var(--brass);
+  color: var(--accent);
 }
 
 .result .meta {
@@ -315,32 +312,42 @@ body {
   align-items: center;
   gap: 6px;
   color: var(--ink-soft);
-  font-family: "Libre Franklin", sans-serif;
-  font-size: 0.78rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
   margin-right: 10px;
   vertical-align: middle;
 }
 
+.result .meta span:first-child {
+  background: var(--tag-bg);
+  color: var(--tag-color);
+  border-radius: 999px;
+  padding: 3px 11px;
+  letter-spacing: 0.01em;
+}
+
 .result .meta .page-badge {
-  background: var(--parchment-panel);
-  border: 1px solid var(--rule);
-  border-radius: 10px;
-  padding: 1px 9px;
+  background: transparent;
+  border: none;
+  color: var(--ink-soft);
+  padding: 0;
 }
 
 .result .snippet {
-  margin-top: 6px;
-  line-height: 1.75;
+  margin-top: 10px;
+  line-height: 1.8;
   font-family: "Frank Ruhl Libre", serif;
   font-size: 1rem;
-  color: var(--ink);
+  color: #405164;
 }
 
 .result mark {
   background: var(--highlight);
-  color: var(--ink);
+  color: var(--accent);
+  font-weight: 700;
   padding: 1px 3px;
-  border-radius: 2px;
+  border-radius: 3px;
 }
 
 /* ---- viewer ---- */
@@ -349,32 +356,34 @@ body {
   position: sticky;
   top: 0;
   z-index: 5;
-  background: var(--ink);
-  color: #efe6d2;
+  background: var(--panel);
+  color: var(--ink);
   padding: 11px 18px;
   display: flex;
   align-items: center;
   gap: 14px;
   direction: rtl;
-  font-family: "Libre Franklin", sans-serif;
-  border-bottom: 2px solid var(--brass);
+  font-family: "Inter", sans-serif;
+  border-bottom: 1.5px solid var(--border);
 }
 
 .viewer-bar button {
-  background: rgba(239, 230, 210, 0.1);
-  border: 1px solid rgba(239, 230, 210, 0.25);
-  color: #efe6d2;
+  background: var(--panel);
+  border: 1.5px solid var(--border);
+  color: var(--accent);
   padding: 6px 14px;
-  border-radius: 3px;
+  border-radius: 999px;
   cursor: pointer;
-  font-size: 0.95rem;
-  font-family: "Libre Franklin", sans-serif;
-  transition: background 0.15s ease;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: "Inter", sans-serif;
+  transition: background 0.15s ease, color 0.15s ease;
 }
 
 .viewer-bar button:hover:not(:disabled) {
-  background: var(--brass);
-  border-color: var(--brass);
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
 }
 
 .viewer-bar button:disabled {
@@ -385,26 +394,26 @@ body {
 .viewer-bar .title {
   flex: 1;
   font-family: "Frank Ruhl Libre", serif;
-  font-weight: 600;
+  font-weight: 700;
   font-size: 1.02rem;
 }
 
 .viewer-bar .title .page-of {
-  font-family: "Libre Franklin", sans-serif;
-  font-weight: 400;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
   font-size: 0.86rem;
-  color: #bfae8a;
+  color: var(--ink-soft);
 }
 
 .viewer-bar a {
-  color: #efe6d2;
+  color: var(--accent);
   font-size: 0.86rem;
-  opacity: 0.85;
+  font-weight: 600;
   text-decoration: none;
 }
 
 .viewer-bar a:hover {
-  opacity: 1;
+  color: var(--accent-deep);
 }
 
 .viewer-bar a.drive-link {
@@ -415,14 +424,16 @@ body {
   display: flex;
   justify-content: center;
   padding: 28px 20px;
-  background: #2b2520;
+  background: #0f2230;
   min-height: calc(100vh - 54px);
 }
 
 .viewer-page {
   position: relative;
   background: white;
-  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.4);
+  border-radius: 6px;
+  overflow: hidden;
 }
 
 .viewer-page img {
@@ -433,7 +444,7 @@ body {
 
 .highlight-box {
   position: absolute;
-  background: rgba(240, 197, 82, 0.4);
+  background: rgba(14, 116, 144, 0.35);
   border-radius: 2px;
 }
 
@@ -450,7 +461,8 @@ body {
   width: 460px;
   max-height: 100vh;
   overflow-y: auto;
-  border-right: 1px solid var(--rule-soft);
+  border-right: 1.5px solid var(--border);
+  background: var(--bg);
 }
 
 .split-view .search-col .page {
@@ -485,8 +497,6 @@ body {
 }
 
 .result.result-active {
-  background: var(--parchment-panel);
-  border-right: 3px solid var(--brass);
-  margin-right: -3px;
-  padding-right: 15px;
+  border-color: var(--accent);
+  box-shadow: 0 4px 14px rgba(15, 34, 48, 0.12);
 }
