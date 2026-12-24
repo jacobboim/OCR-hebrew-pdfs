@@ -120,6 +120,12 @@
       "shard": "shard-0002",
       "title": "מלוך - ראש השנה חלק ב"
     },
+    "mrpa-lshvn": {
+      "author": "Rav Kluger",
+      "page_count": 633,
+      "shard": "shard-0002",
+      "title": "מרפא לשון"
+    },
     "my-soul-desire-1": {
       "author": "Rav Kluger",
       "page_count": 416,
@@ -144,46 +150,88 @@
       "shard": "shard-0000",
       "title": "ner lragli vesamron chanukah"
     },
+    "nplavtykh-ashyhh": {
+      "author": "Rav Kluger",
+      "page_count": 648,
+      "shard": "shard-0002",
+      "title": "נפלאותיך אשיחה"
+    },
+    "nr-lrgly-hnvkhh": {
+      "author": "Rav Kluger",
+      "page_count": 339,
+      "shard": "shard-0002",
+      "title": "נר לרגלי - חנוכה"
+    },
+    "nzr-yshral-a": {
+      "author": "Rav Kluger",
+      "page_count": 720,
+      "shard": "shard-0002",
+      "title": "נזר ישראל - א"
+    },
+    "nzr-yshral-b": {
+      "author": "Rav Kluger",
+      "page_count": 471,
+      "shard": "shard-0002",
+      "title": "נזר ישראל - ב"
+    },
+    "nzr-yshral-d": {
+      "author": "Rav Kluger",
+      "page_count": 857,
+      "shard": "shard-0002",
+      "title": "נזר ישראל - ד"
+    },
+    "nzr-yshral-g": {
+      "author": "Rav Kluger",
+      "page_count": 761,
+      "shard": "shard-0002",
+      "title": "נזר ישראל - ג"
+    },
+    "nzr-yshral-nyshvayn": {
+      "author": "Rav Kluger",
+      "page_count": 526,
+      "shard": "shard-0002",
+      "title": "נזר ישראל - נישואין"
+    },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh": {
       "author": "Rav Mottel",
       "page_count": 1075,
-      "shard": "shard-0001",
+      "shard": "shard-0002",
       "title": "אוצר גליוני דברי תורה סטיטשין - תש_ע"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-a": {
       "author": "Rav Mottel",
       "page_count": 1135,
-      "shard": "shard-0001",
+      "shard": "shard-0002",
       "title": "אוצר גליוני דברי תורה סטיטשין - תשע_א_"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-b": {
       "author": "Rav Mottel",
       "page_count": 1128,
-      "shard": "shard-0001",
+      "shard": "shard-0002",
       "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ב_"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-d": {
       "author": "Rav Mottel",
       "page_count": 1407,
-      "shard": "shard-0001",
+      "shard": "shard-0002",
       "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ד_"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-g": {
       "author": "Rav Mottel",
       "page_count": 1344,
-      "shard": "shard-0001",
+      "shard": "shard-0002",
       "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ג_"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshs-t": {
       "author": "Rav Mottel",
       "page_count": 709,
-      "shard": "shard-0001",
+      "shard": "shard-0002",
       "title": "אוצר גליוני דברי תורה סטיטשין - תשס_ט"
     },
     "rmt-kvbts-shy-vry-lkvty-mvhr-n": {
       "author": "Rav Mottel",
       "page_count": 316,
-      "shard": "shard-0001",
+      "shard": "shard-0003",
       "title": "קובץ שיעורי לקוטי מוהר_ן"
     },
     "vhtkdyshty": {
@@ -424,46 +472,47 @@
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/12sLFfA4FpLctwTC2etBvm2j-c7J0Svto/view",
       "page_count": 726,
-      "shard": "shard-0002",
+      "shard": "shard-0003",
       "title": "ליקוטי ים החכמה - מועדים"
     },
     "ym-lykvty-ym-hhkhmh-nyynym-b-bvdt-h-hlk-a": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1V5_OUM6vKfWZOv3oYVJPej88LLDV4u6f/view",
       "page_count": 682,
-      "shard": "shard-0002",
+      "shard": "shard-0003",
       "title": "ליקוטי ים החכמה - עניינים בעבודת ה_ - חלק א"
     },
     "ym-lykvty-ym-hhkhmh-nyynym-b-bvdt-h-hlk-b": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/10uGTWGBn7HnK2podXWLkaPF_StTuZB_0/view",
       "page_count": 631,
-      "shard": "shard-0002",
+      "shard": "shard-0003",
       "title": "ליקוטי ים החכמה - עניינים בעבודת ה_ - חלק ב"
     },
     "ym-lykvty-ym-hhkhmh-pvrym": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1ycYpXVekFcfA_ba_ChlZ0exU7R_CEnX8/view",
       "page_count": 820,
-      "shard": "shard-0002",
+      "shard": "shard-0003",
       "title": "ליקוטי ים החכמה - פורים"
     },
     "ym-lykvty-ym-hhkhmh-shbt-lylh": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1ZvDeAGWd-IzSMaGjaxGpzvLLlVhwRrFl/view",
       "page_count": 429,
-      "shard": "shard-0000",
+      "shard": "shard-0003",
       "title": "ליקוטי ים החכמה שבת-לילה"
     },
     "ym-lykvty-ym-hhkhmh-yrh-haytnym": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1xRdN2_B78pTk5mxD-2_00SumRB5VJ1Ov/view",
       "page_count": 819,
-      "shard": "shard-0000",
+      "shard": "shard-0003",
       "title": "ליקוטי ים החכמה - ירח האיתנים"
     },
     "ym-mpth-d-h-hkhmh-vym-hhkhmh-mhdvrh-m-vdkhnt": {
       "author": "Rav Itchie Meir Morgenstern",
+      "drive_url": "https://drive.google.com/file/d/1zy3yq90E_yZ1oQwQfUU0WEs77qCHvzkU/view",
       "page_count": 422,
       "shard": "shard-0001",
       "title": "מפתח דעה חכמה וים החכמה מהדורה מעודכנת"
@@ -472,7 +521,7 @@
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1lHctoBSkPFB22HAmIAe2I1RPhU3-BDzi/view",
       "page_count": 748,
-      "shard": "shard-0002",
+      "shard": "shard-0003",
       "title": "נשמתין חדתין ע עא"
     },
     "ym-prsht-nh-tshsh-bryt": {
@@ -493,11 +542,17 @@
       "shard": "shard-0001",
       "title": "שבועות פשט למייל"
     },
+    "ym-shy-vry-ym-hhkhmh-kblh-tshp": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 557,
+      "shard": "shard-0003",
+      "title": "שיעורי ים החכמה-קבלה -תשפ"
+    },
     "ym-spr-nshmtyn-hdtyn-shmvt": {
       "author": "Rav Itchie Meir Morgenstern",
       "drive_url": "https://drive.google.com/file/d/1NoRYrwEo5_oHdp9fooka9-xGfUMnny9w/view",
       "page_count": 505,
-      "shard": "shard-0002",
+      "shard": "shard-0003",
       "title": "ספר נשמתין חדתין שמות"
     },
     "ym-svd-hphd-vhbthvn": {
@@ -536,23 +591,121 @@
       "shard": "shard-0001",
       "title": "ים החכמה תשע"
     },
+    "ym-ym-hhkhmh-tsh-a": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 912,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשעא"
+    },
+    "ym-ym-hhkhmh-tsh-b": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 842,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשעב"
+    },
+    "ym-ym-hhkhmh-tsh-d": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 941,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשעד"
+    },
+    "ym-ym-hhkhmh-tsh-g": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 664,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשעג"
+    },
     "ym-ym-hhkhmh-tshnd": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 58,
       "shard": "shard-0001",
       "title": "ים החכמה תשנד"
     },
+    "ym-ym-hhkhmh-tshnh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 106,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשנה"
+    },
+    "ym-ym-hhkhmh-tshnh-dup2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 80,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשנח"
+    },
+    "ym-ym-hhkhmh-tshnt": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 92,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשנט"
+    },
+    "ym-ym-hhkhmh-tshnv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 64,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשנו"
+    },
+    "ym-ym-hhkhmh-tshnz": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 144,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשנז"
+    },
+    "ym-ym-hhkhmh-tshs": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 108,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשס"
+    },
+    "ym-ym-hhkhmh-tshsa": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 122,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשסא"
+    },
+    "ym-ym-hhkhmh-tshsb": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 160,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשסב"
+    },
+    "ym-ym-hhkhmh-tshsd": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 116,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשסד"
+    },
     "ym-ym-hhkhmh-tshsg": {
       "author": "Rav Itchie Meir Morgenstern",
+      "drive_url": "https://drive.google.com/file/d/1i38RVXTyQBjtVo9aDTwGyOS2LMLbIfCj/view",
       "page_count": 139,
       "shard": "shard-0001",
       "title": "ים החכמה תשסג"
+    },
+    "ym-ym-hhkhmh-tshsh": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 732,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשסח"
+    },
+    "ym-ym-hhkhmh-tshsh-dup2": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "page_count": 201,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשסה"
     },
     "ym-ym-hhkhmh-tshst": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 880,
       "shard": "shard-0001",
       "title": "ים החכמה תשסט"
+    },
+    "ym-ym-hhkhmh-tshsv": {
+      "author": "Rav Itchie Meir Morgenstern",
+      "drive_url": "https://drive.google.com/file/d/1UdifrI4qITo9mS0Am1wsDiv-DNskBPVq/view",
+      "page_count": 560,
+      "shard": "shard-0003",
+      "title": "ים החכמה תשסו"
     },
     "ym-ym-hhkhmh-tshsz": {
       "author": "Rav Itchie Meir Morgenstern",

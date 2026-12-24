@@ -42,6 +42,25 @@ def slugify(title: str) -> str:
     return s or "untitled"
 
 
+def resolve_slug_collision(conn: sqlite3.Connection, slug: str, title: str) -> str:
+    """unidecode-based slugify() can map two genuinely different Hebrew
+    titles to the identical ASCII slug (e.g. two titles differing only in
+    a letter unidecode transliterates the same way, like ה vs ח both -> 'h').
+    Left unchecked, the second book's own-title-mismatch would be silently
+    treated as "this book is already indexed" and its content would never
+    get processed at all. If `slug` is already used by a DIFFERENT title,
+    append -2, -3, ... until we find a free slug (or the same title, which
+    means this really is the same book / a resume)."""
+    n = 1
+    candidate = slug
+    while True:
+        row = conn.execute("SELECT title FROM books WHERE slug=?", (candidate,)).fetchone()
+        if row is None or row[0] == title:
+            return candidate
+        n += 1
+        candidate = f"{slug}-dup{n}"
+
+
 def normalize(text: str) -> str:
     """Strip nikud/cantillation so search matches regardless of vocalization."""
     text = NIKUD_RE.sub("", text)
@@ -177,6 +196,7 @@ def main():
     for pdf_path in pdfs:
         title = pdf_path.stem.strip()
         slug = f"{slug_prefix}-{slugify(title)}" if slug_prefix else slugify(title)
+        slug = resolve_slug_collision(conn, slug, title)
 
         # Cheap pre-check: if this book is already fully indexed, skip the
         # (slow) rasterize step entirely instead of redoing it just to find

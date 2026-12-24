@@ -51,6 +51,23 @@ def slugify(title: str) -> str:
     return s or "untitled"
 
 
+def resolve_slug_collision(conn: sqlite3.Connection, slug: str, title: str) -> str:
+    """See ocr_index.py's resolve_slug_collision: unidecode-based slugify()
+    can map two different Hebrew titles to the identical ASCII slug (e.g.
+    ה vs ח both -> 'h'), which would otherwise make the second book look
+    "already indexed" under the first book's slug and silently skip it
+    entirely. Disambiguate with a -dupN suffix when the title doesn't
+    match what's already on that slug."""
+    n = 1
+    candidate = slug
+    while True:
+        row = conn.execute("SELECT title FROM books WHERE slug=?", (candidate,)).fetchone()
+        if row is None or row[0] == title:
+            return candidate
+        n += 1
+        candidate = f"{slug}-dup{n}"
+
+
 def normalize(text: str) -> str:
     text = NIKUD_RE.sub("", text)
     text = text.replace("\u05f3", "'").replace("\u05f4", '"')
@@ -153,6 +170,20 @@ def check_text_layer(pdf_path: Path, n_pages: int) -> bool:
     return (hebrew_chars / total_chars > 0.05) or (ascii_chars / total_chars > 0.3)
 
 
+def fix_rtl_word(text: str) -> str:
+    """`pdftotext -bbox` emits each word's glyphs ordered by increasing
+    x-coordinate (visual/left-to-right order) rather than logical reading
+    order. For an LTR word that's the same thing, but for a Hebrew (RTL)
+    word it comes out character-reversed (e.g. "מוהר\"ן" -> "ן\"רהומ"),
+    which silently breaks every exact-text search against it even though
+    the word displays fine via its bounding box. Reverse any word that
+    contains a Hebrew letter back into logical order; leave pure
+    ASCII/number words (page numbers, Latin text) untouched."""
+    if HEBREW_RE.search(text):
+        return text[::-1]
+    return text
+
+
 def extract_bbox_pages(pdf_path: Path):
     """Run `pdftotext -bbox` once for the whole PDF; return a list (1-indexed
     by position) of (width_pt, height_pt, [(word_text, x0,y0,x1,y1), ...])."""
@@ -182,6 +213,7 @@ def extract_bbox_pages(pdf_path: Path):
             text = word_tag.get_text().strip()
             if not text:
                 continue
+            text = fix_rtl_word(text)
             words.append((text, x0, y0, x1, y1))
         pages.append((w, h, words))
     return pages
@@ -190,6 +222,7 @@ def extract_bbox_pages(pdf_path: Path):
 def process_pdf(pdf_path: Path, conn: sqlite3.Connection, author: str, slug_prefix: str):
     title = pdf_path.stem.strip()
     slug = f"{slug_prefix}-{slugify(title)}"
+    slug = resolve_slug_collision(conn, slug, title)
 
     n_pages = pdf_page_count(pdf_path)
     if not n_pages:
