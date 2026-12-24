@@ -1,0 +1,41 @@
+name: R2 image deletion (one-off)
+
+# Manually-triggered workflow to permanently delete a list of
+# public/pages/<slug> prefixes from one of the Cloudflare R2 buckets.
+# Mirrors r2-migrate.yml's bucket-secret selection.
+on:
+  workflow_dispatch:
+    inputs:
+      bucket:
+        description: "Which bucket's secrets to use"
+        type: choice
+        options: [bucket1, bucket2]
+        default: bucket2
+      list_file:
+        description: "Path to the newline-separated list of public/pages/<slug> dirs to delete from R2"
+        type: string
+        default: scripts/r2_delete_list_non_hebrew_english.txt
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install boto3
+        run: pip install boto3
+
+      - name: Delete from R2
+        env:
+          R2_ACCOUNT_ID: ${{ inputs.bucket == 'bucket2' && secrets.R2_ACCOUNT_ID_2 || secrets.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ inputs.bucket == 'bucket2' && secrets.R2_BUCKET_2 || secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ inputs.bucket == 'bucket2' && secrets.R2_ACCESS_KEY_ID_2 || secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ inputs.bucket == 'bucket2' && secrets.R2_SECRET_ACCESS_KEY_2 || secrets.R2_SECRET_ACCESS_KEY }}
+        run: python3 scripts/delete_from_r2.py "${{ inputs.list_file }}"
