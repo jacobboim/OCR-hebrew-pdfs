@@ -1,0 +1,32 @@
+name: R2 image migration (one-off)
+
+# Manually-triggered workflow to upload a fixed list of public/pages/<slug>
+# folders (scripts/r2_migrate_list.txt) to the Cloudflare R2 bucket used
+# for offloading page images out of the git repo. Safe to re-run: the
+# upload script skips files that are already present with a matching size.
+on:
+  workflow_dispatch: {}
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install boto3
+        run: pip install boto3
+
+      - name: Upload to R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: python3 scripts/upload_to_r2.py scripts/r2_migrate_list.txt

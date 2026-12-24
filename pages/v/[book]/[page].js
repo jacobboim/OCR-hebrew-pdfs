@@ -1,6 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/router";
 
+// Books migrated to Cloudflare R2 are served from this public bucket URL
+// instead of the local /public/pages copy (see data/manifest.json's
+// per-book "r2" flag, set by scripts/upload_to_r2.py).
+const R2_PUBLIC_URL = "https://pub-46fb8dac16df4cedb3e6ae29de0d0468.r2.dev";
+
 export default function Viewer() {
   const router = useRouter();
   const { book, page, q, books } = router.query;
@@ -65,7 +70,11 @@ export default function Viewer() {
         <div className="viewer-page">
           <img
             ref={imgRef}
-            src={`/pages/${book}/${pageNum}.jpg`}
+            src={
+              data?.r2
+                ? `${R2_PUBLIC_URL}/pages/${book}/${pageNum}.jpg`
+                : `/pages/${book}/${pageNum}.jpg`
+            }
             alt={`page ${pageNum}`}
             onLoad={onImgLoad}
           />
