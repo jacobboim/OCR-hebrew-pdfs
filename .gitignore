@@ -3,3 +3,15 @@ node_modules/
 .env*.local
 *.log
 /pdfs-source/
+/pdfs-source-ym/
+/pdfs-source-ym-ocr/
+/pdfs-source-already-indexed/
+
+# data/index.db is the working monolithic index that ocr_index.py/text_index.py
+# write to — it's only a build intermediate now. scripts/split_db.py converts it
+# into data/search/shard-*.db + data/books/<slug>.db, which ARE committed (each
+# individually small and safely under GitHub's 100MB limit, by design — see
+# split_db.py's docstring). data/pages/ (raw rasterized PNGs) is also just a
+# build intermediate; public/pages/ (the actual served JPEGs) IS committed.
+/data/index.db
+/data/pages/

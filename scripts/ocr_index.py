@@ -17,6 +17,9 @@ import sqlite3
 import subprocess
 import sys
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor, as_completed
+
+import unidecode
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 INPUT_DIR = REPO_ROOT / "pdfs-source"
@@ -24,8 +27,19 @@ OUT_DIR = REPO_ROOT / "data"
 PAGES_DIR = OUT_DIR / "pages"
 DB_PATH = OUT_DIR / "index.db"
 DPI = 150
+OCR_WORKERS = int(os.environ.get("OCR_WORKERS", "2"))
+AUTHOR = "Rav Kluger"
 
 NIKUD_RE = re.compile(r"[\u0591-\u05C7]")  # cantillation + nikud + geresh marks in that block
+
+
+def slugify(title: str) -> str:
+    """ASCII, URL/filesystem-safe slug derived from a (likely Hebrew) title."""
+    s = unidecode.unidecode(title)
+    s = s.lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s)
+    s = re.sub(r"-+", "-", s).strip("-")
+    return s or "untitled"
 
 
 def normalize(text: str) -> str:
@@ -41,7 +55,8 @@ def init_db(conn: sqlite3.Connection):
         CREATE TABLE IF NOT EXISTS books (
             slug TEXT PRIMARY KEY,
             title TEXT NOT NULL,
-            page_count INTEGER NOT NULL
+            page_count INTEGER NOT NULL,
+            author TEXT NOT NULL DEFAULT ''
         );
         CREATE TABLE IF NOT EXISTS pages (
             book_slug TEXT NOT NULL,
@@ -70,7 +85,17 @@ def init_db(conn: sqlite3.Connection):
         CREATE INDEX IF NOT EXISTS idx_words_lookup ON words(book_slug, page, norm_word);
         """
     )
+    # Defensive migration for DBs created before the `author` column existed.
+    cols = [r[1] for r in conn.execute("PRAGMA table_info(books)").fetchall()]
+    if "author" not in cols:
+        conn.execute("ALTER TABLE books ADD COLUMN author TEXT NOT NULL DEFAULT ''")
     conn.commit()
+
+
+def pdf_page_count(pdf_path: Path) -> int:
+    result = subprocess.run(["pdfinfo", str(pdf_path)], capture_output=True, text=True, check=True)
+    m = re.search(r"^Pages:\s+(\d+)", result.stdout, re.MULTILINE)
+    return int(m.group(1)) if m else 0
 
 
 def rasterize(pdf_path: Path, slug: str) -> int:
@@ -130,51 +155,89 @@ def ocr_page(png_path: Path):
 
 
 def main():
-    if not INPUT_DIR.exists():
-        print(f"No input dir {INPUT_DIR}", file=sys.stderr)
+    # Optional positional args (all default to the Rav Kluger pilot config,
+    # so the original invocation `ocr_index.py` with no args keeps working):
+    #   ocr_index.py [input_dir] [db_path] [author] [slug_prefix]
+    input_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else INPUT_DIR
+    db_path = Path(sys.argv[2]) if len(sys.argv) > 2 else DB_PATH
+    author = sys.argv[3] if len(sys.argv) > 3 else AUTHOR
+    slug_prefix = sys.argv[4] if len(sys.argv) > 4 else ""
+
+    global PAGES_DIR
+    PAGES_DIR = db_path.parent / "pages"
+
+    if not input_dir.exists():
+        print(f"No input dir {input_dir}", file=sys.stderr)
         sys.exit(1)
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(DB_PATH)
+    db_path.parent.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(db_path)
     init_db(conn)
 
-    pdfs = sorted(INPUT_DIR.glob("*.pdf"))
+    pdfs = sorted(input_dir.glob("*.pdf"))
     for pdf_path in pdfs:
-        slug = pdf_path.stem
-        title = slug.replace("-", " ")
-        print(f"=== {slug} ===", flush=True)
+        title = pdf_path.stem.strip()
+        slug = f"{slug_prefix}-{slugify(title)}" if slug_prefix else slugify(title)
+
+        # Cheap pre-check: if this book is already fully indexed, skip the
+        # (slow) rasterize step entirely instead of redoing it just to find
+        # out every page already exists.
+        expected_pages = pdf_page_count(pdf_path)
+        indexed_count = conn.execute(
+            "SELECT COUNT(*) FROM pages WHERE book_slug=?", (slug,)
+        ).fetchone()[0]
+        if expected_pages and indexed_count >= expected_pages:
+            print(f"=== {slug} ({title}) === already fully indexed ({indexed_count} pages), skipping", flush=True)
+            continue
+
+        print(f"=== {slug} ({title}) ===", flush=True)
         n_pages = rasterize(pdf_path, slug)
         conn.execute(
-            "INSERT OR REPLACE INTO books (slug, title, page_count) VALUES (?,?,?)",
-            (slug, title, n_pages),
+            "INSERT OR REPLACE INTO books (slug, title, page_count, author) VALUES (?,?,?,?)",
+            (slug, title, n_pages, author),
         )
         conn.commit()
+
+        todo = []
         for page_num in range(1, n_pages + 1):
             png_path = PAGES_DIR / slug / f"{page_num}.png"
             if not png_path.exists():
                 continue
-            # skip if already done (resumable)
             existing = conn.execute(
                 "SELECT 1 FROM pages WHERE book_slug=? AND page=?", (slug, page_num)
             ).fetchone()
             if existing:
                 continue
-            text, width, height, words = ocr_page(png_path)
-            norm_text = normalize(text)
-            conn.execute(
-                "INSERT OR REPLACE INTO pages (book_slug, page, text, norm_text, width, height) VALUES (?,?,?,?,?,?)",
-                (slug, page_num, text, norm_text, width, height),
-            )
-            conn.execute(
-                "INSERT INTO pages_fts (norm_text, book_slug, page) VALUES (?,?,?)",
-                (norm_text, slug, page_num),
-            )
-            conn.executemany(
-                "INSERT INTO words (book_slug, page, norm_word, x0, y0, x1, y1) VALUES (?,?,?,?,?,?,?)",
-                [(slug, page_num, w, x0, y0, x1, y1) for (w, x0, y0, x1, y1) in words],
-            )
-            conn.commit()
-            if page_num % 25 == 0:
-                print(f"  {slug}: {page_num}/{n_pages} pages OCR'd", flush=True)
+            todo.append((page_num, png_path))
+
+        if not todo:
+            print(f"  {slug}: already fully indexed, {n_pages} pages", flush=True)
+            continue
+
+        done_count = 0
+        with ThreadPoolExecutor(max_workers=OCR_WORKERS) as pool:
+            futures = {
+                pool.submit(ocr_page, png_path): page_num for page_num, png_path in todo
+            }
+            for fut in as_completed(futures):
+                page_num = futures[fut]
+                text, width, height, words = fut.result()
+                norm_text = normalize(text)
+                conn.execute(
+                    "INSERT OR REPLACE INTO pages (book_slug, page, text, norm_text, width, height) VALUES (?,?,?,?,?,?)",
+                    (slug, page_num, text, norm_text, width, height),
+                )
+                conn.execute(
+                    "INSERT INTO pages_fts (norm_text, book_slug, page) VALUES (?,?,?)",
+                    (norm_text, slug, page_num),
+                )
+                conn.executemany(
+                    "INSERT INTO words (book_slug, page, norm_word, x0, y0, x1, y1) VALUES (?,?,?,?,?,?,?)",
+                    [(slug, page_num, w, x0, y0, x1, y1) for (w, x0, y0, x1, y1) in words],
+                )
+                conn.commit()
+                done_count += 1
+                if done_count % 25 == 0:
+                    print(f"  {slug}: {done_count}/{len(todo)} pages OCR'd", flush=True)
         print(f"  {slug}: done, {n_pages} pages", flush=True)
 
     conn.close()
