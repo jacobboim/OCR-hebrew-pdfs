@@ -22,8 +22,11 @@ import boto3
 from botocore.config import Config
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ENV_FILE = os.path.join(ROOT, ".env.r2")
-PROGRESS_FILE = "/tmp/r2_upload_progress.txt"
+# R2_ENV_FILE lets you point this at a different local creds file, e.g.
+# .env.r2-bucket2 for the second Cloudflare account's bucket, without
+# touching the default .env.r2 (bucket 1) file.
+ENV_FILE = os.environ.get("R2_ENV_FILE") or os.path.join(ROOT, ".env.r2")
+PROGRESS_FILE = os.environ.get("R2_PROGRESS_FILE") or "/tmp/r2_upload_progress.txt"
 
 
 def load_env():

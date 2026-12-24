@@ -25,6 +25,7 @@ scripts/__pycache__/
 /data/index.db
 /data/pages/
 .env.r2
+.env.r2-*
 
 # migrated to Cloudflare R2 (scripts/r2_migrate_list.txt)
 /public/pages/rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-d/

@@ -1,5 +1,6 @@
 const { getBookDb, getManifest } = require("../../lib/db");
 const { normalize } = require("../../lib/normalize");
+const { resolveR2BaseUrl } = require("../../lib/r2");
 
 export default function handler(req, res) {
   const { book, page, q } = req.query;
@@ -34,6 +35,6 @@ export default function handler(req, res) {
     bookTitle: bookMeta?.title ?? book,
     pageCount: bookMeta?.page_count ?? null,
     driveUrl: bookMeta?.drive_url ?? null,
-    r2: !!bookMeta?.r2,
+    r2BaseUrl: resolveR2BaseUrl(bookMeta?.r2),
   });
 }

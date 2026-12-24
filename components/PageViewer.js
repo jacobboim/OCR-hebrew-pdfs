@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 
-// Books migrated to Cloudflare R2 are served from this public bucket URL
-// instead of the local /public/pages copy (see data/manifest.json's
-// per-book "r2" flag, set by scripts/upload_to_r2.py).
-const R2_PUBLIC_URL = "https://pub-46fb8dac16df4cedb3e6ae29de0d0468.r2.dev";
+// Books migrated to Cloudflare R2 are served from a public bucket URL
+// instead of the local /public/pages copy. Which bucket (there can be
+// more than one -- see lib/r2.js) is resolved server-side by
+// /api/words and returned per-page as data.r2BaseUrl.
 
 // Renders one page (image + word-highlight boxes + prev/next bar).
 // Used both as the full standalone /v/[book]/[page] route and, embedded,
@@ -77,8 +77,8 @@ export default function PageViewer({ book, page, q, onGoTo, backHref, onClose, e
           <img
             ref={imgRef}
             src={
-              data?.r2
-                ? `${R2_PUBLIC_URL}/pages/${book}/${pageNum}.jpg`
+              data?.r2BaseUrl
+                ? `${data.r2BaseUrl}/pages/${book}/${pageNum}.jpg`
                 : `/pages/${book}/${pageNum}.jpg`
             }
             alt={`page ${pageNum}`}

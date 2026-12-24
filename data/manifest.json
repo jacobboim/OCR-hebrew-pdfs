@@ -5,42 +5,42 @@
       "page_count": 696,
       "shard": "shard-0000",
       "title": "_אשיחה בחוקיך - במדבר",
-      "r2": true
+      "r2": "bucket1"
     },
     "ashyhh-bhvkykh-brashyt": {
       "author": "Rav Kluger",
       "page_count": 803,
       "shard": "shard-0000",
       "title": "אשיחה בחוקיך - בראשית",
-      "r2": true
+      "r2": "bucket1"
     },
     "ashyhh-bhvkykh-dbrym": {
       "author": "Rav Kluger",
       "page_count": 712,
       "shard": "shard-0000",
       "title": "_אשיחה בחוקיך - דברים",
-      "r2": true
+      "r2": "bucket1"
     },
     "ashyhh-bhvkykh-shmvt": {
       "author": "Rav Kluger",
       "page_count": 572,
       "shard": "shard-0000",
       "title": "אשיחה בחוקיך - שמות",
-      "r2": true
+      "r2": "bucket1"
     },
     "ashyhh-bhvkykh-shmvt-hlk-g": {
       "author": "Rav Kluger",
       "page_count": 732,
       "shard": "shard-0000",
       "title": "אשיחה בחוקיך - שמות חלק ג",
-      "r2": true
+      "r2": "bucket1"
     },
     "ashyhh-bhvkykh-vykra": {
       "author": "Rav Kluger",
       "page_count": 722,
       "shard": "shard-0000",
       "title": "_אשיחה בחוקיך - ויקרא",
-      "r2": true
+      "r2": "bucket1"
     },
     "avtkh-abksh": {
       "author": "Rav Kluger",
@@ -53,14 +53,14 @@
       "page_count": 610,
       "shard": "shard-0000",
       "title": "בני בכורי ישראל - פסח - חלק א_",
-      "r2": true
+      "r2": "bucket1"
     },
     "btslv-hmdty-lshlyhh": {
       "author": "Rav Kluger",
       "page_count": 499,
       "shard": "shard-0000",
       "title": "בצלו חמדתי לשליחה",
-      "r2": true
+      "r2": "bucket1"
     },
     "dbry-hkhmym-bnht-a": {
       "author": "Rav Kluger",
@@ -79,14 +79,14 @@
       "page_count": 967,
       "shard": "shard-0000",
       "title": "הבינני ואחיה - שמות",
-      "r2": true
+      "r2": "bucket1"
     },
     "hgdh-shl-psh-bny-bkhvry-yshral": {
       "author": "Rav Kluger",
       "page_count": 562,
       "shard": "shard-0000",
       "title": "הגדה של פסח - בני בכורי ישראל",
-      "r2": true
+      "r2": "bucket1"
     },
     "krbh-al-npshy": {
       "author": "Rav Kluger",
@@ -105,56 +105,56 @@
       "page_count": 907,
       "shard": "shard-0001",
       "title": "מכון שבתך",
-      "r2": true
+      "r2": "bucket1"
     },
     "mkhvn-shbtkh-prk-shyrh-prk-g-vd": {
       "author": "Rav Kluger",
       "page_count": 756,
       "shard": "shard-0000",
       "title": "מכון שבתך - פרק שירה פרק ג_ וד_",
-      "r2": true
+      "r2": "bucket1"
     },
     "mkhvn-shbtkh-thrvt-nynym-shvnym": {
       "author": "Rav Kluger",
       "page_count": 808,
       "shard": "shard-0001",
       "title": "מכון שבתך- טהרות - ענינים שונים",
-      "r2": true
+      "r2": "bucket1"
     },
     "mkhvn-shbtkh-tshry": {
       "author": "Rav Kluger",
       "page_count": 723,
       "shard": "shard-0001",
       "title": "מכון שבתך - תשרי",
-      "r2": true
+      "r2": "bucket1"
     },
     "mlvkh-rash-hshnh-hlk-a": {
       "author": "Rav Kluger",
       "page_count": 540,
       "shard": "shard-0002",
       "title": "מלוך - ראש השנה חלק א_",
-      "r2": true
+      "r2": "bucket1"
     },
     "mlvkh-rash-hshnh-hlk-b": {
       "author": "Rav Kluger",
       "page_count": 486,
       "shard": "shard-0002",
       "title": "מלוך - ראש השנה חלק ב",
-      "r2": true
+      "r2": "bucket1"
     },
     "mrpa-lshvn": {
       "author": "Rav Kluger",
       "page_count": 633,
       "shard": "shard-0002",
       "title": "מרפא לשון",
-      "r2": true
+      "r2": "bucket1"
     },
     "my-soul-desire-1": {
       "author": "Rav Kluger",
       "page_count": 416,
       "shard": "shard-0000",
       "title": "My soul desire 1",
-      "r2": true
+      "r2": "bucket1"
     },
     "my-soul-desire-2": {
       "author": "Rav Kluger",
@@ -179,7 +179,7 @@
       "page_count": 648,
       "shard": "shard-0002",
       "title": "נפלאותיך אשיחה",
-      "r2": true
+      "r2": "bucket1"
     },
     "nr-lrgly-hnvkhh": {
       "author": "Rav Kluger",
@@ -192,119 +192,119 @@
       "page_count": 681,
       "shard": "shard-0003",
       "title": "נר לרגלי - חנוכה חלק ב",
-      "r2": true
+      "r2": "bucket1"
     },
     "nzr-yshral-a": {
       "author": "Rav Kluger",
       "page_count": 720,
       "shard": "shard-0002",
       "title": "נזר ישראל - א",
-      "r2": true
+      "r2": "bucket1"
     },
     "nzr-yshral-b": {
       "author": "Rav Kluger",
       "page_count": 471,
       "shard": "shard-0002",
       "title": "נזר ישראל - ב",
-      "r2": true
+      "r2": "bucket1"
     },
     "nzr-yshral-d": {
       "author": "Rav Kluger",
       "page_count": 857,
       "shard": "shard-0002",
       "title": "נזר ישראל - ד",
-      "r2": true
+      "r2": "bucket1"
     },
     "nzr-yshral-g": {
       "author": "Rav Kluger",
       "page_count": 761,
       "shard": "shard-0002",
       "title": "נזר ישראל - ג",
-      "r2": true
+      "r2": "bucket1"
     },
     "nzr-yshral-nyshvayn": {
       "author": "Rav Kluger",
       "page_count": 526,
       "shard": "shard-0002",
       "title": "נזר ישראל - נישואין",
-      "r2": true
+      "r2": "bucket1"
     },
     "rb-hsd-sypvry-m-shyvt-hlk-a": {
       "author": "Rav Kluger",
       "page_count": 443,
       "shard": "shard-0003",
       "title": "רב חסד - סיפורי מעשיות חלק א_",
-      "r2": true
+      "r2": "bucket1"
     },
     "rb-hsd-sypvry-m-shyvt-hlk-b": {
       "author": "Rav Kluger",
       "page_count": 445,
       "shard": "shard-0003",
       "title": "רב חסד - סיפורי מעשיות חלק ב_",
-      "r2": true
+      "r2": "bucket1"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh": {
       "author": "Rav Mottel",
       "page_count": 1075,
       "shard": "shard-0002",
       "title": "אוצר גליוני דברי תורה סטיטשין - תש_ע",
-      "r2": true
+      "r2": "bucket1"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-a": {
       "author": "Rav Mottel",
       "page_count": 1135,
       "shard": "shard-0002",
       "title": "אוצר גליוני דברי תורה סטיטשין - תשע_א_",
-      "r2": true
+      "r2": "bucket1"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-b": {
       "author": "Rav Mottel",
       "page_count": 1128,
       "shard": "shard-0002",
       "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ב_",
-      "r2": true
+      "r2": "bucket1"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-d": {
       "author": "Rav Mottel",
       "page_count": 1407,
       "shard": "shard-0002",
       "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ד_",
-      "r2": true
+      "r2": "bucket1"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tsh-g": {
       "author": "Rav Mottel",
       "page_count": 1344,
       "shard": "shard-0002",
       "title": "אוצר גליוני דברי תורה סטיטשין - תשע_ג_",
-      "r2": true
+      "r2": "bucket1"
     },
     "rmt-avtsr-glyvny-dbry-tvrh-stytshyn-tshs-t": {
       "author": "Rav Mottel",
       "page_count": 709,
       "shard": "shard-0002",
       "title": "אוצר גליוני דברי תורה סטיטשין - תשס_ט",
-      "r2": true
+      "r2": "bucket1"
     },
     "rmt-kvbts-shy-vry-lkvty-mvhr-n": {
       "author": "Rav Mottel",
       "page_count": 316,
       "shard": "shard-0003",
       "title": "קובץ שיעורי לקוטי מוהר_ן",
-      "r2": true
+      "r2": "bucket1"
     },
     "shrbyt-hzhb": {
       "author": "Rav Kluger",
       "page_count": 643,
       "shard": "shard-0003",
       "title": "שרביט הזהב",
-      "r2": true
+      "r2": "bucket1"
     },
     "shyhh-bhvkykh-brashyt-hlk-g": {
       "author": "Rav Kluger",
       "page_count": 839,
       "shard": "shard-0003",
       "title": "שיחה בחוקיך - בראשית חלק ג",
-      "r2": true
+      "r2": "bucket1"
     },
     "sypvry-m-shyvt-m-shh-z-p-rb-hsd": {
       "author": "Rav Kluger",
@@ -317,14 +317,14 @@
       "page_count": 643,
       "shard": "shard-0004",
       "title": "צרופה אמרתך - ותמרון חידושא - חלק א_",
-      "r2": true
+      "r2": "bucket1"
     },
     "tsrvph-amrtkh-vtmrvn-hydvsha-hlk-b": {
       "author": "Rav Kluger",
       "page_count": 635,
       "shard": "shard-0004",
       "title": "צרופה אמרתך - ותמרון חידושא - חלק ב",
-      "r2": true
+      "r2": "bucket1"
     },
     "vhtkdyshty": {
       "author": "Rav Kluger",
@@ -337,28 +337,28 @@
       "page_count": 572,
       "shard": "shard-0000",
       "title": "ושכנתי בתוכם - הבינני ואחיה",
-      "r2": true
+      "r2": "bucket1"
     },
     "vyvsht-hmlkh": {
       "author": "Rav Kluger",
       "page_count": 340,
       "shard": "shard-0000",
       "title": "ויושט המלך",
-      "r2": true
+      "r2": "bucket1"
     },
     "yhvd-hshbt": {
       "author": "Rav Kluger",
       "page_count": 679,
       "shard": "shard-0000",
       "title": "יחוד השבת",
-      "r2": true
+      "r2": "bucket1"
     },
     "yhvd-hshbt-hlk-g": {
       "author": "Rav Kluger",
       "page_count": 608,
       "shard": "shard-0000",
       "title": "יחוד השבת - חלק ג",
-      "r2": true
+      "r2": "bucket1"
     },
     "yichud-hahisbodedus": {
       "author": "Rav Kluger",
@@ -443,7 +443,7 @@
       "page_count": 357,
       "shard": "shard-0000",
       "title": "בראשית חלק א",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-bym-drkhkh-byavr-nnv-hgdvl-shl-hrshsh-lshvbbym-bdrkh-bvdh-1": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -571,7 +571,7 @@
       "page_count": 726,
       "shard": "shard-0003",
       "title": "ליקוטי ים החכמה - מועדים",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-lykvty-ym-hhkhmh-nyynym-b-bvdt-h-hlk-a": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -579,7 +579,7 @@
       "page_count": 682,
       "shard": "shard-0003",
       "title": "ליקוטי ים החכמה - עניינים בעבודת ה_ - חלק א",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-lykvty-ym-hhkhmh-nyynym-b-bvdt-h-hlk-b": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -587,7 +587,7 @@
       "page_count": 631,
       "shard": "shard-0003",
       "title": "ליקוטי ים החכמה - עניינים בעבודת ה_ - חלק ב",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-lykvty-ym-hhkhmh-pvrym": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -595,7 +595,7 @@
       "page_count": 820,
       "shard": "shard-0003",
       "title": "ליקוטי ים החכמה - פורים",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-lykvty-ym-hhkhmh-shbt-lylh": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -603,7 +603,7 @@
       "page_count": 429,
       "shard": "shard-0003",
       "title": "ליקוטי ים החכמה שבת-לילה",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-lykvty-ym-hhkhmh-yrh-haytnym": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -611,7 +611,7 @@
       "page_count": 819,
       "shard": "shard-0003",
       "title": "ליקוטי ים החכמה - ירח האיתנים",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-mpth-d-h-hkhmh-vym-hhkhmh-mhdvrh-m-vdkhnt": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -619,7 +619,7 @@
       "page_count": 422,
       "shard": "shard-0001",
       "title": "מפתח דעה חכמה וים החכמה מהדורה מעודכנת",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-nshmtyn-hdtyn-a": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -627,7 +627,7 @@
       "page_count": 748,
       "shard": "shard-0003",
       "title": "נשמתין חדתין ע עא",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-prsht-nh-tshsh-bryt": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -652,7 +652,7 @@
       "page_count": 557,
       "shard": "shard-0003",
       "title": "שיעורי ים החכמה-קבלה -תשפ",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-spr-nshmtyn-hdtyn-shmvt": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -660,7 +660,7 @@
       "page_count": 505,
       "shard": "shard-0003",
       "title": "ספר נשמתין חדתין שמות",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-svd-hphd-vhbthvn": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -697,35 +697,35 @@
       "page_count": 895,
       "shard": "shard-0001",
       "title": "ים החכמה תשע",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-ym-hhkhmh-tsh-a": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 912,
       "shard": "shard-0003",
       "title": "ים החכמה תשעא",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-ym-hhkhmh-tsh-b": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 842,
       "shard": "shard-0003",
       "title": "ים החכמה תשעב",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-ym-hhkhmh-tsh-d": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 941,
       "shard": "shard-0003",
       "title": "ים החכמה תשעד",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-ym-hhkhmh-tsh-g": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 664,
       "shard": "shard-0003",
       "title": "ים החכמה תשעג",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-ym-hhkhmh-tshnd": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -799,7 +799,7 @@
       "page_count": 732,
       "shard": "shard-0003",
       "title": "ים החכמה תשסח",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-ym-hhkhmh-tshsh-dup2": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -812,7 +812,7 @@
       "page_count": 880,
       "shard": "shard-0001",
       "title": "ים החכמה תשסט",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-ym-hhkhmh-tshsv": {
       "author": "Rav Itchie Meir Morgenstern",
@@ -820,21 +820,21 @@
       "page_count": 560,
       "shard": "shard-0003",
       "title": "ים החכמה תשסו",
-      "r2": true
+      "r2": "bucket1"
     },
     "ym-ym-hhkhmh-tshsz": {
       "author": "Rav Itchie Meir Morgenstern",
       "page_count": 736,
       "shard": "shard-0001",
       "title": "ים החכמה תשסז",
-      "r2": true
+      "r2": "bucket1"
     },
     "yshral-bhyry-a": {
       "author": "Rav Kluger",
       "page_count": 475,
       "shard": "shard-0001",
       "title": "ישראל בחירי - א",
-      "r2": true
+      "r2": "bucket1"
     },
     "yshral-bhyry-b": {
       "author": "Rav Kluger",
