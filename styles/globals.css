@@ -425,7 +425,8 @@ body {
   color: var(--accent-deep);
 }
 
-.viewer-bar a.drive-link {
+.viewer-bar a.drive-link,
+.viewer-bar a.pdf-link {
   text-decoration: underline;
 }
 

@@ -71,6 +71,14 @@ export default function PageViewer({ book, page, q, onGoTo, backHref, onClose, e
             פתח בדרייב
           </a>
         )}
+        <a
+          href={`/api/pdf?book=${book}#page=${pageNum}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="pdf-link"
+        >
+          פתח PDF
+        </a>
       </div>
       <div className="viewer-page-wrap">
         <div className="viewer-page">
