@@ -114,6 +114,12 @@
       "shard": "shard-0002",
       "title": "מלוך - ראש השנה חלק א_"
     },
+    "mlvkh-rash-hshnh-hlk-b": {
+      "author": "Rav Kluger",
+      "page_count": 486,
+      "shard": "shard-0002",
+      "title": "מלוך - ראש השנה חלק ב"
+    },
     "my-soul-desire-1": {
       "author": "Rav Kluger",
       "page_count": 416,
@@ -416,36 +422,42 @@
     },
     "ym-lykvty-ym-hhkhmh-mv-dym": {
       "author": "Rav Itchie Meir Morgenstern",
+      "drive_url": "https://drive.google.com/file/d/12sLFfA4FpLctwTC2etBvm2j-c7J0Svto/view",
       "page_count": 726,
       "shard": "shard-0002",
       "title": "ליקוטי ים החכמה - מועדים"
     },
     "ym-lykvty-ym-hhkhmh-nyynym-b-bvdt-h-hlk-a": {
       "author": "Rav Itchie Meir Morgenstern",
+      "drive_url": "https://drive.google.com/file/d/1V5_OUM6vKfWZOv3oYVJPej88LLDV4u6f/view",
       "page_count": 682,
       "shard": "shard-0002",
       "title": "ליקוטי ים החכמה - עניינים בעבודת ה_ - חלק א"
     },
     "ym-lykvty-ym-hhkhmh-nyynym-b-bvdt-h-hlk-b": {
       "author": "Rav Itchie Meir Morgenstern",
+      "drive_url": "https://drive.google.com/file/d/10uGTWGBn7HnK2podXWLkaPF_StTuZB_0/view",
       "page_count": 631,
       "shard": "shard-0002",
       "title": "ליקוטי ים החכמה - עניינים בעבודת ה_ - חלק ב"
     },
     "ym-lykvty-ym-hhkhmh-pvrym": {
       "author": "Rav Itchie Meir Morgenstern",
+      "drive_url": "https://drive.google.com/file/d/1ycYpXVekFcfA_ba_ChlZ0exU7R_CEnX8/view",
       "page_count": 820,
       "shard": "shard-0002",
       "title": "ליקוטי ים החכמה - פורים"
     },
     "ym-lykvty-ym-hhkhmh-shbt-lylh": {
       "author": "Rav Itchie Meir Morgenstern",
+      "drive_url": "https://drive.google.com/file/d/1ZvDeAGWd-IzSMaGjaxGpzvLLlVhwRrFl/view",
       "page_count": 429,
       "shard": "shard-0000",
       "title": "ליקוטי ים החכמה שבת-לילה"
     },
     "ym-lykvty-ym-hhkhmh-yrh-haytnym": {
       "author": "Rav Itchie Meir Morgenstern",
+      "drive_url": "https://drive.google.com/file/d/1xRdN2_B78pTk5mxD-2_00SumRB5VJ1Ov/view",
       "page_count": 819,
       "shard": "shard-0000",
       "title": "ליקוטי ים החכמה - ירח האיתנים"
@@ -458,6 +470,7 @@
     },
     "ym-nshmtyn-hdtyn-a": {
       "author": "Rav Itchie Meir Morgenstern",
+      "drive_url": "https://drive.google.com/file/d/1lHctoBSkPFB22HAmIAe2I1RPhU3-BDzi/view",
       "page_count": 748,
       "shard": "shard-0002",
       "title": "נשמתין חדתין ע עא"
@@ -482,6 +495,7 @@
     },
     "ym-spr-nshmtyn-hdtyn-shmvt": {
       "author": "Rav Itchie Meir Morgenstern",
+      "drive_url": "https://drive.google.com/file/d/1NoRYrwEo5_oHdp9fooka9-xGfUMnny9w/view",
       "page_count": 505,
       "shard": "shard-0002",
       "title": "ספר נשמתין חדתין שמות"
