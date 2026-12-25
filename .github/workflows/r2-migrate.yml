@@ -17,11 +17,11 @@ on:
         description: "Which bucket's secrets to use"
         type: choice
         options: [bucket1, bucket2]
-        default: bucket1
+        default: bucket2
       list_file:
         description: "Path to the newline-separated list of public/pages/<slug> dirs to upload"
         type: string
-        default: scripts/r2_migrate_list.txt
+        default: scripts/r2_migrate_list_bucket2_gilyonot.txt
 
 jobs:
   upload:
